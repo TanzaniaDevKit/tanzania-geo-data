@@ -67,16 +67,17 @@ generated. Never edit them by hand.
 ## Using the data
 
 Most developers should use an SDK. Each one embeds this dataset and answers the
-same questions the same way:
+same questions the same way. All of them are in the
+[TanzaniaDevKit](https://github.com/TanzaniaDevKit) organization on GitHub:
 
 | Repository | For |
 |---|---|
-| `tanzania-geo-js` | JavaScript and TypeScript |
-| `tanzania-geo-python` | Python |
-| `tanzania-geo-php` | PHP |
-| `tanzania-geo-laravel` | Laravel |
-| `tanzania-geo-dart` | Dart and Flutter |
-| `tanzania-geo-docs` | Documentation and the data explorer |
+| [tanzania-geo-js](https://github.com/TanzaniaDevKit/tanzania-geo-js) | JavaScript and TypeScript |
+| [tanzania-geo-python](https://github.com/TanzaniaDevKit/tanzania-geo-python) | Python |
+| [tanzania-geo-php](https://github.com/TanzaniaDevKit/tanzania-geo-php) | PHP |
+| [tanzania-geo-laravel](https://github.com/TanzaniaDevKit/tanzania-geo-laravel) | Laravel |
+| [tanzania-geo-dart](https://github.com/TanzaniaDevKit/tanzania-geo-dart) | Dart and Flutter |
+| [tanzania-geo-docs](https://github.com/TanzaniaDevKit/tanzania-geo-docs) | Documentation and the data explorer |
 
 To use the data directly, read the JSON:
 

@@ -1,1 +1,11 @@
 blank_issues_enabled: true
+contact_links:
+  - name: A problem with one SDK
+    url: https://github.com/TanzaniaDevKit
+    about: SDK problems belong in that SDK's repository (tanzania-geo-js, -python, -php, -laravel or -dart).
+  - name: A problem with the documentation site
+    url: https://github.com/TanzaniaDevKit/tanzania-geo-docs/issues/new/choose
+    about: Documentation problems belong in tanzania-geo-docs.
+  - name: Report a security problem privately
+    url: https://github.com/TanzaniaDevKit/tanzania-geo-data/security/advisories/new
+    about: Please do not open a public issue for a security problem.

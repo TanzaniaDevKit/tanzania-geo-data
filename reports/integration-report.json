@@ -693,7 +693,7 @@
             "identical": 157530,
             "known_deviations": 0,
             "unexplained": 0,
-            "seconds": 36.1,
+            "seconds": 35.8,
             "answer_bytes": 63980263,
             "answers_sha256": "174ef1430c5bd9858d209600983f14f1329a7947c63e5e756c6093c2eaac382d"
           },
@@ -705,7 +705,7 @@
             "identical": 157530,
             "known_deviations": 0,
             "unexplained": 0,
-            "seconds": 197.4,
+            "seconds": 198.9,
             "answer_bytes": 63980263,
             "answers_sha256": "174ef1430c5bd9858d209600983f14f1329a7947c63e5e756c6093c2eaac382d"
           },
@@ -717,7 +717,7 @@
             "identical": 157530,
             "known_deviations": 0,
             "unexplained": 0,
-            "seconds": 33.1,
+            "seconds": 33.0,
             "answer_bytes": 63980263,
             "answers_sha256": "174ef1430c5bd9858d209600983f14f1329a7947c63e5e756c6093c2eaac382d"
           },
@@ -729,7 +729,7 @@
             "identical": 157530,
             "known_deviations": 0,
             "unexplained": 0,
-            "seconds": 33.3,
+            "seconds": 33.2,
             "answer_bytes": 63980263,
             "answers_sha256": "174ef1430c5bd9858d209600983f14f1329a7947c63e5e756c6093c2eaac382d"
           },
@@ -741,7 +741,7 @@
             "identical": 157466,
             "known_deviations": 64,
             "unexplained": 0,
-            "seconds": 33.3,
+            "seconds": 33.7,
             "answer_bytes": 63982648,
             "answers_sha256": "23f6a9c606daa06a7abc03e00112070cabafc0fa8d2b2b333023c66665bfce8a"
           },
@@ -753,7 +753,7 @@
             "identical": 31506,
             "known_deviations": 0,
             "unexplained": 0,
-            "seconds": 8.0,
+            "seconds": 8.1,
             "answer_bytes": 11886322,
             "answers_sha256": "be22baca200623683cac6690fd554b0ad10ef16e4aacee759b4968ee48063bde"
           },
@@ -765,7 +765,7 @@
             "identical": 157530,
             "known_deviations": 0,
             "unexplained": 0,
-            "seconds": 24.7,
+            "seconds": 25.2,
             "answer_bytes": 63980263,
             "answers_sha256": "174ef1430c5bd9858d209600983f14f1329a7947c63e5e756c6093c2eaac382d"
           }
@@ -851,7 +851,7 @@
         {
           "name": "the tarball holds only dist/, package.json, README.md and CHANGELOG.md",
           "status": "pass",
-          "detail": "7 files, 88.4 kB packed, 207.5 kB unpacked",
+          "detail": "7 files, 88.8 kB packed, 209.6 kB unpacked",
           "sdk": "javascript"
         },
         {
@@ -881,7 +881,7 @@
         {
           "name": "the wheel holds only the tanzania_geo package",
           "status": "pass",
-          "detail": "tanzania_geo-0.1.0-py3-none-any.whl, 10 files, 50.8 kB",
+          "detail": "tanzania_geo-0.1.0-py3-none-any.whl, 10 files, 51.2 kB",
           "sdk": "python"
         },
         {
@@ -1022,8 +1022,8 @@
             "dist/index.js",
             "package.json"
           ],
-          "packed_bytes": 88437,
-          "unpacked_bytes": 207507
+          "packed_bytes": 88796,
+          "unpacked_bytes": 209631
         },
         "python": {
           "wheel": "tanzania_geo-0.1.0-py3-none-any.whl",
@@ -1039,7 +1039,7 @@
             "tanzania_geo/_version.py",
             "tanzania_geo/py.typed"
           ],
-          "bytes": 50812
+          "bytes": 51153
         },
         "php": {
           "files": [
@@ -1651,7 +1651,7 @@
         {
           "name": "its release check still refuses a release",
           "status": "pass",
-          "detail": "exit 1, 5 reason(s) listed",
+          "detail": "exit 1, 4 reason(s) listed",
           "sdk": "dart"
         },
         {
@@ -2518,7 +2518,7 @@
         {
           "name": "python scripts/check_package.py",
           "status": "pass",
-          "detail": "6 s",
+          "detail": "7 s",
           "sdk": "python"
         },
         {

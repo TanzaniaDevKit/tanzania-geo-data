@@ -3,14 +3,15 @@ name: Integration
 # Cross-SDK integration: the five SDKs against the canonical dataset, the API
 # contract and each other. See integration/README.md.
 #
-# NEVER RUN YET. It is started by hand, and it cannot work until:
-#   1. this repository and the five SDK repositories exist under one GitHub
-#      owner, with these names: tanzania-geo-js, tanzania-geo-python,
-#      tanzania-geo-php, tanzania-geo-laravel, tanzania-geo-dart;
-#   2. this workflow can read them. Public repositories need nothing more.
-#      Private ones need a token with read access to all six, stored as the
-#      secret INTEGRATION_READ_TOKEN and passed to each checkout step as
-#      `token: ${{ secrets.INTEGRATION_READ_TOKEN }}`.
+# NOT RUN ON GITHUB YET. It is started by hand, and it needs:
+#   1. this repository and the five SDK repositories under one GitHub owner,
+#      with these names: tanzania-geo-js, tanzania-geo-python,
+#      tanzania-geo-php, tanzania-geo-laravel, tanzania-geo-dart. They are,
+#      in the TanzaniaDevKit organization;
+#   2. read access to them. They are public, so nothing more is needed. If
+#      they were private, a token with read access to all six would have to be
+#      stored as the secret INTEGRATION_READ_TOKEN and passed to each checkout
+#      step as `token: ${{ secrets.INTEGRATION_READ_TOKEN }}`.
 #
 # It publishes nothing and writes to no repository. It installs no TanzaniaGeo
 # package from a registry: every SDK is used from its checkout.

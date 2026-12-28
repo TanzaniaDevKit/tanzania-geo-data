@@ -59,13 +59,13 @@ The Laravel package vendors only the contract fixtures: it holds no dataset and 
 
 | Asked of | Requests | Identical | Known deviation | Unexplained | Seconds |
 |---|---|---|---|---|---|
-| javascript: the built package (dist/index.js, ES module) | 157,530 | 157,530 | 0 | 0 | 36.1 |
-| python: the source package (src/tanzania_geo) | 157,530 | 157,530 | 0 | 0 | 197.4 |
-| php: the static TanzaniaGeo class | 157,530 | 157,530 | 0 | 0 | 33.1 |
-| laravel: GeoService resolved from a Laravel application | 157,530 | 157,530 | 0 | 0 | 33.3 |
-| laravel-facade: the Geo facade | 157,530 | 157,466 | 64 | 0 | 33.3 |
-| laravel-cached: GeoService with the result cache on, second (cached) answer | 31,506 | 31,506 | 0 | 0 | 8.0 |
-| dart: the package run on the Dart VM | 157,530 | 157,530 | 0 | 0 | 24.7 |
+| javascript: the built package (dist/index.js, ES module) | 157,530 | 157,530 | 0 | 0 | 35.8 |
+| python: the source package (src/tanzania_geo) | 157,530 | 157,530 | 0 | 0 | 198.9 |
+| php: the static TanzaniaGeo class | 157,530 | 157,530 | 0 | 0 | 33.0 |
+| laravel: GeoService resolved from a Laravel application | 157,530 | 157,530 | 0 | 0 | 33.2 |
+| laravel-facade: the Geo facade | 157,530 | 157,466 | 64 | 0 | 33.7 |
+| laravel-cached: GeoService with the result cache on, second (cached) answer | 31,506 | 31,506 | 0 | 0 | 8.1 |
+| dart: the package run on the Dart VM | 157,530 | 157,530 | 0 | 0 | 25.2 |
 
 | Category | Requests | Comparisons | Different |
 |---|---|---|---|
@@ -93,12 +93,12 @@ The Laravel package vendors only the contract fixtures: it holds no dataset and 
 | pass | javascript | package.json: name, version, no runtime dependencies, marked private | tanzania-geo 0.1.0, license UNLICENSED |
 | pass | javascript | builds |  |
 | pass | javascript | npm pack makes a tarball |  |
-| pass | javascript | the tarball holds only dist/, package.json, README.md and CHANGELOG.md | 7 files, 88.4 kB packed, 207.5 kB unpacked |
+| pass | javascript | the tarball holds only dist/, package.json, README.md and CHANGELOG.md | 7 files, 88.8 kB packed, 209.6 kB unpacked |
 | pass | javascript | npm installs the tarball into an empty project with network access denied | node_modules holds tanzania-geo and nothing else |
 | pass | javascript | the installed package (ES module) answers the contract cases with network access denied | 433 of 433 identical to the reference |
 | pass | javascript | the installed package also loads with require() (CommonJS) | [31,4080,"0.1.0"] |
 | pass | python | builds a wheel |  |
-| pass | python | the wheel holds only the tanzania_geo package | tanzania_geo-0.1.0-py3-none-any.whl, 10 files, 50.8 kB |
+| pass | python | the wheel holds only the tanzania_geo package | tanzania_geo-0.1.0-py3-none-any.whl, 10 files, 51.2 kB |
 | pass | python | wheel metadata: name, version, no runtime dependencies, upload blocked | Requires-Python >=3.10, classifier Private :: Do Not Upload |
 | pass | python | pip installs the wheel into a new virtual environment with no index and network access denied | the environment holds pip and tanzania-geo and nothing else |
 | pass | python | the installed wheel answers the contract cases with network access denied | 433 of 433 identical to the reference |
@@ -219,7 +219,7 @@ The Laravel package vendors only the contract fixtures: it holds no dataset and 
 | pass | data | its release check still refuses a release | exit 1, 2 reason(s) listed |
 | pass | php | its release check still refuses a release | exit 1, 4 reason(s) listed |
 | pass | laravel | its release check still refuses a release | exit 1, 5 reason(s) listed |
-| pass | dart | its release check still refuses a release | exit 1, 5 reason(s) listed |
+| pass | dart | its release check still refuses a release | exit 1, 4 reason(s) listed |
 | pass | javascript | npm publish is blocked by "private": true |  |
 | pass | python | PyPI upload is blocked by the Private :: Do Not Upload classifier |  |
 | pass | dart | pub.dev publishing is blocked by publish_to: none |  |
@@ -330,7 +330,7 @@ The Laravel package vendors only the contract fixtures: it holds no dataset and 
 | pass | python | python -m ruff format --check . | 0 s |
 | pass | python | python -m mypy | 0 s |
 | pass | python | python -m pytest | 1 s; test counts reported: 564 |
-| pass | python | python scripts/check_package.py | 6 s |
+| pass | python | python scripts/check_package.py | 7 s |
 | pass | php | composer check | 12 s; test counts reported: 481 |
 | pass | laravel | composer check | 41 s; test counts reported: 946 |
 | pass | dart | dart run tool/check.dart --web | 93 s; test counts reported: 541, 526, 526 |

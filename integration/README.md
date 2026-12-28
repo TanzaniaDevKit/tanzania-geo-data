@@ -138,5 +138,6 @@ build backend, and creating a new Laravel application fetches Laravel.
 ## In CI
 
 `.github/workflows/integration.yml` runs the stages that work on Linux. It is
-started by hand, and it has never been run: it needs all six repositories to
-exist under one GitHub owner. See the comments at the top of that file.
+started by hand and has not been run on GitHub yet. It checks out all six
+repositories from the GitHub owner of this one. See the comments at the top of
+that file.

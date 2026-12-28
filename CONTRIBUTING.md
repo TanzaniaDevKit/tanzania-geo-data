@@ -16,9 +16,14 @@ documentation, and integrations that use the data.
 | Fix something yourself | Open a pull request; see below |
 | Report a security problem | Follow [SECURITY.md](SECURITY.md); do not open a public issue |
 
-A problem with one SDK (JavaScript, Python, PHP, Laravel, Dart) belongs in that
-SDK's repository. A problem with the documentation site belongs in
-`tanzania-geo-docs`.
+A problem with one SDK belongs in that SDK's repository:
+[JavaScript](https://github.com/TanzaniaDevKit/tanzania-geo-js/issues),
+[Python](https://github.com/TanzaniaDevKit/tanzania-geo-python/issues),
+[PHP](https://github.com/TanzaniaDevKit/tanzania-geo-php/issues),
+[Laravel](https://github.com/TanzaniaDevKit/tanzania-geo-laravel/issues) or
+[Dart](https://github.com/TanzaniaDevKit/tanzania-geo-dart/issues).
+A problem with the documentation site belongs in
+[tanzania-geo-docs](https://github.com/TanzaniaDevKit/tanzania-geo-docs/issues).
 
 The most valuable contribution is **local knowledge backed by a source others can
 check**: a ward that is misspelled, missing, duplicated or under the wrong
