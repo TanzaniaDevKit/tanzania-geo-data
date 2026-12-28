@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "district.schema.json",
+  "title": "District",
+  "description": "A second-level area. The source labels this level 'district'; some entries appear to be councils. See docs/data-model.md.",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^TZ-DIS-[A-Z0-9]+(-[A-Z0-9]+)*$",
+      "description": "Stable TanzaniaGeo identifier of the district. Opaque: never parse it, and never treat it as a government code."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^\\S(.*\\S)?$",
+      "description": "Display name. Never empty, no surrounding whitespace."
+    },
+    "level": {
+      "const": "district"
+    },
+    "country_code": {
+      "const": "TZ",
+      "description": "ISO 3166-1 alpha-2 country code."
+    },
+    "parent_id": {
+      "type": "string",
+      "pattern": "^TZ-REG-[A-Z0-9]+(-[A-Z0-9]+)*$",
+      "description": "Stable TanzaniaGeo identifier of the parent record (always equal to region_id). Opaque: never parse it, and never treat it as a government code."
+    },
+    "region_id": {
+      "type": "string",
+      "pattern": "^TZ-REG-[A-Z0-9]+(-[A-Z0-9]+)*$",
+      "description": "Stable TanzaniaGeo identifier of the region this district belongs to. Opaque: never parse it, and never treat it as a government code."
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "level",
+    "country_code",
+    "parent_id",
+    "region_id"
+  ],
+  "additionalProperties": false
+}

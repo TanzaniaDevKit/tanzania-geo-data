@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "location.schema.json",
+  "title": "Location",
+  "description": "Any record of the dataset. Every level shares id, name, level, country_code and parent_id, so generic code can walk the hierarchy without knowing the levels.",
+  "oneOf": [
+    {
+      "$ref": "region.schema.json"
+    },
+    {
+      "$ref": "district.schema.json"
+    },
+    {
+      "$ref": "ward.schema.json"
+    }
+  ]
+}

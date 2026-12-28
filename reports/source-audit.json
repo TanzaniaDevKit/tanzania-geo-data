@@ -1,0 +1,2012 @@
+{
+  "report": "source-audit",
+  "source": {
+    "path": "data/source/tanzania_locations.csv",
+    "sha256": "628c83ac66ab162400bdac81844aacad177fb37839f04c8af063b3f61841a11e",
+    "bytes": 96526,
+    "byte_order_mark": false,
+    "encoding": "utf-8",
+    "non_ascii_bytes": 18,
+    "line_endings": {
+      "lf": 4084,
+      "crlf": 0
+    },
+    "ends_with_newline": true,
+    "delimiter": "comma",
+    "header": [
+      "region",
+      "district",
+      "ward"
+    ],
+    "data_rows": 4083
+  },
+  "statistics": {
+    "data_rows": 4083,
+    "regions": 31,
+    "district_values": 156,
+    "distinct_district_names": 156,
+    "distinct_ward_records": 4080,
+    "distinct_ward_names": 3768,
+    "district_names_under_more_than_one_region": [],
+    "per_region": {
+      "ARUSHA": {
+        "district_values": 6,
+        "ward_rows": 158
+      },
+      "DAR ES SALAAM": {
+        "district_values": 5,
+        "ward_rows": 102
+      },
+      "DODOMA": {
+        "district_values": 7,
+        "ward_rows": 209
+      },
+      "GEITA": {
+        "district_values": 5,
+        "ward_rows": 122
+      },
+      "IRINGA": {
+        "district_values": 3,
+        "ward_rows": 106
+      },
+      "KAGERA": {
+        "district_values": 7,
+        "ward_rows": 192
+      },
+      "KASKAZINI PEMBA": {
+        "district_values": 2,
+        "ward_rows": 18
+      },
+      "KASKAZINI UNGUJA": {
+        "district_values": 2,
+        "ward_rows": 17
+      },
+      "KATAVI": {
+        "district_values": 4,
+        "ward_rows": 58
+      },
+      "KIGOMA": {
+        "district_values": 7,
+        "ward_rows": 139
+      },
+      "KILIMANJARO": {
+        "district_values": 6,
+        "ward_rows": 169
+      },
+      "KUSINI PEMBA": {
+        "district_values": 2,
+        "ward_rows": 20
+      },
+      "KUSINI UNGUJA": {
+        "district_values": 2,
+        "ward_rows": 12
+      },
+      "LINDI": {
+        "district_values": 5,
+        "ward_rows": 152
+      },
+      "MANYARA": {
+        "district_values": 5,
+        "ward_rows": 144
+      },
+      "MARA": {
+        "district_values": 6,
+        "ward_rows": 178
+      },
+      "MBEYA": {
+        "district_values": 6,
+        "ward_rows": 179
+      },
+      "MJINI MAGHARIBI": {
+        "district_values": 3,
+        "ward_rows": 45
+      },
+      "MOROGORO": {
+        "district_values": 7,
+        "ward_rows": 214
+      },
+      "MTWARA": {
+        "district_values": 7,
+        "ward_rows": 193
+      },
+      "MWANZA": {
+        "district_values": 7,
+        "ward_rows": 192
+      },
+      "NJOMBE": {
+        "district_values": 4,
+        "ward_rows": 110
+      },
+      "PWANI": {
+        "district_values": 8,
+        "ward_rows": 133
+      },
+      "RUKWA": {
+        "district_values": 3,
+        "ward_rows": 97
+      },
+      "RUVUMA": {
+        "district_values": 5,
+        "ward_rows": 173
+      },
+      "SHINYANGA": {
+        "district_values": 3,
+        "ward_rows": 130
+      },
+      "SIMIYU": {
+        "district_values": 5,
+        "ward_rows": 133
+      },
+      "SINGIDA": {
+        "district_values": 5,
+        "ward_rows": 137
+      },
+      "SONGWE": {
+        "district_values": 4,
+        "ward_rows": 94
+      },
+      "TABORA": {
+        "district_values": 7,
+        "ward_rows": 212
+      },
+      "TANGA": {
+        "district_values": 8,
+        "ward_rows": 245
+      }
+    },
+    "ward_rows_per_district": {
+      "ARUSHA / ARUMERU": 53,
+      "ARUSHA / ARUSHA": 25,
+      "ARUSHA / KARATU": 14,
+      "ARUSHA / LONGIDO": 18,
+      "ARUSHA / MONDULI": 20,
+      "ARUSHA / NGORONGORO": 28,
+      "DAR ES SALAAM / ILALA": 36,
+      "DAR ES SALAAM / KIGAMBONI": 9,
+      "DAR ES SALAAM / KINONDONI": 20,
+      "DAR ES SALAAM / TEMEKE": 23,
+      "DAR ES SALAAM / UBUNGO": 14,
+      "DODOMA / BAHI": 22,
+      "DODOMA / CHAMWINO": 36,
+      "DODOMA / CHEMBA": 26,
+      "DODOMA / DODOMA": 41,
+      "DODOMA / KONDOA": 29,
+      "DODOMA / KONGWA": 22,
+      "DODOMA / MPWAPWA": 33,
+      "GEITA / BUKOMBE": 17,
+      "GEITA / CHATO": 23,
+      "GEITA / GEITA": 50,
+      "GEITA / MBOGWE": 17,
+      "GEITA / NYANG'HWALE": 15,
+      "IRINGA / IRINGA": 46,
+      "IRINGA / KILOLO": 24,
+      "IRINGA / MUFINDI": 36,
+      "KAGERA / BIHARAMULO": 17,
+      "KAGERA / BUKOBA": 43,
+      "KAGERA / KARAGWE": 23,
+      "KAGERA / KYERWA": 24,
+      "KAGERA / MISSENYI": 20,
+      "KAGERA / MULEBA": 43,
+      "KAGERA / NGARA": 22,
+      "KASKAZINI PEMBA / MICHEWENI": 8,
+      "KASKAZINI PEMBA / WETE": 10,
+      "KASKAZINI UNGUJA / KASKAZINI A": 10,
+      "KASKAZINI UNGUJA / KASKAZINI B": 7,
+      "KATAVI / MLELE": 15,
+      "KATAVI / MPANDA": 12,
+      "KATAVI / MPANDA CBD": 15,
+      "KATAVI / TANGANYIKA": 16,
+      "KIGOMA / BUHIGWE": 20,
+      "KIGOMA / KAKONKO": 13,
+      "KIGOMA / KASULU": 36,
+      "KIGOMA / KIBONDO": 19,
+      "KIGOMA / KIGOMA": 16,
+      "KIGOMA / KIGOMA CBD": 19,
+      "KIGOMA / UVINZA": 16,
+      "KILIMANJARO / HAI": 17,
+      "KILIMANJARO / MOSHI": 53,
+      "KILIMANJARO / MWANGA": 20,
+      "KILIMANJARO / ROMBO": 28,
+      "KILIMANJARO / SAME": 34,
+      "KILIMANJARO / SIHA": 17,
+      "KUSINI PEMBA / CHAKECHAKE": 10,
+      "KUSINI PEMBA / MKOANI": 10,
+      "KUSINI UNGUJA / KATI": 8,
+      "KUSINI UNGUJA / KUSINI": 4,
+      "LINDI / KILWA": 23,
+      "LINDI / LINDI": 51,
+      "LINDI / LIWALE": 20,
+      "LINDI / NACHINGWEA": 36,
+      "LINDI / RUANGWA": 22,
+      "MANYARA / BABATI": 33,
+      "MANYARA / HANANG'": 33,
+      "MANYARA / KITETO": 23,
+      "MANYARA / MBULU": 37,
+      "MANYARA / SIMANJIRO": 18,
+      "MARA / BUNDA": 33,
+      "MARA / BUTIAMA": 18,
+      "MARA / MUSOMA": 37,
+      "MARA / RORYA": 26,
+      "MARA / SERENGETI": 30,
+      "MARA / TARIME": 34,
+      "MBEYA / CHUNYA": 20,
+      "MBEYA / KYELA": 33,
+      "MBEYA / MBARALI": 20,
+      "MBEYA / MBEYA": 28,
+      "MBEYA / MBEYA CBD": 36,
+      "MBEYA / RUNGWE": 42,
+      "MJINI MAGHARIBI / MAGHARIBI A": 12,
+      "MJINI MAGHARIBI / MAGHARIBI B": 15,
+      "MJINI MAGHARIBI / MJINI": 18,
+      "MOROGORO / GAIRO": 18,
+      "MOROGORO / KILOMBERO": 35,
+      "MOROGORO / KILOSA": 40,
+      "MOROGORO / MALINYI": 10,
+      "MOROGORO / MOROGORO": 60,
+      "MOROGORO / MVOMERO": 30,
+      "MOROGORO / ULANGA": 21,
+      "MTWARA / DINDUMA SHULENI": 1,
+      "MTWARA / MAGOMBYA": 1,
+      "MTWARA / MASASI": 48,
+      "MTWARA / MTWARA": 56,
+      "MTWARA / NANYUMBU": 17,
+      "MTWARA / NEWALA": 38,
+      "MTWARA / TANDAHIMBA": 32,
+      "MWANZA / ILEMELA": 19,
+      "MWANZA / KWIMBA": 30,
+      "MWANZA / MAGU": 25,
+      "MWANZA / MISUNGWI": 27,
+      "MWANZA / NYAMAGANA": 18,
+      "MWANZA / SENGEREMA": 48,
+      "MWANZA / UKEREWE": 25,
+      "NJOMBE / LUDEWA": 26,
+      "NJOMBE / MAKETE": 23,
+      "NJOMBE / NJOMBE": 37,
+      "NJOMBE / WANGING'OMBE": 24,
+      "PWANI / BAGAMOYO": 26,
+      "PWANI / KIBAHA": 14,
+      "PWANI / KIBAHA CBD": 14,
+      "PWANI / KIBITI": 16,
+      "PWANI / KISARAWE": 17,
+      "PWANI / MAFIA": 8,
+      "PWANI / MKURANGA": 25,
+      "PWANI / RUFIJI": 13,
+      "RUKWA / KALAMBO": 23,
+      "RUKWA / NKASI": 28,
+      "RUKWA / SUMBAWANGA": 46,
+      "RUVUMA / MBINGA": 48,
+      "RUVUMA / NAMTUMBO": 21,
+      "RUVUMA / NYASA": 20,
+      "RUVUMA / SONGEA": 45,
+      "RUVUMA / TUNDURU": 39,
+      "SHINYANGA / KAHAMA": 58,
+      "SHINYANGA / KISHAPU": 29,
+      "SHINYANGA / SHINYANGA": 43,
+      "SIMIYU / BARIADI": 31,
+      "SIMIYU / BUSEGA": 15,
+      "SIMIYU / ITILIMA": 22,
+      "SIMIYU / MASWA": 36,
+      "SIMIYU / MEATU": 29,
+      "SINGIDA / IKUNGI": 28,
+      "SINGIDA / IRAMBA": 20,
+      "SINGIDA / MANYONI": 32,
+      "SINGIDA / MKALAMA": 18,
+      "SINGIDA / SINGIDA": 39,
+      "SONGWE / ILEJE": 18,
+      "SONGWE / MBOZI": 29,
+      "SONGWE / MOMBA": 29,
+      "SONGWE / SONGWE": 18,
+      "TABORA / IGUNGA": 35,
+      "TABORA / KALIUA": 28,
+      "TABORA / NZEGA": 46,
+      "TABORA / SIKONGE": 20,
+      "TABORA / TABORA CBD": 29,
+      "TABORA / URAMBO": 18,
+      "TABORA / UYUI": 36,
+      "TANGA / HANDENI": 33,
+      "TANGA / KILINDI": 21,
+      "TANGA / KOROGWE": 40,
+      "TANGA / LUSHOTO": 51,
+      "TANGA / MKINGA": 22,
+      "TANGA / MUHEZA": 37,
+      "TANGA / PANGANI": 14,
+      "TANGA / TANGA": 27
+    }
+  },
+  "anomaly_summary": {
+    "EMPTY_FIELD": {
+      "count": 2,
+      "severity": "error",
+      "description": "A region, district or ward value is empty."
+    },
+    "EXACT_DUPLICATE_ROW": {
+      "count": 1,
+      "severity": "error",
+      "description": "The same region, district and ward appear on more than one line."
+    },
+    "SIBLING_NAMES_DIFFER_ONLY_BY_PUNCTUATION": {
+      "count": 1,
+      "severity": "warning",
+      "description": "Two wards of one district differ only by spacing or punctuation; they may be one ward recorded twice."
+    },
+    "NON_STANDARD_DISTRICT_LABEL": {
+      "count": 5,
+      "severity": "warning",
+      "description": "District name ends in 'CBD', which is not an official administrative term."
+    },
+    "UNUSUAL_NAME_TOKEN": {
+      "count": 2,
+      "severity": "warning",
+      "description": "Ward name contains a token that is unusual for a place name."
+    },
+    "SIBLING_NAMES_EDIT_DISTANCE_1": {
+      "count": 24,
+      "severity": "info",
+      "description": "Two wards of one district differ by a single character. Most such pairs are genuinely different wards; some may be spelling variants."
+    },
+    "TYPOGRAPHIC_APOSTROPHE": {
+      "count": 6,
+      "severity": "info",
+      "description": "Name uses a typographic quote (U+2018/U+2019) where the rest of the file uses the ASCII apostrophe."
+    },
+    "MIXED_CASE": {
+      "count": 32,
+      "severity": "info",
+      "description": "Name is not fully upper-case, unlike the rest of the file."
+    },
+    "UNUSUAL_CHARACTERS": {
+      "count": 15,
+      "severity": "info",
+      "description": "Name contains digits, quotes, brackets, slashes, dots or hyphens."
+    },
+    "ROW_OUT_OF_ORDER": {
+      "count": 6,
+      "severity": "info",
+      "description": "Row sorts before the previous row (the file is otherwise sorted)."
+    },
+    "DISTRICT_NAME_EQUALS_REGION_NAME": {
+      "count": 14,
+      "severity": "info",
+      "description": "District shares its region's name. Normal in Tanzania; listed because the two must never be matched by name alone."
+    },
+    "WARD_NAME_REPEATED_ACROSS_DISTRICTS": {
+      "count": 1,
+      "severity": "info",
+      "description": "Ward name occurs in more than one district. Normal; ward names are only unique within a district."
+    }
+  },
+  "anomalies": [
+    {
+      "code": "EMPTY_FIELD",
+      "severity": "error",
+      "lines": [
+        2236
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MTWARA",
+        "district": "DINDUMA SHULENI",
+        "ward": ""
+      }
+    },
+    {
+      "code": "EMPTY_FIELD",
+      "severity": "error",
+      "lines": [
+        2237
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MTWARA",
+        "district": "MAGOMBYA",
+        "ward": ""
+      }
+    },
+    {
+      "code": "EXACT_DUPLICATE_ROW",
+      "severity": "error",
+      "lines": [
+        2694,
+        2695
+      ],
+      "record": {
+        "region": "NJOMBE",
+        "district": "NJOMBE",
+        "ward": "MJIMWEMA"
+      }
+    },
+    {
+      "code": "SIBLING_NAMES_DIFFER_ONLY_BY_PUNCTUATION",
+      "severity": "warning",
+      "lines": [
+        1594,
+        1595
+      ],
+      "region": "MANYARA",
+      "district": "MBULU",
+      "wards": [
+        "SANU BARAY",
+        "SANUBARAY"
+      ]
+    },
+    {
+      "code": "NON_STANDARD_DISTRICT_LABEL",
+      "severity": "warning",
+      "lines": [
+        953
+      ],
+      "region": "KATAVI",
+      "district": "MPANDA CBD",
+      "ward_rows": 15,
+      "plain_counterpart_exists": true
+    },
+    {
+      "code": "NON_STANDARD_DISTRICT_LABEL",
+      "severity": "warning",
+      "lines": [
+        1088
+      ],
+      "region": "KIGOMA",
+      "district": "KIGOMA CBD",
+      "ward_rows": 19,
+      "plain_counterpart_exists": true
+    },
+    {
+      "code": "NON_STANDARD_DISTRICT_LABEL",
+      "severity": "warning",
+      "lines": [
+        1899
+      ],
+      "region": "MBEYA",
+      "district": "MBEYA CBD",
+      "ward_rows": 36,
+      "plain_counterpart_exists": true
+    },
+    {
+      "code": "NON_STANDARD_DISTRICT_LABEL",
+      "severity": "warning",
+      "lines": [
+        2771
+      ],
+      "region": "PWANI",
+      "district": "KIBAHA CBD",
+      "ward_rows": 14,
+      "plain_counterpart_exists": true
+    },
+    {
+      "code": "NON_STANDARD_DISTRICT_LABEL",
+      "severity": "warning",
+      "lines": [
+        3757
+      ],
+      "region": "TABORA",
+      "district": "TABORA CBD",
+      "ward_rows": 29,
+      "plain_counterpart_exists": false
+    },
+    {
+      "code": "UNUSUAL_NAME_TOKEN",
+      "severity": "warning",
+      "lines": [
+        71
+      ],
+      "tokens": [
+        "JR"
+      ],
+      "record": {
+        "region": "ARUSHA",
+        "district": "ARUSHA",
+        "ward": "OSUNYAI JR"
+      }
+    },
+    {
+      "code": "UNUSUAL_NAME_TOKEN",
+      "severity": "warning",
+      "lines": [
+        79
+      ],
+      "tokens": [
+        "LTD"
+      ],
+      "record": {
+        "region": "ARUSHA",
+        "district": "ARUSHA",
+        "ward": "UNGA LTD"
+      }
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        776,
+        777
+      ],
+      "region": "KAGERA",
+      "district": "KARAGWE",
+      "wards": [
+        "NYAKABANGA",
+        "NYAKAHANGA"
+      ]
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        789,
+        793
+      ],
+      "region": "KAGERA",
+      "district": "KYERWA",
+      "wards": [
+        "KAMULI",
+        "KIMULI"
+      ]
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        1415,
+        1416
+      ],
+      "region": "LINDI",
+      "district": "LIWALE",
+      "wards": [
+        "NANGANDO",
+        "NANGANO"
+      ]
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        1480,
+        1493
+      ],
+      "region": "MANYARA",
+      "district": "BABATI",
+      "wards": [
+        "BAGARA",
+        "MAGARA"
+      ]
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        1586,
+        1587
+      ],
+      "region": "MANYARA",
+      "district": "MBULU",
+      "wards": [
+        "MARANG",
+        "MARANGW"
+      ]
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        1688,
+        1689
+      ],
+      "region": "MARA",
+      "district": "MUSOMA",
+      "wards": [
+        "MAKOJO",
+        "MAKOKO"
+      ]
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        1712,
+        1723
+      ],
+      "region": "MARA",
+      "district": "RORYA",
+      "wards": [
+        "IKOMA",
+        "MKOMA"
+      ]
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        1902,
+        1903
+      ],
+      "region": "MBEYA",
+      "district": "MBEYA CBD",
+      "wards": [
+        "IGANJO",
+        "IGANZO"
+      ]
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        2032,
+        2034
+      ],
+      "region": "MOROGORO",
+      "district": "GAIRO",
+      "wards": [
+        "MADEGE",
+        "MANDEGE"
+      ]
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        2055,
+        2056
+      ],
+      "region": "MOROGORO",
+      "district": "KILOMBERO",
+      "wards": [
+        "MANG'ULA",
+        "MANG'ULA \"B\""
+      ]
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        2079,
+        2085
+      ],
+      "region": "MOROGORO",
+      "district": "KILOSA",
+      "wards": [
+        "KIDETE",
+        "KITETE"
+      ]
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        2082,
+        2083
+      ],
+      "region": "MOROGORO",
+      "district": "KILOSA",
+      "wards": [
+        "KIMAMBA A",
+        "KIMAMBA B"
+      ]
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        2099,
+        2105
+      ],
+      "region": "MOROGORO",
+      "district": "KILOSA",
+      "wards": [
+        "MBUMI",
+        "MVUMI"
+      ]
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        2154,
+        2155
+      ],
+      "region": "MOROGORO",
+      "district": "MOROGORO",
+      "wards": [
+        "MAFIGA",
+        "MAFISA"
+      ]
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        2159,
+        2167
+      ],
+      "region": "MOROGORO",
+      "district": "MOROGORO",
+      "wards": [
+        "MBUYUNI",
+        "MKUYUNI"
+      ]
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        2373,
+        2374
+      ],
+      "region": "MTWARA",
+      "district": "NEWALA",
+      "wards": [
+        "MCHOLI I",
+        "MCHOLI II"
+      ]
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        2568,
+        2569
+      ],
+      "region": "MWANZA",
+      "district": "SENGEREMA",
+      "wards": [
+        "KALBEZO",
+        "KALEBEZO"
+      ]
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        2719,
+        2722
+      ],
+      "region": "NJOMBE",
+      "district": "WANGING'OMBE",
+      "wards": [
+        "MAKOGA",
+        "MKOGA"
+      ]
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        2991,
+        2992
+      ],
+      "region": "RUVUMA",
+      "district": "MBINGA",
+      "wards": [
+        "MBINGA MJINI",
+        "MBINGA MJINI B"
+      ]
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        3521,
+        3522
+      ],
+      "region": "SINGIDA",
+      "district": "SINGIDA",
+      "wards": [
+        "MUGHANGA",
+        "MUGHUNGA"
+      ]
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        3675,
+        3681
+      ],
+      "region": "TABORA",
+      "district": "KALIUA",
+      "wards": [
+        "MILAMBO",
+        "SILAMBO"
+      ]
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        3716,
+        3720
+      ],
+      "region": "TABORA",
+      "district": "NZEGA",
+      "wards": [
+        "MWAMALA",
+        "MWASALA"
+      ]
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        3743,
+        3745
+      ],
+      "region": "TABORA",
+      "district": "SIKONGE",
+      "wards": [
+        "Kipanga",
+        "Kisanga"
+      ]
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        3936,
+        3937
+      ],
+      "region": "TANGA",
+      "district": "LUSHOTO",
+      "wards": [
+        "DULE 'M'",
+        "DULE \"B\""
+      ]
+    },
+    {
+      "code": "TYPOGRAPHIC_APOSTROPHE",
+      "severity": "info",
+      "lines": [
+        455
+      ],
+      "field": "ward",
+      "record": {
+        "region": "DODOMA",
+        "district": "MPWAPWA",
+        "ward": "MANG’ALIZA"
+      }
+    },
+    {
+      "code": "TYPOGRAPHIC_APOSTROPHE",
+      "severity": "info",
+      "lines": [
+        483
+      ],
+      "field": "ward",
+      "record": {
+        "region": "GEITA",
+        "district": "BUKOMBE",
+        "ward": "NG’ANZO"
+      }
+    },
+    {
+      "code": "TYPOGRAPHIC_APOSTROPHE",
+      "severity": "info",
+      "lines": [
+        1815
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MBEYA",
+        "district": "CHUNYA",
+        "ward": "NKUNG’UNGU"
+      }
+    },
+    {
+      "code": "TYPOGRAPHIC_APOSTROPHE",
+      "severity": "info",
+      "lines": [
+        2112
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MOROGORO",
+        "district": "KILOSA",
+        "ward": "ULELING’OMBE"
+      }
+    },
+    {
+      "code": "TYPOGRAPHIC_APOSTROPHE",
+      "severity": "info",
+      "lines": [
+        3314
+      ],
+      "field": "ward",
+      "record": {
+        "region": "SIMIYU",
+        "district": "ITILIMA",
+        "ward": "KINANG’WELI"
+      }
+    },
+    {
+      "code": "TYPOGRAPHIC_APOSTROPHE",
+      "severity": "info",
+      "lines": [
+        4046
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TANGA",
+        "district": "PANGANI",
+        "ward": "KIMANG’A"
+      }
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        1942
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MBEYA",
+        "district": "RUNGWE",
+        "ward": "Isange"
+      }
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        1945
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MBEYA",
+        "district": "RUNGWE",
+        "ward": "Itete"
+      }
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        1946
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MBEYA",
+        "district": "RUNGWE",
+        "ward": "Kabula"
+      }
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        1947
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MBEYA",
+        "district": "RUNGWE",
+        "ward": "Kambasegela"
+      }
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        1948
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MBEYA",
+        "district": "RUNGWE",
+        "ward": "Kandete"
+      }
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        1951
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MBEYA",
+        "district": "RUNGWE",
+        "ward": "Kisegese"
+      }
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        1956
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MBEYA",
+        "district": "RUNGWE",
+        "ward": "Lufilyo"
+      }
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        1960
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MBEYA",
+        "district": "RUNGWE",
+        "ward": "Luteba"
+      }
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        1961
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MBEYA",
+        "district": "RUNGWE",
+        "ward": "Lwangwa"
+      }
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        1968
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MBEYA",
+        "district": "RUNGWE",
+        "ward": "Mpata"
+      }
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        1969
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MBEYA",
+        "district": "RUNGWE",
+        "ward": "Mpombo"
+      }
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        1974
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MBEYA",
+        "district": "RUNGWE",
+        "ward": "Ntaba"
+      }
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3737
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Chabutwa"
+      }
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3738
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Igigwa"
+      }
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3739
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Ipole"
+      }
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3740
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Kiloleli"
+      }
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3741
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Kiloli"
+      }
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3742
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Kilumbi"
+      }
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3743
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Kipanga"
+      }
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3744
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Kipili"
+      }
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3745
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Kisanga"
+      }
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3746
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Kitunda"
+      }
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3747
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Misheni"
+      }
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3748
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Mkolye"
+      }
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3749
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Mole"
+      }
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3750
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Mpombwe"
+      }
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3751
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Ngoywa"
+      }
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3752
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Nyahua"
+      }
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3753
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Pangale"
+      }
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3754
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Sikonge"
+      }
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3755
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Tutuo"
+      }
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3756
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Usunga"
+      }
+    },
+    {
+      "code": "UNUSUAL_CHARACTERS",
+      "severity": "info",
+      "lines": [
+        153
+      ],
+      "field": "ward",
+      "record": {
+        "region": "ARUSHA",
+        "district": "NGORONGORO",
+        "ward": "OLORIEN-MAGAIDURU"
+      }
+    },
+    {
+      "code": "UNUSUAL_CHARACTERS",
+      "severity": "info",
+      "lines": [
+        855
+      ],
+      "field": "ward",
+      "record": {
+        "region": "KAGERA",
+        "district": "MULEBA",
+        "ward": "MAGATA/KARUTANGA"
+      }
+    },
+    {
+      "code": "UNUSUAL_CHARACTERS",
+      "severity": "info",
+      "lines": [
+        1164
+      ],
+      "field": "ward",
+      "record": {
+        "region": "KILIMANJARO",
+        "district": "MOSHI",
+        "ward": "LONGUO 'B'"
+      }
+    },
+    {
+      "code": "UNUSUAL_CHARACTERS",
+      "severity": "info",
+      "lines": [
+        1240
+      ],
+      "field": "ward",
+      "record": {
+        "region": "KILIMANJARO",
+        "district": "ROMBO",
+        "ward": "USHIRI/IKUINI"
+      }
+    },
+    {
+      "code": "UNUSUAL_CHARACTERS",
+      "severity": "info",
+      "lines": [
+        1246
+      ],
+      "field": "ward",
+      "record": {
+        "region": "KILIMANJARO",
+        "district": "SAME",
+        "ward": "GAVAO - SAWENI"
+      }
+    },
+    {
+      "code": "UNUSUAL_CHARACTERS",
+      "severity": "info",
+      "lines": [
+        1405
+      ],
+      "field": "ward",
+      "record": {
+        "region": "LINDI",
+        "district": "LIWALE",
+        "ward": "LIWALE 'B'"
+      }
+    },
+    {
+      "code": "UNUSUAL_CHARACTERS",
+      "severity": "info",
+      "lines": [
+        1466
+      ],
+      "field": "ward",
+      "record": {
+        "region": "LINDI",
+        "district": "RUANGWA",
+        "ward": "MBWEMKURU (MACHANG'ANJA)"
+      }
+    },
+    {
+      "code": "UNUSUAL_CHARACTERS",
+      "severity": "info",
+      "lines": [
+        1615
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MANYARA",
+        "district": "SIMANJIRO",
+        "ward": "OLJORO NO.5"
+      }
+    },
+    {
+      "code": "UNUSUAL_CHARACTERS",
+      "severity": "info",
+      "lines": [
+        1898
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MBEYA",
+        "district": "MBEYA",
+        "ward": "UTENGULE /USONGWE"
+      }
+    },
+    {
+      "code": "UNUSUAL_CHARACTERS",
+      "severity": "info",
+      "lines": [
+        2056
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MOROGORO",
+        "district": "KILOMBERO",
+        "ward": "MANG'ULA \"B\""
+      }
+    },
+    {
+      "code": "UNUSUAL_CHARACTERS",
+      "severity": "info",
+      "lines": [
+        2401
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MTWARA",
+        "district": "TANDAHIMBA",
+        "ward": "KITAMA 1"
+      }
+    },
+    {
+      "code": "UNUSUAL_CHARACTERS",
+      "severity": "info",
+      "lines": [
+        3214
+      ],
+      "field": "ward",
+      "record": {
+        "region": "SHINYANGA",
+        "district": "KISHAPU",
+        "ward": "SEKE-BUGORO"
+      }
+    },
+    {
+      "code": "UNUSUAL_CHARACTERS",
+      "severity": "info",
+      "lines": [
+        3783
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "TABORA CBD",
+        "ward": "TAMBUKA-RELI"
+      }
+    },
+    {
+      "code": "UNUSUAL_CHARACTERS",
+      "severity": "info",
+      "lines": [
+        3936
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TANGA",
+        "district": "LUSHOTO",
+        "ward": "DULE 'M'"
+      }
+    },
+    {
+      "code": "UNUSUAL_CHARACTERS",
+      "severity": "info",
+      "lines": [
+        3937
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TANGA",
+        "district": "LUSHOTO",
+        "ward": "DULE \"B\""
+      }
+    },
+    {
+      "code": "ROW_OUT_OF_ORDER",
+      "severity": "info",
+      "lines": [
+        1943
+      ],
+      "previous": [
+        "MBEYA",
+        "RUNGWE",
+        "Isange"
+      ],
+      "current": [
+        "MBEYA",
+        "RUNGWE",
+        "ISONGOLE"
+      ]
+    },
+    {
+      "code": "ROW_OUT_OF_ORDER",
+      "severity": "info",
+      "lines": [
+        1949
+      ],
+      "previous": [
+        "MBEYA",
+        "RUNGWE",
+        "Kandete"
+      ],
+      "current": [
+        "MBEYA",
+        "RUNGWE",
+        "KAWETELE"
+      ]
+    },
+    {
+      "code": "ROW_OUT_OF_ORDER",
+      "severity": "info",
+      "lines": [
+        1952
+      ],
+      "previous": [
+        "MBEYA",
+        "RUNGWE",
+        "Kisegese"
+      ],
+      "current": [
+        "MBEYA",
+        "RUNGWE",
+        "KISIBA"
+      ]
+    },
+    {
+      "code": "ROW_OUT_OF_ORDER",
+      "severity": "info",
+      "lines": [
+        1957
+      ],
+      "previous": [
+        "MBEYA",
+        "RUNGWE",
+        "Lufilyo"
+      ],
+      "current": [
+        "MBEYA",
+        "RUNGWE",
+        "LUFINGO"
+      ]
+    },
+    {
+      "code": "ROW_OUT_OF_ORDER",
+      "severity": "info",
+      "lines": [
+        1970
+      ],
+      "previous": [
+        "MBEYA",
+        "RUNGWE",
+        "Mpombo"
+      ],
+      "current": [
+        "MBEYA",
+        "RUNGWE",
+        "MPUGUSO"
+      ]
+    },
+    {
+      "code": "ROW_OUT_OF_ORDER",
+      "severity": "info",
+      "lines": [
+        3937
+      ],
+      "previous": [
+        "TANGA",
+        "LUSHOTO",
+        "DULE 'M'"
+      ],
+      "current": [
+        "TANGA",
+        "LUSHOTO",
+        "DULE \"B\""
+      ]
+    },
+    {
+      "code": "DISTRICT_NAME_EQUALS_REGION_NAME",
+      "severity": "info",
+      "lines": [
+        55
+      ],
+      "region": "ARUSHA",
+      "district": "ARUSHA"
+    },
+    {
+      "code": "DISTRICT_NAME_EQUALS_REGION_NAME",
+      "severity": "info",
+      "lines": [
+        346
+      ],
+      "region": "DODOMA",
+      "district": "DODOMA"
+    },
+    {
+      "code": "DISTRICT_NAME_EQUALS_REGION_NAME",
+      "severity": "info",
+      "lines": [
+        511
+      ],
+      "region": "GEITA",
+      "district": "GEITA"
+    },
+    {
+      "code": "DISTRICT_NAME_EQUALS_REGION_NAME",
+      "severity": "info",
+      "lines": [
+        593
+      ],
+      "region": "IRINGA",
+      "district": "IRINGA"
+    },
+    {
+      "code": "DISTRICT_NAME_EQUALS_REGION_NAME",
+      "severity": "info",
+      "lines": [
+        1072
+      ],
+      "region": "KIGOMA",
+      "district": "KIGOMA"
+    },
+    {
+      "code": "DISTRICT_NAME_EQUALS_REGION_NAME",
+      "severity": "info",
+      "lines": [
+        1347
+      ],
+      "region": "LINDI",
+      "district": "LINDI"
+    },
+    {
+      "code": "DISTRICT_NAME_EQUALS_REGION_NAME",
+      "severity": "info",
+      "lines": [
+        1871
+      ],
+      "region": "MBEYA",
+      "district": "MBEYA"
+    },
+    {
+      "code": "DISTRICT_NAME_EQUALS_REGION_NAME",
+      "severity": "info",
+      "lines": [
+        2125
+      ],
+      "region": "MOROGORO",
+      "district": "MOROGORO"
+    },
+    {
+      "code": "DISTRICT_NAME_EQUALS_REGION_NAME",
+      "severity": "info",
+      "lines": [
+        2286
+      ],
+      "region": "MTWARA",
+      "district": "MTWARA"
+    },
+    {
+      "code": "DISTRICT_NAME_EQUALS_REGION_NAME",
+      "severity": "info",
+      "lines": [
+        2670
+      ],
+      "region": "NJOMBE",
+      "district": "NJOMBE"
+    },
+    {
+      "code": "DISTRICT_NAME_EQUALS_REGION_NAME",
+      "severity": "info",
+      "lines": [
+        3221
+      ],
+      "region": "SHINYANGA",
+      "district": "SHINYANGA"
+    },
+    {
+      "code": "DISTRICT_NAME_EQUALS_REGION_NAME",
+      "severity": "info",
+      "lines": [
+        3495
+      ],
+      "region": "SINGIDA",
+      "district": "SINGIDA"
+    },
+    {
+      "code": "DISTRICT_NAME_EQUALS_REGION_NAME",
+      "severity": "info",
+      "lines": [
+        3610
+      ],
+      "region": "SONGWE",
+      "district": "SONGWE"
+    },
+    {
+      "code": "DISTRICT_NAME_EQUALS_REGION_NAME",
+      "severity": "info",
+      "lines": [
+        4058
+      ],
+      "region": "TANGA",
+      "district": "TANGA"
+    },
+    {
+      "code": "WARD_NAME_REPEATED_ACROSS_DISTRICTS",
+      "severity": "info",
+      "lines": [],
+      "distinct_names": 232,
+      "district_occurrences": 544,
+      "names": {
+        "MAJENGO": 20,
+        "MUUNGANO": 10,
+        "MAGOMENI": 5,
+        "BOMA": 4,
+        "KALOLENI": 4,
+        "KASANGA": 4,
+        "MAGAMBA": 4,
+        "MALANGALI": 4,
+        "MALOLO": 4,
+        "MANDA": 4,
+        "MBUGANI": 4,
+        "MONDO": 4,
+        "MWAMALA": 4,
+        "SONGAMBELE": 4,
+        "BONDENI": 3,
+        "BUGARAMA": 3,
+        "BUNGU": 3,
+        "BWAWANI": 3,
+        "CHAMWINO": 3,
+        "CHANG'OMBE": 3,
+        "CHANIKA": 3,
+        "CHEMCHEM": 3,
+        "IDETE": 3,
+        "IGALULA": 3,
+        "ISANGA": 3,
+        "KANGA": 3,
+        "KILIMANI": 3,
+        "KISIWANI": 3,
+        "KITANGILI": 3,
+        "MAKUYUNI": 3,
+        "MAMBA": 3,
+        "MASOKO": 3,
+        "MASUGURU": 3,
+        "MATONGO": 3,
+        "MBUYUNI": 3,
+        "MJIMWEMA": 3,
+        "MUGANZA": 3,
+        "MWAYA": 3,
+        "NJORO": 3,
+        "NYAKATO": 3,
+        "RAHALEO": 3,
+        "RUAHA": 3,
+        "RUANDA": 3,
+        "AMANI": 2,
+        "BABAYU": 2,
+        "BAGAMOYO": 2,
+        "BANGWE": 2,
+        "BOMBAMBILI": 2,
+        "BUKANDWE": 2,
+        "BUKENE": 2,
+        "BUMERA": 2,
+        "BUSANGI": 2,
+        "BUSINDE": 2,
+        "BUTIMBA": 2,
+        "CHALA": 2,
+        "CHIKOLA": 2,
+        "CHIKONGOLA": 2,
+        "CHITETE": 2,
+        "CHUNYU": 2,
+        "DIMANI": 2,
+        "DUGA": 2,
+        "ENGUTOTO": 2,
+        "GEHANDU": 2,
+        "GWATA": 2,
+        "IGIMA": 2,
+        "IGOMA": 2,
+        "IHANDA": 2,
+        "IKOMA": 2,
+        "IKONDO": 2,
+        "ILALA": 2,
+        "ILEMBO": 2,
+        "ILEMELA": 2,
+        "ILOLANGULU": 2,
+        "ILULA": 2,
+        "IPANDE": 2,
+        "ISONGOLE": 2,
+        "ISSEKE": 2,
+        "ITETE": 2,
+        "ITEWE": 2,
+        "ITUMBA": 2,
+        "ITUNDU": 2,
+        "IYUMBU": 2,
+        "JANGWANI": 2,
+        "KABILA": 2,
+        "KAGERA": 2,
+        "KAGUNGA": 2,
+        "KAMBARAGE": 2,
+        "KANOGE": 2,
+        "KAPALALA": 2,
+        "KASHISHI": 2,
+        "KATETE": 2,
+        "KATOMA": 2,
+        "KATORO": 2,
+        "KETARE": 2,
+        "KIBAONI": 2,
+        "KIBIRIZI": 2,
+        "KICHANGANI": 2,
+        "KIDATU": 2,
+        "KIHANGA": 2,
+        "KILAKALA": 2,
+        "KILIMANIHEWA": 2,
+        "KILINDI": 2,
+        "KILOLE": 2,
+        "KILOLELI": 2,
+        "KILOLENI": 2,
+        "KINYASINI": 2,
+        "KIRONGWE": 2,
+        "KISAKI": 2,
+        "KISESA": 2,
+        "KISING'A": 2,
+        "KISUTU": 2,
+        "KITANDA": 2,
+        "KITETE": 2,
+        "KITUNTU": 2,
+        "KIWANJA CHA NDEGE": 2,
+        "KIZUMBI": 2,
+        "KONDE": 2,
+        "KONGOLO": 2,
+        "KUMSENGA": 2,
+        "KWALE": 2,
+        "KWAMSISI": 2,
+        "LUMUMA": 2,
+        "MABATINI": 2,
+        "MAENDELEO": 2,
+        "MAHONGOLE": 2,
+        "MAJIMOTO": 2,
+        "MAKANDA": 2,
+        "MAKANYA": 2,
+        "MAKOLE": 2,
+        "MAKONDE": 2,
+        "MAKUTUPORA": 2,
+        "MALAMBO": 2,
+        "MALINDI": 2,
+        "MANDAWA": 2,
+        "MASQARODA": 2,
+        "MATARAWE": 2,
+        "MATEKA": 2,
+        "MAWENI": 2,
+        "MBARAMO": 2,
+        "MBEZI": 2,
+        "MBOGWE": 2,
+        "MBUGA": 2,
+        "MBUTU": 2,
+        "MBWENI": 2,
+        "MCHIKICHINI": 2,
+        "MGWASHI": 2,
+        "MIBURANI": 2,
+        "MIEMBENI": 2,
+        "MIKUMBI": 2,
+        "MILOLA": 2,
+        "MINDU": 2,
+        "MJI MPYA": 2,
+        "MJINI": 2,
+        "MKALAMO": 2,
+        "MKINDO": 2,
+        "MKINGA": 2,
+        "MKOKA": 2,
+        "MKONGO": 2,
+        "MKULA": 2,
+        "MKUNDI": 2,
+        "MKUYUNI": 2,
+        "MKWEDU": 2,
+        "MLALI": 2,
+        "MLANDEGE": 2,
+        "MLANGALI": 2,
+        "MLIMANI": 2,
+        "MLOWA": 2,
+        "MNADANI": 2,
+        "MPAPA": 2,
+        "MPWAPWA": 2,
+        "MSANGA": 2,
+        "MSASANI": 2,
+        "MSINDO": 2,
+        "MSISI": 2,
+        "MTAWANYA": 2,
+        "MTONI": 2,
+        "MTONYA": 2,
+        "MTUA": 2,
+        "MTUNGURU": 2,
+        "MTWANGO": 2,
+        "MWAMASHIMBA": 2,
+        "MWANGA": 2,
+        "MWANIKO": 2,
+        "MWENGE": 2,
+        "MWERA": 2,
+        "MZINGA": 2,
+        "NACHINGWEA": 2,
+        "NANGANGA": 2,
+        "NANGURUWE": 2,
+        "NDAGONI": 2,
+        "NDALA": 2,
+        "NDEMBEZI": 2,
+        "NDURUMA": 2,
+        "NG'AMBO": 2,
+        "NGOMA": 2,
+        "NKOMA": 2,
+        "NKUYU": 2,
+        "NSALALA": 2,
+        "NSIMBO": 2,
+        "NTOBO": 2,
+        "NYAMATARE": 2,
+        "NYAMTUKUZA": 2,
+        "NYANDEKWA": 2,
+        "OLDONYOSAMBU": 2,
+        "OLOIRIEN": 2,
+        "PEMBA": 2,
+        "RUVU": 2,
+        "SENGA": 2,
+        "SIMA": 2,
+        "SIMBO": 2,
+        "SOGEA": 2,
+        "STESHENI": 2,
+        "SUKUMA": 2,
+        "SWAYA": 2,
+        "TAMBUKARELI": 2,
+        "TANDIKA": 2,
+        "TEMBELA": 2,
+        "TEMEKE": 2,
+        "TERRAT": 2,
+        "TINGI": 2,
+        "TONGWE": 2,
+        "TUMBI": 2,
+        "TUNGI": 2,
+        "UGALLA": 2,
+        "UHURU": 2,
+        "UPENDO": 2,
+        "USAGARA": 2,
+        "UTENGULE": 2,
+        "UWANJA WA NDEGE": 2,
+        "UYOGO": 2,
+        "VIJIBWENI": 2,
+        "ZIWANI": 2
+      }
+    }
+  ]
+}

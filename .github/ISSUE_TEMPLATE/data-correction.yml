@@ -1,0 +1,38 @@
+name: Data correction
+description: A place is misspelled, missing, duplicated or under the wrong parent
+labels: [data]
+body:
+  - type: input
+    id: record
+    attributes:
+      label: Record
+      description: The `id` of the record, or region / district / ward if it is missing from the dataset.
+      placeholder: TZ-WRD-ARUSHA-ARUMERU-AKHERI
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong
+      options:
+        - Spelling or casing of the name
+        - Duplicate of another record
+        - Under the wrong district or region
+        - Missing from the dataset
+        - Should not exist
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What it should be
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: A link or reference to a published source that others can check. Corrections cannot be accepted without one.
+    validations:
+      required: true

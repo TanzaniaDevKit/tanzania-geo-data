@@ -1,0 +1,22 @@
+{
+  "name": "TanzaniaGeo canonical dataset",
+  "dataset_version": "0.1.0",
+  "schema_version": "1.0.0",
+  "release_status": "draft - not reviewed, not published",
+  "country_code": "TZ",
+  "import_date": "2026-12-26",
+  "last_updated": "2026-12-29",
+  "license": {
+    "data": {
+      "spdx": null,
+      "status": "unresolved",
+      "note": "The dataset was compiled by consulting National Bureau of Statistics (NBS) books and publications. The terms for redistributing that information have not been independently verified, and no data license has been assigned. See LICENSING.md."
+    },
+    "tooling": {
+      "spdx": null,
+      "status": "proposed MIT, not yet granted",
+      "note": "Applies to scripts, schemas and tests only, once approved."
+    }
+  },
+  "attribution": "Compiled by consulting geographical information published in National Bureau of Statistics (NBS) books and publications. Formal attribution requirements have not been determined."
+}

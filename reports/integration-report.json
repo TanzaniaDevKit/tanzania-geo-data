@@ -1,0 +1,2601 @@
+{
+  "report": "cross-sdk-integration",
+  "environment": {
+    "date": "2026-12-29",
+    "platform": "Darwin 27.3.0 (arm64)",
+    "runtimes": {
+      "Node.js": "v26.14.0",
+      "npm": "11.21.3",
+      "Python": "3.15.2",
+      "PHP": "8.6.0",
+      "Composer": "2.11.3",
+      "Dart": "3.14.2"
+    }
+  },
+  "summary": {
+    "datasets": {
+      "title": "Dataset consistency",
+      "passed": 36,
+      "failed": 0,
+      "skipped": 0,
+      "notes": 0
+    },
+    "contract": {
+      "title": "Shared API contract",
+      "passed": 12,
+      "failed": 0,
+      "skipped": 0,
+      "notes": 0
+    },
+    "differential": {
+      "title": "Cross-language differential testing",
+      "passed": 9,
+      "failed": 0,
+      "skipped": 0,
+      "notes": 0
+    },
+    "packages": {
+      "title": "Package integration",
+      "passed": 31,
+      "failed": 0,
+      "skipped": 0,
+      "notes": 0
+    },
+    "docs": {
+      "title": "Documentation consistency",
+      "passed": 98,
+      "failed": 0,
+      "skipped": 0,
+      "notes": 0
+    },
+    "workflows": {
+      "title": "CI/CD preparation",
+      "passed": 59,
+      "failed": 0,
+      "skipped": 0,
+      "notes": 21
+    },
+    "checks": {
+      "title": "Each repository's own checks",
+      "passed": 16,
+      "failed": 0,
+      "skipped": 0,
+      "notes": 0
+    }
+  },
+  "stages": {
+    "datasets": {
+      "title": "Dataset consistency",
+      "checks": [
+        {
+          "name": "canonical data files match the checksums in dataset.json",
+          "status": "pass",
+          "detail": "7 files",
+          "sdk": null
+        },
+        {
+          "name": "record counts in dataset.json match the records",
+          "status": "pass",
+          "detail": "31 regions, 154 districts, 4080 wards",
+          "sdk": null
+        },
+        {
+          "name": "the fixture file holds the number of cases it declares",
+          "status": "pass",
+          "detail": "433 cases, contract 1.0.0",
+          "sdk": null
+        },
+        {
+          "name": "the fixtures were generated for this dataset version",
+          "status": "pass",
+          "detail": "",
+          "sdk": null
+        },
+        {
+          "name": "identifiers are unique and every one is in the frozen registry",
+          "status": "pass",
+          "detail": "4265 identifiers, 4265 registered",
+          "sdk": null
+        },
+        {
+          "name": "every district has a region and every ward a district in the same region",
+          "status": "pass",
+          "detail": "4234 relationships",
+          "sdk": null
+        },
+        {
+          "name": "vendored files are byte-identical to the canonical ones",
+          "status": "pass",
+          "detail": "6 of 6 files",
+          "sdk": "javascript"
+        },
+        {
+          "name": "lock.json names the canonical versions and checksums",
+          "status": "pass",
+          "detail": "dataset 0.1.0, contract 1.0.0",
+          "sdk": "javascript"
+        },
+        {
+          "name": "its own check passes: scripts/sync-data.mjs --verify",
+          "status": "pass",
+          "detail": "",
+          "sdk": "javascript"
+        },
+        {
+          "name": "its own check passes: scripts/generate-data.mjs --check",
+          "status": "pass",
+          "detail": "",
+          "sdk": "javascript"
+        },
+        {
+          "name": "vendored files are byte-identical to the canonical ones",
+          "status": "pass",
+          "detail": "6 of 6 files",
+          "sdk": "python"
+        },
+        {
+          "name": "lock.json names the canonical versions and checksums",
+          "status": "pass",
+          "detail": "dataset 0.1.0, contract 1.0.0",
+          "sdk": "python"
+        },
+        {
+          "name": "its own check passes: scripts/sync_data.py --verify",
+          "status": "pass",
+          "detail": "",
+          "sdk": "python"
+        },
+        {
+          "name": "its own check passes: scripts/generate_data.py --check",
+          "status": "pass",
+          "detail": "",
+          "sdk": "python"
+        },
+        {
+          "name": "vendored files are byte-identical to the canonical ones",
+          "status": "pass",
+          "detail": "6 of 6 files",
+          "sdk": "php"
+        },
+        {
+          "name": "lock.json names the canonical versions and checksums",
+          "status": "pass",
+          "detail": "dataset 0.1.0, contract 1.0.0",
+          "sdk": "php"
+        },
+        {
+          "name": "its own check passes: scripts/sync-data.php --verify",
+          "status": "pass",
+          "detail": "",
+          "sdk": "php"
+        },
+        {
+          "name": "its own check passes: scripts/generate-data.php --check",
+          "status": "pass",
+          "detail": "",
+          "sdk": "php"
+        },
+        {
+          "name": "vendored files are byte-identical to the canonical ones",
+          "status": "pass",
+          "detail": "1 of 1 files",
+          "sdk": "laravel"
+        },
+        {
+          "name": "lock.json names the canonical versions and checksums",
+          "status": "pass",
+          "detail": "dataset 0.1.0, contract 1.0.0",
+          "sdk": "laravel"
+        },
+        {
+          "name": "its own check passes: scripts/sync-fixtures.php --verify",
+          "status": "pass",
+          "detail": "",
+          "sdk": "laravel"
+        },
+        {
+          "name": "vendored files are byte-identical to the canonical ones",
+          "status": "pass",
+          "detail": "6 of 6 files",
+          "sdk": "dart"
+        },
+        {
+          "name": "lock.json names the canonical versions and checksums",
+          "status": "pass",
+          "detail": "dataset 0.1.0, contract 1.0.0",
+          "sdk": "dart"
+        },
+        {
+          "name": "its own check passes: run tool/sync_data.dart --verify",
+          "status": "pass",
+          "detail": "",
+          "sdk": "dart"
+        },
+        {
+          "name": "its own check passes: run tool/generate_data.dart --check",
+          "status": "pass",
+          "detail": "",
+          "sdk": "dart"
+        },
+        {
+          "name": "lock.json is byte-identical in the four SDKs that embed the dataset",
+          "status": "pass",
+          "detail": "74964ce64aaff212110943a3289edc8328f30c00ab1b6438b594d7d0450700ec",
+          "sdk": null
+        },
+        {
+          "name": "returns every canonical record with the same identifier, name, level and parents",
+          "status": "pass",
+          "detail": "4265 records, 7 fields each",
+          "sdk": "javascript"
+        },
+        {
+          "name": "reports the canonical dataset, schema and contract versions and record counts",
+          "status": "pass",
+          "detail": "dataset 0.1.0, schema 1.0.0, contract 1.0.0",
+          "sdk": "javascript"
+        },
+        {
+          "name": "returns every canonical record with the same identifier, name, level and parents",
+          "status": "pass",
+          "detail": "4265 records, 7 fields each",
+          "sdk": "python"
+        },
+        {
+          "name": "reports the canonical dataset, schema and contract versions and record counts",
+          "status": "pass",
+          "detail": "dataset 0.1.0, schema 1.0.0, contract 1.0.0",
+          "sdk": "python"
+        },
+        {
+          "name": "returns every canonical record with the same identifier, name, level and parents",
+          "status": "pass",
+          "detail": "4265 records, 7 fields each",
+          "sdk": "php"
+        },
+        {
+          "name": "reports the canonical dataset, schema and contract versions and record counts",
+          "status": "pass",
+          "detail": "dataset 0.1.0, schema 1.0.0, contract 1.0.0",
+          "sdk": "php"
+        },
+        {
+          "name": "returns every canonical record with the same identifier, name, level and parents",
+          "status": "pass",
+          "detail": "4265 records, 7 fields each",
+          "sdk": "laravel"
+        },
+        {
+          "name": "reports the canonical dataset, schema and contract versions and record counts",
+          "status": "pass",
+          "detail": "dataset 0.1.0, schema 1.0.0, contract 1.0.0",
+          "sdk": "laravel"
+        },
+        {
+          "name": "returns every canonical record with the same identifier, name, level and parents",
+          "status": "pass",
+          "detail": "4265 records, 7 fields each",
+          "sdk": "dart"
+        },
+        {
+          "name": "reports the canonical dataset, schema and contract versions and record counts",
+          "status": "pass",
+          "detail": "dataset 0.1.0, schema 1.0.0, contract 1.0.0",
+          "sdk": "dart"
+        }
+      ],
+      "data": {
+        "versions": {
+          "dataset": "0.1.0",
+          "schema": "1.0.0",
+          "contract": "1.0.0"
+        },
+        "record_counts": {
+          "regions": 31,
+          "districts": 154,
+          "wards": 4080
+        },
+        "canonical_sha256": {
+          "regions.json": "843add5c703e7b1cd05be73d1f144fd569d446a76d43fbf717a4f545e20c423f",
+          "districts.json": "e27db0b006ae22f7f967920b61fe606af2c641bca538a4b1df38a6fb593de187",
+          "wards.json": "b754fc7f8f15e4413109e0a5a2e6039e206ab8fe680a135da4eedf872abfb32b",
+          "dataset.json": "a64c47ecabdb4c0b75de7f5c191bc67bffd34976b48cec878b34fc058cc4a67b",
+          "contract.json": "0deae6032b0553e86b2153ae49e2301c787b52f4b477ff60a3bb203c04b65f1b",
+          "search-fold.json": "c1c2384cabb8abe19c3dacefee099597118a1bd8eff2efd85d4367bba756655b"
+        },
+        "contract_cases": 433,
+        "sdks": {
+          "javascript": {
+            "vendored_sha256": {
+              "regions.json": "843add5c703e7b1cd05be73d1f144fd569d446a76d43fbf717a4f545e20c423f",
+              "districts.json": "e27db0b006ae22f7f967920b61fe606af2c641bca538a4b1df38a6fb593de187",
+              "wards.json": "b754fc7f8f15e4413109e0a5a2e6039e206ab8fe680a135da4eedf872abfb32b",
+              "dataset.json": "a64c47ecabdb4c0b75de7f5c191bc67bffd34976b48cec878b34fc058cc4a67b",
+              "contract.json": "0deae6032b0553e86b2153ae49e2301c787b52f4b477ff60a3bb203c04b65f1b",
+              "search-fold.json": "c1c2384cabb8abe19c3dacefee099597118a1bd8eff2efd85d4367bba756655b"
+            },
+            "lock_sha256": "74964ce64aaff212110943a3289edc8328f30c00ab1b6438b594d7d0450700ec"
+          },
+          "python": {
+            "vendored_sha256": {
+              "regions.json": "843add5c703e7b1cd05be73d1f144fd569d446a76d43fbf717a4f545e20c423f",
+              "districts.json": "e27db0b006ae22f7f967920b61fe606af2c641bca538a4b1df38a6fb593de187",
+              "wards.json": "b754fc7f8f15e4413109e0a5a2e6039e206ab8fe680a135da4eedf872abfb32b",
+              "dataset.json": "a64c47ecabdb4c0b75de7f5c191bc67bffd34976b48cec878b34fc058cc4a67b",
+              "contract.json": "0deae6032b0553e86b2153ae49e2301c787b52f4b477ff60a3bb203c04b65f1b",
+              "search-fold.json": "c1c2384cabb8abe19c3dacefee099597118a1bd8eff2efd85d4367bba756655b"
+            },
+            "lock_sha256": "74964ce64aaff212110943a3289edc8328f30c00ab1b6438b594d7d0450700ec"
+          },
+          "php": {
+            "vendored_sha256": {
+              "regions.json": "843add5c703e7b1cd05be73d1f144fd569d446a76d43fbf717a4f545e20c423f",
+              "districts.json": "e27db0b006ae22f7f967920b61fe606af2c641bca538a4b1df38a6fb593de187",
+              "wards.json": "b754fc7f8f15e4413109e0a5a2e6039e206ab8fe680a135da4eedf872abfb32b",
+              "dataset.json": "a64c47ecabdb4c0b75de7f5c191bc67bffd34976b48cec878b34fc058cc4a67b",
+              "contract.json": "0deae6032b0553e86b2153ae49e2301c787b52f4b477ff60a3bb203c04b65f1b",
+              "search-fold.json": "c1c2384cabb8abe19c3dacefee099597118a1bd8eff2efd85d4367bba756655b"
+            },
+            "lock_sha256": "74964ce64aaff212110943a3289edc8328f30c00ab1b6438b594d7d0450700ec"
+          },
+          "laravel": {
+            "vendored_sha256": {
+              "contract.json": "0deae6032b0553e86b2153ae49e2301c787b52f4b477ff60a3bb203c04b65f1b"
+            },
+            "lock_sha256": "64aa280f88d4941bd17c57ebd586da3995673cbabc9c327d915082c5d705b6ac"
+          },
+          "dart": {
+            "vendored_sha256": {
+              "regions.json": "843add5c703e7b1cd05be73d1f144fd569d446a76d43fbf717a4f545e20c423f",
+              "districts.json": "e27db0b006ae22f7f967920b61fe606af2c641bca538a4b1df38a6fb593de187",
+              "wards.json": "b754fc7f8f15e4413109e0a5a2e6039e206ab8fe680a135da4eedf872abfb32b",
+              "dataset.json": "a64c47ecabdb4c0b75de7f5c191bc67bffd34976b48cec878b34fc058cc4a67b",
+              "contract.json": "0deae6032b0553e86b2153ae49e2301c787b52f4b477ff60a3bb203c04b65f1b",
+              "search-fold.json": "c1c2384cabb8abe19c3dacefee099597118a1bd8eff2efd85d4367bba756655b"
+            },
+            "lock_sha256": "74964ce64aaff212110943a3289edc8328f30c00ab1b6438b594d7d0450700ec"
+          }
+        }
+      }
+    },
+    "contract": {
+      "title": "Shared API contract",
+      "checks": [
+        {
+          "name": "javascript: 433 of 433 fixture cases give the expected result",
+          "status": "pass",
+          "detail": "whole records equal the reference in 433 cases",
+          "sdk": "javascript"
+        },
+        {
+          "name": "python: 433 of 433 fixture cases give the expected result",
+          "status": "pass",
+          "detail": "whole records equal the reference in 433 cases",
+          "sdk": "python"
+        },
+        {
+          "name": "php: 433 of 433 fixture cases give the expected result",
+          "status": "pass",
+          "detail": "whole records equal the reference in 433 cases",
+          "sdk": "php"
+        },
+        {
+          "name": "laravel: 433 of 433 fixture cases give the expected result",
+          "status": "pass",
+          "detail": "whole records equal the reference in 433 cases",
+          "sdk": "laravel"
+        },
+        {
+          "name": "laravel-facade: 432 of 433 fixture cases give the expected result",
+          "status": "pass",
+          "detail": "1 known deviation (KD-1); whole records equal the reference in 432 cases",
+          "sdk": "laravel"
+        },
+        {
+          "name": "laravel-cached: 433 of 433 fixture cases give the expected result",
+          "status": "pass",
+          "detail": "whole records equal the reference in 433 cases",
+          "sdk": "laravel"
+        },
+        {
+          "name": "dart: 433 of 433 fixture cases give the expected result",
+          "status": "pass",
+          "detail": "whole records equal the reference in 433 cases",
+          "sdk": "dart"
+        },
+        {
+          "name": "its own contract test passes (run test/contract.test.ts)",
+          "status": "pass",
+          "detail": "435 tests",
+          "sdk": "javascript"
+        },
+        {
+          "name": "its own contract test passes (pytest tests/test_contract.py)",
+          "status": "pass",
+          "detail": "435 tests",
+          "sdk": "python"
+        },
+        {
+          "name": "its own contract test passes (vendor/bin/phpunit tests/ContractTest.php)",
+          "status": "pass",
+          "detail": "435 tests",
+          "sdk": "php"
+        },
+        {
+          "name": "its own contract test passes (vendor/bin/phpunit tests/ContractTest.php)",
+          "status": "pass",
+          "detail": "867 tests",
+          "sdk": "laravel"
+        },
+        {
+          "name": "its own contract test passes (test test/contract_test.dart)",
+          "status": "pass",
+          "detail": "437 tests",
+          "sdk": "dart"
+        }
+      ],
+      "data": {
+        "cases": 433,
+        "operations": {
+          "get_dataset_info": 1,
+          "get_regions": 1,
+          "get_districts": 1,
+          "get_wards": 1,
+          "get_all_locations": 1,
+          "search_key": 27,
+          "get_region_by_id": 9,
+          "get_district_by_id": 9,
+          "get_ward_by_id": 9,
+          "get_location_by_id": 9,
+          "get_parent": 9,
+          "get_children": 10,
+          "get_location_hierarchy": 10,
+          "get_districts_by_region": 35,
+          "get_wards_by_district": 18,
+          "get_wards_by_region": 6,
+          "get_region_by_name": 12,
+          "get_district_by_name": 14,
+          "get_ward_by_name": 22,
+          "search_regions": 49,
+          "search_districts": 49,
+          "search_wards": 63,
+          "search_locations": 68
+        },
+        "voices": {
+          "javascript": {
+            "sdk": "javascript",
+            "asked_of": "the built package (dist/index.js, ES module)",
+            "cases": 433,
+            "passed": 433,
+            "known_deviations": 0,
+            "failed": 0,
+            "whole_records_identical_to_reference": 433
+          },
+          "python": {
+            "sdk": "python",
+            "asked_of": "the source package (src/tanzania_geo)",
+            "cases": 433,
+            "passed": 433,
+            "known_deviations": 0,
+            "failed": 0,
+            "whole_records_identical_to_reference": 433
+          },
+          "php": {
+            "sdk": "php",
+            "asked_of": "the static TanzaniaGeo class",
+            "cases": 433,
+            "passed": 433,
+            "known_deviations": 0,
+            "failed": 0,
+            "whole_records_identical_to_reference": 433
+          },
+          "laravel": {
+            "sdk": "laravel",
+            "asked_of": "GeoService resolved from a Laravel application",
+            "cases": 433,
+            "passed": 433,
+            "known_deviations": 0,
+            "failed": 0,
+            "whole_records_identical_to_reference": 433
+          },
+          "laravel-facade": {
+            "sdk": "laravel",
+            "asked_of": "the Geo facade",
+            "cases": 433,
+            "passed": 432,
+            "known_deviations": 1,
+            "failed": 0,
+            "whole_records_identical_to_reference": 432
+          },
+          "laravel-cached": {
+            "sdk": "laravel",
+            "asked_of": "GeoService with the result cache on, second (cached) answer",
+            "cases": 433,
+            "passed": 433,
+            "known_deviations": 0,
+            "failed": 0,
+            "whole_records_identical_to_reference": 433
+          },
+          "dart": {
+            "sdk": "dart",
+            "asked_of": "the package run on the Dart VM",
+            "cases": 433,
+            "passed": 433,
+            "known_deviations": 0,
+            "failed": 0,
+            "whole_records_identical_to_reference": 433
+          }
+        },
+        "native": {
+          "javascript": {
+            "command": "npx vitest run test/contract.test.ts",
+            "tests_passed": 435,
+            "exit_code": 0
+          },
+          "python": {
+            "command": "python -m pytest tests/test_contract.py",
+            "tests_passed": 435,
+            "exit_code": 0
+          },
+          "php": {
+            "command": "vendor/bin/phpunit tests/ContractTest.php",
+            "tests_passed": 435,
+            "exit_code": 0
+          },
+          "laravel": {
+            "command": "vendor/bin/phpunit tests/ContractTest.php",
+            "tests_passed": 867,
+            "exit_code": 0
+          },
+          "dart": {
+            "command": "dart test test/contract_test.dart",
+            "tests_passed": 437,
+            "exit_code": 0
+          }
+        }
+      }
+    },
+    "differential": {
+      "title": "Cross-language differential testing",
+      "checks": [
+        {
+          "name": "javascript: 157530 of 157530 answers identical to the reference",
+          "status": "pass",
+          "detail": "",
+          "sdk": "javascript"
+        },
+        {
+          "name": "python: 157530 of 157530 answers identical to the reference",
+          "status": "pass",
+          "detail": "",
+          "sdk": "python"
+        },
+        {
+          "name": "php: 157530 of 157530 answers identical to the reference",
+          "status": "pass",
+          "detail": "",
+          "sdk": "php"
+        },
+        {
+          "name": "laravel: 157530 of 157530 answers identical to the reference",
+          "status": "pass",
+          "detail": "",
+          "sdk": "laravel"
+        },
+        {
+          "name": "laravel-facade: 157466 of 157530 answers identical to the reference",
+          "status": "pass",
+          "detail": "64 known deviation(s), KD-1",
+          "sdk": "laravel"
+        },
+        {
+          "name": "laravel-cached: 31506 of 31506 answers identical to the reference",
+          "status": "pass",
+          "detail": "",
+          "sdk": "laravel"
+        },
+        {
+          "name": "dart: 157530 of 157530 answers identical to the reference",
+          "status": "pass",
+          "detail": "",
+          "sdk": "dart"
+        },
+        {
+          "name": "Laravel's forwarded answers are byte-identical to the PHP SDK's",
+          "status": "pass",
+          "detail": "157530 answers, SHA-256 174ef1430c5bd985",
+          "sdk": "laravel"
+        },
+        {
+          "name": "the Laravel facade's answers equal the PHP SDK's except for KD-1",
+          "status": "pass",
+          "detail": "157466 identical, 64 known deviation(s)",
+          "sdk": "laravel"
+        }
+      ],
+      "data": {
+        "laravel_equals_php": true,
+        "requests": 157530,
+        "sample": 1,
+        "categories": {
+          "listings and metadata": {
+            "requests": 5,
+            "comparisons": 31,
+            "different": 0
+          },
+          "every region": {
+            "requests": 248,
+            "comparisons": 1538,
+            "different": 0
+          },
+          "every district": {
+            "requests": 1540,
+            "comparisons": 9548,
+            "different": 0
+          },
+          "every ward": {
+            "requests": 40800,
+            "comparisons": 252960,
+            "different": 0
+          },
+          "every parent-child relationship": {
+            "requests": 25590,
+            "comparisons": 158658,
+            "different": 0
+          },
+          "duplicate names": {
+            "requests": 2826,
+            "comparisons": 17521,
+            "different": 0
+          },
+          "invalid identifiers": {
+            "requests": 580,
+            "comparisons": 3596,
+            "different": 0
+          },
+          "empty queries": {
+            "requests": 441,
+            "comparisons": 2734,
+            "different": 0
+          },
+          "search limits": {
+            "requests": 960,
+            "comparisons": 5952,
+            "different": 64
+          },
+          "search ranking": {
+            "requests": 22832,
+            "comparisons": 141555,
+            "different": 0
+          },
+          "fuzzy search": {
+            "requests": 40748,
+            "comparisons": 252651,
+            "different": 0
+          },
+          "parent restrictions": {
+            "requests": 20690,
+            "comparisons": 128268,
+            "different": 0
+          },
+          "search keys": {
+            "requests": 270,
+            "comparisons": 1674,
+            "different": 0
+          }
+        },
+        "voices": {
+          "javascript": {
+            "sdk": "javascript",
+            "asked_of": "the built package (dist/index.js, ES module)",
+            "requests": 157530,
+            "answers": 157530,
+            "identical": 157530,
+            "known_deviations": 0,
+            "unexplained": 0,
+            "seconds": 36.1,
+            "answer_bytes": 63980263,
+            "answers_sha256": "174ef1430c5bd9858d209600983f14f1329a7947c63e5e756c6093c2eaac382d"
+          },
+          "python": {
+            "sdk": "python",
+            "asked_of": "the source package (src/tanzania_geo)",
+            "requests": 157530,
+            "answers": 157530,
+            "identical": 157530,
+            "known_deviations": 0,
+            "unexplained": 0,
+            "seconds": 197.4,
+            "answer_bytes": 63980263,
+            "answers_sha256": "174ef1430c5bd9858d209600983f14f1329a7947c63e5e756c6093c2eaac382d"
+          },
+          "php": {
+            "sdk": "php",
+            "asked_of": "the static TanzaniaGeo class",
+            "requests": 157530,
+            "answers": 157530,
+            "identical": 157530,
+            "known_deviations": 0,
+            "unexplained": 0,
+            "seconds": 33.1,
+            "answer_bytes": 63980263,
+            "answers_sha256": "174ef1430c5bd9858d209600983f14f1329a7947c63e5e756c6093c2eaac382d"
+          },
+          "laravel": {
+            "sdk": "laravel",
+            "asked_of": "GeoService resolved from a Laravel application",
+            "requests": 157530,
+            "answers": 157530,
+            "identical": 157530,
+            "known_deviations": 0,
+            "unexplained": 0,
+            "seconds": 33.3,
+            "answer_bytes": 63980263,
+            "answers_sha256": "174ef1430c5bd9858d209600983f14f1329a7947c63e5e756c6093c2eaac382d"
+          },
+          "laravel-facade": {
+            "sdk": "laravel",
+            "asked_of": "the Geo facade",
+            "requests": 157530,
+            "answers": 157530,
+            "identical": 157466,
+            "known_deviations": 64,
+            "unexplained": 0,
+            "seconds": 33.3,
+            "answer_bytes": 63982648,
+            "answers_sha256": "23f6a9c606daa06a7abc03e00112070cabafc0fa8d2b2b333023c66665bfce8a"
+          },
+          "laravel-cached": {
+            "sdk": "laravel",
+            "asked_of": "GeoService with the result cache on, second (cached) answer",
+            "requests": 31506,
+            "answers": 31506,
+            "identical": 31506,
+            "known_deviations": 0,
+            "unexplained": 0,
+            "seconds": 8.0,
+            "answer_bytes": 11886322,
+            "answers_sha256": "be22baca200623683cac6690fd554b0ad10ef16e4aacee759b4968ee48063bde"
+          },
+          "dart": {
+            "sdk": "dart",
+            "asked_of": "the package run on the Dart VM",
+            "requests": 157530,
+            "answers": 157530,
+            "identical": 157530,
+            "known_deviations": 0,
+            "unexplained": 0,
+            "seconds": 24.7,
+            "answer_bytes": 63980263,
+            "answers_sha256": "174ef1430c5bd9858d209600983f14f1329a7947c63e5e756c6093c2eaac382d"
+          }
+        },
+        "total_comparisons": 976686,
+        "identical_comparisons": 976622,
+        "different_comparisons": 64,
+        "known_deviation_comparisons": 64,
+        "unexplained_comparisons": 0,
+        "discrepancies": [
+          {
+            "voice": "laravel-facade",
+            "op": "search_regions",
+            "args": {
+              "query": "ma",
+              "limit": 1.5
+            },
+            "known_deviation": "KD-1",
+            "reference": "{\"error\":\"invalid_argument\"}",
+            "answer": "{\"records\":[[\"TZ-REG-MANYARA\",\"Manyara\",\"region\",\"TZ\",null,null,null]]}"
+          },
+          {
+            "voice": "laravel-facade",
+            "op": "search_regions",
+            "args": {
+              "query": "ma",
+              "limit": 1.5,
+              "fuzzy": true
+            },
+            "known_deviation": "KD-1",
+            "reference": "{\"error\":\"invalid_argument\"}",
+            "answer": "{\"records\":[[\"TZ-REG-MANYARA\",\"Manyara\",\"region\",\"TZ\",null,null,null]]}"
+          },
+          {
+            "voice": "laravel-facade",
+            "op": "search_districts",
+            "args": {
+              "query": "ma",
+              "limit": 1.5
+            },
+            "known_deviation": "KD-1",
+            "reference": "{\"error\":\"invalid_argument\"}",
+            "answer": "{\"records\":[[\"TZ-DIS-PWANI-MAFIA\",\"Mafia\",\"district\",\"TZ\",\"TZ-REG-PWANI\",null,\"TZ-REG-PWANI\"]]}"
+          }
+        ],
+        "known_deviations": {
+          "KD-1": {
+            "voice": "laravel-facade",
+            "summary": "Through the Laravel Geo facade a non-integer limit is converted, not rejected",
+            "detail": "The API contract asks for an invalid-argument error when `limit` is not an integer. PHP enforces the `?int` parameter with a TypeError only when the call is made from a file that declares strict_types. Laravel's facade forwards every call from its own file, which does not, so `Geo::searchWards('ma', limit: 1.5)` is truncated to `limit: 1` with a deprecation notice, whatever the caller declares. The injected GeoService and the PHP SDK reject the value when the caller is strict. Documented in the Laravel README under Limitations; changing it would change the package's behaviour and is left to the maintainer."
+          }
+        },
+        "reference_sha256": "174ef1430c5bd9858d209600983f14f1329a7947c63e5e756c6093c2eaac382d"
+      }
+    },
+    "packages": {
+      "title": "Package integration",
+      "checks": [
+        {
+          "name": "the sandbox used for offline runs does deny network access",
+          "status": "pass",
+          "detail": "a request to example.com fails inside it",
+          "sdk": null
+        },
+        {
+          "name": "package.json: name, version, no runtime dependencies, marked private",
+          "status": "pass",
+          "detail": "tanzania-geo 0.1.0, license UNLICENSED",
+          "sdk": "javascript"
+        },
+        {
+          "name": "builds",
+          "status": "pass",
+          "detail": "",
+          "sdk": "javascript"
+        },
+        {
+          "name": "npm pack makes a tarball",
+          "status": "pass",
+          "detail": "",
+          "sdk": "javascript"
+        },
+        {
+          "name": "the tarball holds only dist/, package.json, README.md and CHANGELOG.md",
+          "status": "pass",
+          "detail": "7 files, 88.4 kB packed, 207.5 kB unpacked",
+          "sdk": "javascript"
+        },
+        {
+          "name": "npm installs the tarball into an empty project with network access denied",
+          "status": "pass",
+          "detail": "node_modules holds tanzania-geo and nothing else",
+          "sdk": "javascript"
+        },
+        {
+          "name": "the installed package (ES module) answers the contract cases with network access denied",
+          "status": "pass",
+          "detail": "433 of 433 identical to the reference",
+          "sdk": "javascript"
+        },
+        {
+          "name": "the installed package also loads with require() (CommonJS)",
+          "status": "pass",
+          "detail": "[31,4080,\"0.1.0\"]",
+          "sdk": "javascript"
+        },
+        {
+          "name": "builds a wheel",
+          "status": "pass",
+          "detail": "",
+          "sdk": "python"
+        },
+        {
+          "name": "the wheel holds only the tanzania_geo package",
+          "status": "pass",
+          "detail": "tanzania_geo-0.1.0-py3-none-any.whl, 10 files, 50.8 kB",
+          "sdk": "python"
+        },
+        {
+          "name": "wheel metadata: name, version, no runtime dependencies, upload blocked",
+          "status": "pass",
+          "detail": "Requires-Python >=3.10, classifier Private :: Do Not Upload",
+          "sdk": "python"
+        },
+        {
+          "name": "pip installs the wheel into a new virtual environment with no index and network access denied",
+          "status": "pass",
+          "detail": "the environment holds pip and tanzania-geo and nothing else",
+          "sdk": "python"
+        },
+        {
+          "name": "the installed wheel answers the contract cases with network access denied",
+          "status": "pass",
+          "detail": "433 of 433 identical to the reference",
+          "sdk": "python"
+        },
+        {
+          "name": "composer.json: name, requires only php, license not yet granted",
+          "status": "pass",
+          "detail": "tanzaniadevkit/tanzania-geo, php >=8.2, license proprietary",
+          "sdk": "php"
+        },
+        {
+          "name": "the distribution holds src/, composer.json, README.md and CHANGELOG.md only",
+          "status": "pass",
+          "detail": "19 files",
+          "sdk": "php"
+        },
+        {
+          "name": "Composer installs it into an empty project with Packagist disabled and network access denied",
+          "status": "pass",
+          "detail": "vendor holds the package and nothing else",
+          "sdk": "php"
+        },
+        {
+          "name": "the installed package answers the contract cases with network access denied",
+          "status": "pass",
+          "detail": "433 of 433 identical to the reference",
+          "sdk": "php"
+        },
+        {
+          "name": "composer.json: requires php, illuminate/contracts, illuminate/support and the PHP package; the PHP package comes from a path repository",
+          "status": "pass",
+          "detail": "illuminate ^12.0 || ^13.0, tanzania-geo ^0.1.0",
+          "sdk": "laravel"
+        },
+        {
+          "name": "the distribution holds no dataset: src/, config/, lang/ and documents only",
+          "status": "pass",
+          "detail": "10 files",
+          "sdk": "laravel"
+        },
+        {
+          "name": "Composer installs both packages into a new Laravel application from local path repositories",
+          "status": "pass",
+          "detail": "Laravel v13.49.0, laravel-geo and tanzania-geo 0.1.0",
+          "sdk": "laravel"
+        },
+        {
+          "name": "the application discovers the package (php artisan about)",
+          "status": "pass",
+          "detail": "{\"tanzania_geo\":{\"laravel_package\":\"0.1.0\",\"php_package\":\"0.1.0\",\"dataset\":\"0.1.0\",\"api_contract\":\"1.0.0\",\"records\":\"31 regions, 154 districts, 4080 wards\",\"result_cache\":\"off\"}}",
+          "sdk": "laravel"
+        },
+        {
+          "name": "the Geo facade in the installed application answers the contract cases with network access denied",
+          "status": "pass",
+          "detail": "432 of 433 identical to the reference; 1 known deviation (KD-1)",
+          "sdk": "laravel"
+        },
+        {
+          "name": "pubspec.yaml: name, version, no runtime dependencies, publishing blocked",
+          "status": "pass",
+          "detail": "tanzania_geo 0.1.0, publish_to: none",
+          "sdk": "dart"
+        },
+        {
+          "name": "dart pub get resolves a path dependency offline with network access denied",
+          "status": "pass",
+          "detail": "the project resolves to tanzania_geo and nothing else",
+          "sdk": "dart"
+        },
+        {
+          "name": "the consuming project (Dart VM) answers the contract cases with network access denied",
+          "status": "pass",
+          "detail": "433 of 433 identical to the reference",
+          "sdk": "dart"
+        },
+        {
+          "name": "the consuming project compiled to a native executable answers the contract cases with network access denied",
+          "status": "pass",
+          "detail": "433 of 433 identical to the reference",
+          "sdk": "dart"
+        },
+        {
+          "name": "its own package check passes (run test:package)",
+          "status": "pass",
+          "detail": "",
+          "sdk": "javascript"
+        },
+        {
+          "name": "its own package check passes ({python} scripts/check_package.py)",
+          "status": "pass",
+          "detail": "",
+          "sdk": "python"
+        },
+        {
+          "name": "its own package check passes (composer test:package)",
+          "status": "pass",
+          "detail": "",
+          "sdk": "php"
+        },
+        {
+          "name": "its own package check passes (composer test:package)",
+          "status": "pass",
+          "detail": "",
+          "sdk": "laravel"
+        },
+        {
+          "name": "its own package check passes (run tool/check_package.dart)",
+          "status": "pass",
+          "detail": "",
+          "sdk": "dart"
+        }
+      ],
+      "data": {
+        "javascript": {
+          "files": [
+            "CHANGELOG.md",
+            "README.md",
+            "dist/index.cjs",
+            "dist/index.d.cts",
+            "dist/index.d.ts",
+            "dist/index.js",
+            "package.json"
+          ],
+          "packed_bytes": 88437,
+          "unpacked_bytes": 207507
+        },
+        "python": {
+          "wheel": "tanzania_geo-0.1.0-py3-none-any.whl",
+          "files": [
+            "tanzania_geo/__init__.py",
+            "tanzania_geo/_api.py",
+            "tanzania_geo/_errors.py",
+            "tanzania_geo/_generated.py",
+            "tanzania_geo/_models.py",
+            "tanzania_geo/_normalize.py",
+            "tanzania_geo/_search.py",
+            "tanzania_geo/_store.py",
+            "tanzania_geo/_version.py",
+            "tanzania_geo/py.typed"
+          ],
+          "bytes": 50812
+        },
+        "php": {
+          "files": [
+            "CHANGELOG.md",
+            "README.md",
+            "composer.json",
+            "src/DatasetInfo.php",
+            "src/District.php",
+            "src/Exception/AmbiguousNameException.php",
+            "src/Exception/TanzaniaGeoException.php",
+            "src/Internal/Data/Districts.php",
+            "src/Internal/Data/Fold.php",
+            "src/Internal/Data/Meta.php",
+            "src/Internal/Data/Regions.php",
+            "src/Internal/Data/Wards.php",
+            "src/Internal/Matcher.php",
+            "src/Internal/Normalizer.php",
+            "src/Internal/Store.php",
+            "src/Location.php",
+            "src/Region.php",
+            "src/TanzaniaGeo.php",
+            "src/Ward.php"
+          ]
+        },
+        "laravel": {
+          "files": [
+            "CHANGELOG.md",
+            "README.md",
+            "composer.json",
+            "config/tanzania-geo.php",
+            "lang/en/validation.php",
+            "src/Facades/Geo.php",
+            "src/GeoService.php",
+            "src/GeoServiceProvider.php",
+            "src/Rules/LocationId.php",
+            "src/Support/ResultCache.php"
+          ],
+          "laravel_framework": "v13.49.0"
+        }
+      }
+    },
+    "docs": {
+      "title": "Documentation consistency",
+      "checks": [
+        {
+          "name": "README states the draft status and that no release has been tagged",
+          "status": "pass",
+          "detail": "",
+          "sdk": "data"
+        },
+        {
+          "name": "README gives the approved provenance statement and names the creator",
+          "status": "pass",
+          "detail": "",
+          "sdk": "data"
+        },
+        {
+          "name": "README says the data is not official and that NBS does not endorse the project",
+          "status": "pass",
+          "detail": "",
+          "sdk": "data"
+        },
+        {
+          "name": "the record counts in the README are the dataset's",
+          "status": "pass",
+          "detail": "31 regions, 154 districts, 4,080 wards",
+          "sdk": "data"
+        },
+        {
+          "name": "README.md gives the duplicate ward-name figures recomputed from the dataset",
+          "status": "pass",
+          "detail": "244 shared names, 246 ambiguous lookups",
+          "sdk": "data"
+        },
+        {
+          "name": "docs/data-model.md gives the duplicate ward-name figures recomputed from the dataset",
+          "status": "pass",
+          "detail": "244 shared names, 246 ambiguous lookups",
+          "sdk": "data"
+        },
+        {
+          "name": "docs/api-contract.md gives the duplicate ward-name figures recomputed from the dataset",
+          "status": "pass",
+          "detail": "244 shared names, 246 ambiguous lookups",
+          "sdk": "data"
+        },
+        {
+          "name": "docs/data-model.md explains why the three counts (232, 244, 246) differ",
+          "status": "pass",
+          "detail": "",
+          "sdk": "data"
+        },
+        {
+          "name": "LICENSING.md records the unresolved data rights; there is no LICENSE file",
+          "status": "pass",
+          "detail": "",
+          "sdk": "data"
+        },
+        {
+          "name": "README status notice: 0.1.0 draft, not published to npm",
+          "status": "pass",
+          "detail": "",
+          "sdk": "javascript"
+        },
+        {
+          "name": "README says the package cannot be installed from the registry yet",
+          "status": "pass",
+          "detail": "",
+          "sdk": "javascript"
+        },
+        {
+          "name": "README gives the approved provenance statement and names the creator",
+          "status": "pass",
+          "detail": "",
+          "sdk": "javascript"
+        },
+        {
+          "name": "README says NBS does not endorse the project",
+          "status": "pass",
+          "detail": "",
+          "sdk": "javascript"
+        },
+        {
+          "name": "README says the data is not official and what it is not",
+          "status": "pass",
+          "detail": "",
+          "sdk": "javascript"
+        },
+        {
+          "name": "README states that no license has been granted",
+          "status": "pass",
+          "detail": "",
+          "sdk": "javascript"
+        },
+        {
+          "name": "the record counts in the README are the dataset's",
+          "status": "pass",
+          "detail": "31 regions, 154 districts, 4,080 wards",
+          "sdk": "javascript"
+        },
+        {
+          "name": "the version table names the canonical dataset and contract versions",
+          "status": "pass",
+          "detail": "dataset 0.1.0, contract 1.0.0",
+          "sdk": "javascript"
+        },
+        {
+          "name": "duplicate ward-name figures are the recomputed ones",
+          "status": "pass",
+          "detail": "244 shared, 246 ambiguous, Majengo in 20",
+          "sdk": "javascript"
+        },
+        {
+          "name": "the quick-start results are what the dataset gives",
+          "status": "pass",
+          "detail": "53 wards in Arumeru; Arumeru, Arusha, Karatu, Longido, Monduli, Ngorongoro",
+          "sdk": "javascript"
+        },
+        {
+          "name": "every method the README mentions exists in the API",
+          "status": "pass",
+          "detail": "23 names checked",
+          "sdk": "javascript"
+        },
+        {
+          "name": "supported versions: the README (Node.js 18 and later) agrees with the manifest",
+          "status": "pass",
+          "detail": "manifest says >=18",
+          "sdk": "javascript"
+        },
+        {
+          "name": "every checksum quoted in the README and changelog is a canonical one",
+          "status": "pass",
+          "detail": "0 quoted",
+          "sdk": "javascript"
+        },
+        {
+          "name": "the README makes no claim of release, endorsement or a granted license",
+          "status": "pass",
+          "detail": "",
+          "sdk": "javascript"
+        },
+        {
+          "name": "the changelog marks 0.1.0 as an unreleased draft",
+          "status": "pass",
+          "detail": "",
+          "sdk": "javascript"
+        },
+        {
+          "name": "README status notice: 0.1.0 draft, not published to PyPI",
+          "status": "pass",
+          "detail": "",
+          "sdk": "python"
+        },
+        {
+          "name": "README says the package cannot be installed from the registry yet",
+          "status": "pass",
+          "detail": "",
+          "sdk": "python"
+        },
+        {
+          "name": "README gives the approved provenance statement and names the creator",
+          "status": "pass",
+          "detail": "",
+          "sdk": "python"
+        },
+        {
+          "name": "README says NBS does not endorse the project",
+          "status": "pass",
+          "detail": "",
+          "sdk": "python"
+        },
+        {
+          "name": "README says the data is not official and what it is not",
+          "status": "pass",
+          "detail": "",
+          "sdk": "python"
+        },
+        {
+          "name": "README states that no license has been granted",
+          "status": "pass",
+          "detail": "",
+          "sdk": "python"
+        },
+        {
+          "name": "the record counts in the README are the dataset's",
+          "status": "pass",
+          "detail": "31 regions, 154 districts, 4,080 wards",
+          "sdk": "python"
+        },
+        {
+          "name": "the version table names the canonical dataset and contract versions",
+          "status": "pass",
+          "detail": "dataset 0.1.0, contract 1.0.0",
+          "sdk": "python"
+        },
+        {
+          "name": "duplicate ward-name figures are the recomputed ones",
+          "status": "pass",
+          "detail": "244 shared, 246 ambiguous, Majengo in 20",
+          "sdk": "python"
+        },
+        {
+          "name": "the quick-start results are what the dataset gives",
+          "status": "pass",
+          "detail": "53 wards in Arumeru; Arumeru, Arusha, Karatu, Longido, Monduli, Ngorongoro",
+          "sdk": "python"
+        },
+        {
+          "name": "every method the README mentions exists in the API",
+          "status": "pass",
+          "detail": "23 names checked",
+          "sdk": "python"
+        },
+        {
+          "name": "supported versions: the README (Python 3.10 and later) agrees with the manifest",
+          "status": "pass",
+          "detail": "manifest says >=3.10",
+          "sdk": "python"
+        },
+        {
+          "name": "every checksum quoted in the README and changelog is a canonical one",
+          "status": "pass",
+          "detail": "0 quoted",
+          "sdk": "python"
+        },
+        {
+          "name": "the README makes no claim of release, endorsement or a granted license",
+          "status": "pass",
+          "detail": "",
+          "sdk": "python"
+        },
+        {
+          "name": "the changelog marks 0.1.0 as an unreleased draft",
+          "status": "pass",
+          "detail": "",
+          "sdk": "python"
+        },
+        {
+          "name": "README status notice: 0.1.0 draft, not published to Packagist",
+          "status": "pass",
+          "detail": "",
+          "sdk": "php"
+        },
+        {
+          "name": "README says the package cannot be installed from the registry yet",
+          "status": "pass",
+          "detail": "",
+          "sdk": "php"
+        },
+        {
+          "name": "README gives the approved provenance statement and names the creator",
+          "status": "pass",
+          "detail": "",
+          "sdk": "php"
+        },
+        {
+          "name": "README says NBS does not endorse the project",
+          "status": "pass",
+          "detail": "",
+          "sdk": "php"
+        },
+        {
+          "name": "README says the data is not official and what it is not",
+          "status": "pass",
+          "detail": "",
+          "sdk": "php"
+        },
+        {
+          "name": "README states that no license has been granted",
+          "status": "pass",
+          "detail": "",
+          "sdk": "php"
+        },
+        {
+          "name": "the record counts in the README are the dataset's",
+          "status": "pass",
+          "detail": "31 regions, 154 districts, 4,080 wards",
+          "sdk": "php"
+        },
+        {
+          "name": "the version table names the canonical dataset and contract versions",
+          "status": "pass",
+          "detail": "dataset 0.1.0, contract 1.0.0",
+          "sdk": "php"
+        },
+        {
+          "name": "duplicate ward-name figures are the recomputed ones",
+          "status": "pass",
+          "detail": "244 shared, 246 ambiguous, Majengo in 20",
+          "sdk": "php"
+        },
+        {
+          "name": "the quick-start results are what the dataset gives",
+          "status": "pass",
+          "detail": "53 wards in Arumeru; Arumeru, Arusha, Karatu, Longido, Monduli, Ngorongoro",
+          "sdk": "php"
+        },
+        {
+          "name": "every method the README mentions exists in the API",
+          "status": "pass",
+          "detail": "23 names checked",
+          "sdk": "php"
+        },
+        {
+          "name": "supported versions: the README (PHP 8.2 and later) agrees with the manifest",
+          "status": "pass",
+          "detail": "manifest says >=8.2",
+          "sdk": "php"
+        },
+        {
+          "name": "every checksum quoted in the README and changelog is a canonical one",
+          "status": "pass",
+          "detail": "0 quoted",
+          "sdk": "php"
+        },
+        {
+          "name": "the README makes no claim of release, endorsement or a granted license",
+          "status": "pass",
+          "detail": "",
+          "sdk": "php"
+        },
+        {
+          "name": "the changelog marks 0.1.0 as an unreleased draft",
+          "status": "pass",
+          "detail": "",
+          "sdk": "php"
+        },
+        {
+          "name": "README status notice: 0.1.0 draft, not published to Packagist",
+          "status": "pass",
+          "detail": "",
+          "sdk": "laravel"
+        },
+        {
+          "name": "README says the package cannot be installed from the registry yet",
+          "status": "pass",
+          "detail": "",
+          "sdk": "laravel"
+        },
+        {
+          "name": "README gives the approved provenance statement and names the creator",
+          "status": "pass",
+          "detail": "",
+          "sdk": "laravel"
+        },
+        {
+          "name": "README says NBS does not endorse the project",
+          "status": "pass",
+          "detail": "",
+          "sdk": "laravel"
+        },
+        {
+          "name": "README says the data is not official and what it is not",
+          "status": "pass",
+          "detail": "",
+          "sdk": "laravel"
+        },
+        {
+          "name": "README states that no license has been granted",
+          "status": "pass",
+          "detail": "",
+          "sdk": "laravel"
+        },
+        {
+          "name": "the record counts in the README are the dataset's",
+          "status": "pass",
+          "detail": "31 regions, 154 districts, 4,080 wards",
+          "sdk": "laravel"
+        },
+        {
+          "name": "the version table names the canonical dataset and contract versions",
+          "status": "pass",
+          "detail": "dataset 0.1.0, contract 1.0.0",
+          "sdk": "laravel"
+        },
+        {
+          "name": "duplicate ward-name figures are the recomputed ones",
+          "status": "pass",
+          "detail": "244 shared, 246 ambiguous, Majengo in 20",
+          "sdk": "laravel"
+        },
+        {
+          "name": "the quick-start results are what the dataset gives",
+          "status": "pass",
+          "detail": "53 wards in Arumeru; Arumeru, Arusha, Karatu, Longido, Monduli, Ngorongoro",
+          "sdk": "laravel"
+        },
+        {
+          "name": "every method the README mentions exists in the API",
+          "status": "pass",
+          "detail": "32 names checked",
+          "sdk": "laravel"
+        },
+        {
+          "name": "supported versions: the README (Laravel 12 and 13) agrees with the manifest",
+          "status": "pass",
+          "detail": "manifest says ^12.0 || ^13.0",
+          "sdk": "laravel"
+        },
+        {
+          "name": "every checksum quoted in the README and changelog is a canonical one",
+          "status": "pass",
+          "detail": "0 quoted",
+          "sdk": "laravel"
+        },
+        {
+          "name": "the README makes no claim of release, endorsement or a granted license",
+          "status": "pass",
+          "detail": "",
+          "sdk": "laravel"
+        },
+        {
+          "name": "the changelog marks 0.1.0 as an unreleased draft",
+          "status": "pass",
+          "detail": "",
+          "sdk": "laravel"
+        },
+        {
+          "name": "README status notice: 0.1.0 draft, not published to pub.dev",
+          "status": "pass",
+          "detail": "",
+          "sdk": "dart"
+        },
+        {
+          "name": "README says the package cannot be installed from the registry yet",
+          "status": "pass",
+          "detail": "",
+          "sdk": "dart"
+        },
+        {
+          "name": "README gives the approved provenance statement and names the creator",
+          "status": "pass",
+          "detail": "",
+          "sdk": "dart"
+        },
+        {
+          "name": "README says NBS does not endorse the project",
+          "status": "pass",
+          "detail": "",
+          "sdk": "dart"
+        },
+        {
+          "name": "README says the data is not official and what it is not",
+          "status": "pass",
+          "detail": "",
+          "sdk": "dart"
+        },
+        {
+          "name": "README states that no license has been granted",
+          "status": "pass",
+          "detail": "",
+          "sdk": "dart"
+        },
+        {
+          "name": "the record counts in the README are the dataset's",
+          "status": "pass",
+          "detail": "31 regions, 154 districts, 4,080 wards",
+          "sdk": "dart"
+        },
+        {
+          "name": "the version table names the canonical dataset and contract versions",
+          "status": "pass",
+          "detail": "dataset 0.1.0, contract 1.0.0",
+          "sdk": "dart"
+        },
+        {
+          "name": "duplicate ward-name figures are the recomputed ones",
+          "status": "pass",
+          "detail": "244 shared, 246 ambiguous, Majengo in 20",
+          "sdk": "dart"
+        },
+        {
+          "name": "the quick-start results are what the dataset gives",
+          "status": "pass",
+          "detail": "53 wards in Arumeru; Arumeru, Arusha, Karatu, Longido, Monduli, Ngorongoro",
+          "sdk": "dart"
+        },
+        {
+          "name": "the number of places matching `ma` is right",
+          "status": "pass",
+          "detail": "729",
+          "sdk": "dart"
+        },
+        {
+          "name": "every method the README mentions exists in the API",
+          "status": "pass",
+          "detail": "23 names checked",
+          "sdk": "dart"
+        },
+        {
+          "name": "supported versions: the README (Dart 3.0 minimum) agrees with the manifest",
+          "status": "pass",
+          "detail": "manifest says ^3.0.0",
+          "sdk": "dart"
+        },
+        {
+          "name": "every checksum quoted in the README and changelog is a canonical one",
+          "status": "pass",
+          "detail": "3 quoted",
+          "sdk": "dart"
+        },
+        {
+          "name": "the README makes no claim of release, endorsement or a granted license",
+          "status": "pass",
+          "detail": "",
+          "sdk": "dart"
+        },
+        {
+          "name": "the changelog marks 0.1.0 as an unreleased draft",
+          "status": "pass",
+          "detail": "",
+          "sdk": "dart"
+        },
+        {
+          "name": "the Dart README keeps Android, Windows and physical phones marked as not tested",
+          "status": "pass",
+          "detail": "",
+          "sdk": "dart"
+        },
+        {
+          "name": "the Dart README does not list Android among the tested Flutter targets",
+          "status": "pass",
+          "detail": "",
+          "sdk": "dart"
+        },
+        {
+          "name": "the Laravel README says Laravel 11 is not supported",
+          "status": "pass",
+          "detail": "",
+          "sdk": "laravel"
+        },
+        {
+          "name": "the Laravel README describes the facade's handling of a non-integer limit (KD-1)",
+          "status": "pass",
+          "detail": "",
+          "sdk": "laravel"
+        },
+        {
+          "name": "the JavaScript README says it was not tested in real browsers",
+          "status": "pass",
+          "detail": "",
+          "sdk": "javascript"
+        },
+        {
+          "name": "no manifest or LICENSE file grants a license",
+          "status": "pass",
+          "detail": "javascript: UNLICENSED, php: proprietary, laravel: proprietary, python: none declared, dart: placeholder",
+          "sdk": null
+        },
+        {
+          "name": "its release check still refuses a release",
+          "status": "pass",
+          "detail": "exit 1, 2 reason(s) listed",
+          "sdk": "data"
+        },
+        {
+          "name": "its release check still refuses a release",
+          "status": "pass",
+          "detail": "exit 1, 4 reason(s) listed",
+          "sdk": "php"
+        },
+        {
+          "name": "its release check still refuses a release",
+          "status": "pass",
+          "detail": "exit 1, 5 reason(s) listed",
+          "sdk": "laravel"
+        },
+        {
+          "name": "its release check still refuses a release",
+          "status": "pass",
+          "detail": "exit 1, 5 reason(s) listed",
+          "sdk": "dart"
+        },
+        {
+          "name": "npm publish is blocked by \"private\": true",
+          "status": "pass",
+          "detail": "",
+          "sdk": "javascript"
+        },
+        {
+          "name": "PyPI upload is blocked by the Private :: Do Not Upload classifier",
+          "status": "pass",
+          "detail": "",
+          "sdk": "python"
+        },
+        {
+          "name": "pub.dev publishing is blocked by publish_to: none",
+          "status": "pass",
+          "detail": "",
+          "sdk": "dart"
+        }
+      ],
+      "data": {
+        "facts": {
+          "regions": 31,
+          "districts": 154,
+          "wards": 4080,
+          "shared_names": 244,
+          "ambiguous_lookups": 246,
+          "majengo": 20,
+          "arumeru_wards": 53,
+          "arusha_districts": "Arumeru, Arusha, Karatu, Longido, Monduli, Ngorongoro",
+          "ma_matches": 729,
+          "morogoro": [
+            "region",
+            "district"
+          ]
+        },
+        "license_fields": {
+          "javascript": "UNLICENSED",
+          "php": "proprietary",
+          "laravel": "proprietary",
+          "python": "none declared",
+          "dart": "placeholder"
+        }
+      }
+    },
+    "workflows": {
+      "title": "CI/CD preparation",
+      "checks": [
+        {
+          "name": "has a CI workflow",
+          "status": "pass",
+          "detail": "ci.yml, integration.yml, release.yml",
+          "sdk": "data"
+        },
+        {
+          "name": ".github/workflows/ci.yml is valid YAML",
+          "status": "pass",
+          "detail": "",
+          "sdk": "data"
+        },
+        {
+          "name": ".github/workflows/ci.yml: structure, paths, scripts and working directories exist",
+          "status": "pass",
+          "detail": "2 job(s), 7 run step(s)",
+          "sdk": "data"
+        },
+        {
+          "name": ".github/workflows/ci.yml: every action is given a version",
+          "status": "pass",
+          "detail": "actions/checkout@v4, actions/setup-python@v5",
+          "sdk": "data"
+        },
+        {
+          "name": ".github/workflows/integration.yml is valid YAML",
+          "status": "pass",
+          "detail": "",
+          "sdk": "data"
+        },
+        {
+          "name": ".github/workflows/integration.yml: structure, paths, scripts and working directories exist",
+          "status": "pass",
+          "detail": "2 job(s), 14 run step(s)",
+          "sdk": "data"
+        },
+        {
+          "name": ".github/workflows/integration.yml: every action is given a version",
+          "status": "pass",
+          "detail": "actions/checkout@v4, actions/setup-node@v4, actions/setup-python@v5, actions/upload-artifact@v4, dart-lang/setup-dart@v1, shivammathur/setup-php@v2",
+          "sdk": "data"
+        },
+        {
+          "name": ".github/workflows/integration.yml assumes",
+          "status": "note",
+          "detail": "checks out the tanzania-geo-dart repository of the same owner: it must exist on GitHub and be readable by this workflow (a private repository needs a token)",
+          "sdk": "data"
+        },
+        {
+          "name": ".github/workflows/integration.yml assumes",
+          "status": "note",
+          "detail": "checks out the tanzania-geo-js repository of the same owner: it must exist on GitHub and be readable by this workflow (a private repository needs a token)",
+          "sdk": "data"
+        },
+        {
+          "name": ".github/workflows/integration.yml assumes",
+          "status": "note",
+          "detail": "checks out the tanzania-geo-laravel repository of the same owner: it must exist on GitHub and be readable by this workflow (a private repository needs a token)",
+          "sdk": "data"
+        },
+        {
+          "name": ".github/workflows/integration.yml assumes",
+          "status": "note",
+          "detail": "checks out the tanzania-geo-php repository of the same owner: it must exist on GitHub and be readable by this workflow (a private repository needs a token)",
+          "sdk": "data"
+        },
+        {
+          "name": ".github/workflows/integration.yml assumes",
+          "status": "note",
+          "detail": "checks out the tanzania-geo-python repository of the same owner: it must exist on GitHub and be readable by this workflow (a private repository needs a token)",
+          "sdk": "data"
+        },
+        {
+          "name": ".github/workflows/release.yml is valid YAML",
+          "status": "pass",
+          "detail": "",
+          "sdk": "data"
+        },
+        {
+          "name": ".github/workflows/release.yml: structure, paths, scripts and working directories exist",
+          "status": "pass",
+          "detail": "1 job(s), 8 run step(s)",
+          "sdk": "data"
+        },
+        {
+          "name": ".github/workflows/release.yml: every action is given a version",
+          "status": "pass",
+          "detail": "actions/checkout@v4, actions/setup-python@v5",
+          "sdk": "data"
+        },
+        {
+          "name": ".github/workflows/release.yml assumes",
+          "status": "note",
+          "detail": "creates a draft GitHub release: needs the repository and contents: write",
+          "sdk": "data"
+        },
+        {
+          "name": ".github/dependabot.yml is valid and its directories exist",
+          "status": "pass",
+          "detail": "2 update entries",
+          "sdk": "data"
+        },
+        {
+          "name": "has a CI workflow",
+          "status": "pass",
+          "detail": "ci.yml, publish.yml",
+          "sdk": "javascript"
+        },
+        {
+          "name": ".github/workflows/ci.yml is valid YAML",
+          "status": "pass",
+          "detail": "",
+          "sdk": "javascript"
+        },
+        {
+          "name": ".github/workflows/ci.yml: structure, paths, scripts and working directories exist",
+          "status": "pass",
+          "detail": "2 job(s), 8 run step(s)",
+          "sdk": "javascript"
+        },
+        {
+          "name": ".github/workflows/ci.yml: every action is given a version",
+          "status": "pass",
+          "detail": "actions/checkout@v4, actions/setup-node@v4",
+          "sdk": "javascript"
+        },
+        {
+          "name": ".github/workflows/publish.yml is valid YAML",
+          "status": "pass",
+          "detail": "",
+          "sdk": "javascript"
+        },
+        {
+          "name": ".github/workflows/publish.yml: structure, paths, scripts and working directories exist",
+          "status": "pass",
+          "detail": "1 job(s), 4 run step(s)",
+          "sdk": "javascript"
+        },
+        {
+          "name": ".github/workflows/publish.yml: every action is given a version",
+          "status": "pass",
+          "detail": "actions/checkout@v4, actions/setup-node@v4",
+          "sdk": "javascript"
+        },
+        {
+          "name": ".github/workflows/publish.yml assumes",
+          "status": "note",
+          "detail": "publishes to npm: needs the package name to be free, npm trusted publishing configured for the repository, and \"private\": true removed",
+          "sdk": "javascript"
+        },
+        {
+          "name": ".github/workflows/publish.yml assumes",
+          "status": "note",
+          "detail": "requests an OIDC token: only meaningful once the registry trusts this repository",
+          "sdk": "javascript"
+        },
+        {
+          "name": ".github/workflows/publish.yml assumes",
+          "status": "note",
+          "detail": "uses the GitHub environment \"npm\": it must be created in the repository settings",
+          "sdk": "javascript"
+        },
+        {
+          "name": ".github/workflows/publish.yml: publishing starts only from a release or a version tag made by a person",
+          "status": "pass",
+          "detail": "release",
+          "sdk": "javascript"
+        },
+        {
+          "name": ".github/dependabot.yml is valid and its directories exist",
+          "status": "pass",
+          "detail": "2 update entries",
+          "sdk": "javascript"
+        },
+        {
+          "name": "has a CI workflow",
+          "status": "pass",
+          "detail": "ci.yml, publish.yml",
+          "sdk": "python"
+        },
+        {
+          "name": ".github/workflows/ci.yml is valid YAML",
+          "status": "pass",
+          "detail": "",
+          "sdk": "python"
+        },
+        {
+          "name": ".github/workflows/ci.yml: structure, paths, scripts and working directories exist",
+          "status": "pass",
+          "detail": "2 job(s), 8 run step(s)",
+          "sdk": "python"
+        },
+        {
+          "name": ".github/workflows/ci.yml: every action is given a version",
+          "status": "pass",
+          "detail": "actions/checkout@v4, actions/setup-python@v5",
+          "sdk": "python"
+        },
+        {
+          "name": ".github/workflows/publish.yml is valid YAML",
+          "status": "pass",
+          "detail": "",
+          "sdk": "python"
+        },
+        {
+          "name": ".github/workflows/publish.yml: structure, paths, scripts and working directories exist",
+          "status": "pass",
+          "detail": "2 job(s), 4 run step(s)",
+          "sdk": "python"
+        },
+        {
+          "name": ".github/workflows/publish.yml: every action is given a version",
+          "status": "pass",
+          "detail": "actions/checkout@v4, actions/download-artifact@v4, actions/setup-python@v5, actions/upload-artifact@v4, pypa/gh-action-pypi-publish@release",
+          "sdk": "python"
+        },
+        {
+          "name": ".github/workflows/publish.yml assumes",
+          "status": "note",
+          "detail": "publishes to PyPI: needs a trusted publisher configured for the repository and the Private :: Do Not Upload classifier removed",
+          "sdk": "python"
+        },
+        {
+          "name": ".github/workflows/publish.yml assumes",
+          "status": "note",
+          "detail": "requests an OIDC token: only meaningful once the registry trusts this repository",
+          "sdk": "python"
+        },
+        {
+          "name": ".github/workflows/publish.yml assumes",
+          "status": "note",
+          "detail": "uses the GitHub environment \"pypi\": it must be created in the repository settings",
+          "sdk": "python"
+        },
+        {
+          "name": ".github/workflows/publish.yml: publishing starts only from a release or a version tag made by a person",
+          "status": "pass",
+          "detail": "release",
+          "sdk": "python"
+        },
+        {
+          "name": ".github/dependabot.yml is valid and its directories exist",
+          "status": "pass",
+          "detail": "2 update entries",
+          "sdk": "python"
+        },
+        {
+          "name": "has a CI workflow",
+          "status": "pass",
+          "detail": "ci.yml, release.yml",
+          "sdk": "php"
+        },
+        {
+          "name": ".github/workflows/ci.yml is valid YAML",
+          "status": "pass",
+          "detail": "",
+          "sdk": "php"
+        },
+        {
+          "name": ".github/workflows/ci.yml: structure, paths, scripts and working directories exist",
+          "status": "pass",
+          "detail": "2 job(s), 8 run step(s)",
+          "sdk": "php"
+        },
+        {
+          "name": ".github/workflows/ci.yml: every action is given a version",
+          "status": "pass",
+          "detail": "actions/checkout@v4, shivammathur/setup-php@v2",
+          "sdk": "php"
+        },
+        {
+          "name": ".github/workflows/release.yml is valid YAML",
+          "status": "pass",
+          "detail": "",
+          "sdk": "php"
+        },
+        {
+          "name": ".github/workflows/release.yml: structure, paths, scripts and working directories exist",
+          "status": "pass",
+          "detail": "2 job(s), 4 run step(s)",
+          "sdk": "php"
+        },
+        {
+          "name": ".github/workflows/release.yml: every action is given a version",
+          "status": "pass",
+          "detail": "actions/checkout@v4, shivammathur/setup-php@v2",
+          "sdk": "php"
+        },
+        {
+          "name": ".github/workflows/release.yml assumes",
+          "status": "note",
+          "detail": "creates a draft GitHub release: needs the repository and contents: write",
+          "sdk": "php"
+        },
+        {
+          "name": ".github/workflows/release.yml assumes",
+          "status": "note",
+          "detail": "relies on Packagist reading tags from a registered public repository: tagging is the release",
+          "sdk": "php"
+        },
+        {
+          "name": ".github/dependabot.yml is valid and its directories exist",
+          "status": "pass",
+          "detail": "2 update entries",
+          "sdk": "php"
+        },
+        {
+          "name": "has a CI workflow",
+          "status": "pass",
+          "detail": "ci.yml, release.yml",
+          "sdk": "laravel"
+        },
+        {
+          "name": ".github/workflows/ci.yml is valid YAML",
+          "status": "pass",
+          "detail": "",
+          "sdk": "laravel"
+        },
+        {
+          "name": ".github/workflows/ci.yml: structure, paths, scripts and working directories exist",
+          "status": "pass",
+          "detail": "3 job(s), 10 run step(s)",
+          "sdk": "laravel"
+        },
+        {
+          "name": ".github/workflows/ci.yml: every action is given a version",
+          "status": "pass",
+          "detail": "actions/checkout@v4, shivammathur/setup-php@v2",
+          "sdk": "laravel"
+        },
+        {
+          "name": ".github/workflows/ci.yml assumes",
+          "status": "note",
+          "detail": "checks out the tanzania-geo-php repository of the same owner: it must exist on GitHub and be readable by this workflow (a private repository needs a token)",
+          "sdk": "laravel"
+        },
+        {
+          "name": ".github/workflows/release.yml is valid YAML",
+          "status": "pass",
+          "detail": "",
+          "sdk": "laravel"
+        },
+        {
+          "name": ".github/workflows/release.yml: structure, paths, scripts and working directories exist",
+          "status": "pass",
+          "detail": "2 job(s), 4 run step(s)",
+          "sdk": "laravel"
+        },
+        {
+          "name": ".github/workflows/release.yml: every action is given a version",
+          "status": "pass",
+          "detail": "actions/checkout@v4, shivammathur/setup-php@v2",
+          "sdk": "laravel"
+        },
+        {
+          "name": ".github/workflows/release.yml assumes",
+          "status": "note",
+          "detail": "creates a draft GitHub release: needs the repository and contents: write",
+          "sdk": "laravel"
+        },
+        {
+          "name": ".github/workflows/release.yml assumes",
+          "status": "note",
+          "detail": "installs the tanzania-geo PHP package from Packagist: it must have been released there first",
+          "sdk": "laravel"
+        },
+        {
+          "name": ".github/workflows/release.yml assumes",
+          "status": "note",
+          "detail": "relies on Packagist reading tags from a registered public repository: tagging is the release",
+          "sdk": "laravel"
+        },
+        {
+          "name": ".github/dependabot.yml is valid and its directories exist",
+          "status": "pass",
+          "detail": "2 update entries",
+          "sdk": "laravel"
+        },
+        {
+          "name": "has a CI workflow",
+          "status": "pass",
+          "detail": "ci.yml, publish.yml",
+          "sdk": "dart"
+        },
+        {
+          "name": ".github/workflows/ci.yml is valid YAML",
+          "status": "pass",
+          "detail": "",
+          "sdk": "dart"
+        },
+        {
+          "name": ".github/workflows/ci.yml: structure, paths, scripts and working directories exist",
+          "status": "pass",
+          "detail": "3 job(s), 10 run step(s)",
+          "sdk": "dart"
+        },
+        {
+          "name": ".github/workflows/ci.yml: every action is given a version",
+          "status": "pass",
+          "detail": "actions/checkout@v4, actions/setup-node@v4, dart-lang/setup-dart@v1, subosito/flutter-action@v2",
+          "sdk": "dart"
+        },
+        {
+          "name": ".github/workflows/publish.yml is valid YAML",
+          "status": "pass",
+          "detail": "",
+          "sdk": "dart"
+        },
+        {
+          "name": ".github/workflows/publish.yml: structure, paths, scripts and working directories exist",
+          "status": "pass",
+          "detail": "2 job(s), 5 run step(s)",
+          "sdk": "dart"
+        },
+        {
+          "name": ".github/workflows/publish.yml: every action is given a version",
+          "status": "pass",
+          "detail": "actions/checkout@v4, actions/setup-node@v4, dart-lang/setup-dart@v1",
+          "sdk": "dart"
+        },
+        {
+          "name": ".github/workflows/publish.yml assumes",
+          "status": "note",
+          "detail": "publishes to pub.dev: needs one manual first publication, automated publishing enabled for the package, and publish_to: none removed",
+          "sdk": "dart"
+        },
+        {
+          "name": ".github/workflows/publish.yml assumes",
+          "status": "note",
+          "detail": "requests an OIDC token: only meaningful once the registry trusts this repository",
+          "sdk": "dart"
+        },
+        {
+          "name": ".github/workflows/publish.yml assumes",
+          "status": "note",
+          "detail": "uses the GitHub environment \"pub.dev\": it must be created in the repository settings",
+          "sdk": "dart"
+        },
+        {
+          "name": ".github/workflows/publish.yml: publishing starts only from a release or a version tag made by a person",
+          "status": "pass",
+          "detail": "push",
+          "sdk": "dart"
+        },
+        {
+          "name": ".github/dependabot.yml is valid and its directories exist",
+          "status": "pass",
+          "detail": "3 update entries",
+          "sdk": "dart"
+        },
+        {
+          "name": "its CI installs no TanzaniaGeo package from a registry",
+          "status": "pass",
+          "detail": "",
+          "sdk": "javascript"
+        },
+        {
+          "name": "its CI installs no TanzaniaGeo package from a registry",
+          "status": "pass",
+          "detail": "",
+          "sdk": "python"
+        },
+        {
+          "name": "its CI installs no TanzaniaGeo package from a registry",
+          "status": "pass",
+          "detail": "",
+          "sdk": "php"
+        },
+        {
+          "name": "its CI installs no TanzaniaGeo package from a registry",
+          "status": "pass",
+          "detail": "",
+          "sdk": "laravel"
+        },
+        {
+          "name": "its CI installs no TanzaniaGeo package from a registry",
+          "status": "pass",
+          "detail": "",
+          "sdk": "dart"
+        }
+      ],
+      "data": {
+        "workflows": {
+          "tanzania-geo-data/.github/workflows/ci.yml": {
+            "triggers": [
+              "push",
+              "pull_request"
+            ],
+            "jobs": [
+              "validate",
+              "dependencies"
+            ],
+            "run_steps": 7,
+            "actions": [
+              "actions/checkout@v4",
+              "actions/setup-python@v5"
+            ],
+            "assumes": [],
+            "publishes": false
+          },
+          "tanzania-geo-data/.github/workflows/integration.yml": {
+            "triggers": [
+              "workflow_dispatch"
+            ],
+            "jobs": [
+              "agreement",
+              "packages"
+            ],
+            "run_steps": 14,
+            "actions": [
+              "actions/checkout@v4",
+              "actions/setup-node@v4",
+              "actions/setup-python@v5",
+              "actions/upload-artifact@v4",
+              "dart-lang/setup-dart@v1",
+              "shivammathur/setup-php@v2"
+            ],
+            "assumes": [
+              "checks out the tanzania-geo-dart repository of the same owner: it must exist on GitHub and be readable by this workflow (a private repository needs a token)",
+              "checks out the tanzania-geo-js repository of the same owner: it must exist on GitHub and be readable by this workflow (a private repository needs a token)",
+              "checks out the tanzania-geo-laravel repository of the same owner: it must exist on GitHub and be readable by this workflow (a private repository needs a token)",
+              "checks out the tanzania-geo-php repository of the same owner: it must exist on GitHub and be readable by this workflow (a private repository needs a token)",
+              "checks out the tanzania-geo-python repository of the same owner: it must exist on GitHub and be readable by this workflow (a private repository needs a token)"
+            ],
+            "publishes": false
+          },
+          "tanzania-geo-data/.github/workflows/release.yml": {
+            "triggers": [
+              "push"
+            ],
+            "jobs": [
+              "release"
+            ],
+            "run_steps": 8,
+            "actions": [
+              "actions/checkout@v4",
+              "actions/setup-python@v5"
+            ],
+            "assumes": [
+              "creates a draft GitHub release: needs the repository and contents: write"
+            ],
+            "publishes": false
+          },
+          "tanzania-geo-js/.github/workflows/ci.yml": {
+            "triggers": [
+              "push",
+              "pull_request"
+            ],
+            "jobs": [
+              "check",
+              "audit"
+            ],
+            "run_steps": 8,
+            "actions": [
+              "actions/checkout@v4",
+              "actions/setup-node@v4"
+            ],
+            "assumes": [],
+            "publishes": false
+          },
+          "tanzania-geo-js/.github/workflows/publish.yml": {
+            "triggers": [
+              "release"
+            ],
+            "jobs": [
+              "publish"
+            ],
+            "run_steps": 4,
+            "actions": [
+              "actions/checkout@v4",
+              "actions/setup-node@v4"
+            ],
+            "assumes": [
+              "publishes to npm: needs the package name to be free, npm trusted publishing configured for the repository, and \"private\": true removed",
+              "requests an OIDC token: only meaningful once the registry trusts this repository",
+              "uses the GitHub environment \"npm\": it must be created in the repository settings"
+            ],
+            "publishes": true
+          },
+          "tanzania-geo-python/.github/workflows/ci.yml": {
+            "triggers": [
+              "push",
+              "pull_request"
+            ],
+            "jobs": [
+              "test",
+              "quality"
+            ],
+            "run_steps": 8,
+            "actions": [
+              "actions/checkout@v4",
+              "actions/setup-python@v5"
+            ],
+            "assumes": [],
+            "publishes": false
+          },
+          "tanzania-geo-python/.github/workflows/publish.yml": {
+            "triggers": [
+              "release"
+            ],
+            "jobs": [
+              "build",
+              "publish"
+            ],
+            "run_steps": 4,
+            "actions": [
+              "actions/checkout@v4",
+              "actions/download-artifact@v4",
+              "actions/setup-python@v5",
+              "actions/upload-artifact@v4",
+              "pypa/gh-action-pypi-publish@release"
+            ],
+            "assumes": [
+              "publishes to PyPI: needs a trusted publisher configured for the repository and the Private :: Do Not Upload classifier removed",
+              "requests an OIDC token: only meaningful once the registry trusts this repository",
+              "uses the GitHub environment \"pypi\": it must be created in the repository settings"
+            ],
+            "publishes": true
+          },
+          "tanzania-geo-php/.github/workflows/ci.yml": {
+            "triggers": [
+              "push",
+              "pull_request"
+            ],
+            "jobs": [
+              "test",
+              "quality"
+            ],
+            "run_steps": 8,
+            "actions": [
+              "actions/checkout@v4",
+              "shivammathur/setup-php@v2"
+            ],
+            "assumes": [],
+            "publishes": false
+          },
+          "tanzania-geo-php/.github/workflows/release.yml": {
+            "triggers": [
+              "push"
+            ],
+            "jobs": [
+              "verify",
+              "draft-release"
+            ],
+            "run_steps": 4,
+            "actions": [
+              "actions/checkout@v4",
+              "shivammathur/setup-php@v2"
+            ],
+            "assumes": [
+              "creates a draft GitHub release: needs the repository and contents: write",
+              "relies on Packagist reading tags from a registered public repository: tagging is the release"
+            ],
+            "publishes": false
+          },
+          "tanzania-geo-laravel/.github/workflows/ci.yml": {
+            "triggers": [
+              "push",
+              "pull_request"
+            ],
+            "jobs": [
+              "test",
+              "lowest",
+              "quality"
+            ],
+            "run_steps": 10,
+            "actions": [
+              "actions/checkout@v4",
+              "shivammathur/setup-php@v2"
+            ],
+            "assumes": [
+              "checks out the tanzania-geo-php repository of the same owner: it must exist on GitHub and be readable by this workflow (a private repository needs a token)"
+            ],
+            "publishes": false
+          },
+          "tanzania-geo-laravel/.github/workflows/release.yml": {
+            "triggers": [
+              "push"
+            ],
+            "jobs": [
+              "verify",
+              "draft-release"
+            ],
+            "run_steps": 4,
+            "actions": [
+              "actions/checkout@v4",
+              "shivammathur/setup-php@v2"
+            ],
+            "assumes": [
+              "creates a draft GitHub release: needs the repository and contents: write",
+              "installs the tanzania-geo PHP package from Packagist: it must have been released there first",
+              "relies on Packagist reading tags from a registered public repository: tagging is the release"
+            ],
+            "publishes": false
+          },
+          "tanzania-geo-dart/.github/workflows/ci.yml": {
+            "triggers": [
+              "push",
+              "pull_request"
+            ],
+            "jobs": [
+              "test",
+              "quality",
+              "flutter"
+            ],
+            "run_steps": 10,
+            "actions": [
+              "actions/checkout@v4",
+              "actions/setup-node@v4",
+              "dart-lang/setup-dart@v1",
+              "subosito/flutter-action@v2"
+            ],
+            "assumes": [],
+            "publishes": false
+          },
+          "tanzania-geo-dart/.github/workflows/publish.yml": {
+            "triggers": [
+              "push"
+            ],
+            "jobs": [
+              "verify",
+              "publish"
+            ],
+            "run_steps": 5,
+            "actions": [
+              "actions/checkout@v4",
+              "actions/setup-node@v4",
+              "dart-lang/setup-dart@v1"
+            ],
+            "assumes": [
+              "publishes to pub.dev: needs one manual first publication, automated publishing enabled for the package, and publish_to: none removed",
+              "requests an OIDC token: only meaningful once the registry trusts this repository",
+              "uses the GitHub environment \"pub.dev\": it must be created in the repository settings"
+            ],
+            "publishes": true
+          }
+        }
+      }
+    },
+    "checks": {
+      "title": "Each repository's own checks",
+      "checks": [
+        {
+          "name": "python -m ruff check .",
+          "status": "pass",
+          "detail": "0 s",
+          "sdk": "data"
+        },
+        {
+          "name": "python scripts/build_dataset.py --check",
+          "status": "pass",
+          "detail": "0 s",
+          "sdk": "data"
+        },
+        {
+          "name": "python scripts/validate_data.py",
+          "status": "pass",
+          "detail": "1 s",
+          "sdk": "data"
+        },
+        {
+          "name": "python scripts/build_fixtures.py --check",
+          "status": "pass",
+          "detail": "0 s",
+          "sdk": "data"
+        },
+        {
+          "name": "python -m pytest",
+          "status": "pass",
+          "detail": "18 s; test counts reported: 160",
+          "sdk": "data"
+        },
+        {
+          "name": "npm run check",
+          "status": "pass",
+          "detail": "3 s; test counts reported: 504, 5, 504",
+          "sdk": "javascript"
+        },
+        {
+          "name": "python scripts/sync_data.py --verify",
+          "status": "pass",
+          "detail": "0 s",
+          "sdk": "python"
+        },
+        {
+          "name": "python scripts/generate_data.py --check",
+          "status": "pass",
+          "detail": "0 s",
+          "sdk": "python"
+        },
+        {
+          "name": "python -m ruff check .",
+          "status": "pass",
+          "detail": "0 s",
+          "sdk": "python"
+        },
+        {
+          "name": "python -m ruff format --check .",
+          "status": "pass",
+          "detail": "0 s",
+          "sdk": "python"
+        },
+        {
+          "name": "python -m mypy",
+          "status": "pass",
+          "detail": "0 s",
+          "sdk": "python"
+        },
+        {
+          "name": "python -m pytest",
+          "status": "pass",
+          "detail": "1 s; test counts reported: 564",
+          "sdk": "python"
+        },
+        {
+          "name": "python scripts/check_package.py",
+          "status": "pass",
+          "detail": "6 s",
+          "sdk": "python"
+        },
+        {
+          "name": "composer check",
+          "status": "pass",
+          "detail": "12 s; test counts reported: 481",
+          "sdk": "php"
+        },
+        {
+          "name": "composer check",
+          "status": "pass",
+          "detail": "41 s; test counts reported: 946",
+          "sdk": "laravel"
+        },
+        {
+          "name": "dart run tool/check.dart --web",
+          "status": "pass",
+          "detail": "93 s; test counts reported: 541, 526, 526",
+          "sdk": "dart"
+        }
+      ],
+      "data": {
+        "tests": {
+          "data": [
+            {
+              "command": "{python} -m pytest",
+              "counts": [
+                160
+              ]
+            }
+          ],
+          "javascript": [
+            {
+              "command": "npm run check",
+              "counts": [
+                504,
+                5,
+                504
+              ]
+            }
+          ],
+          "python": [
+            {
+              "command": "{python} -m pytest",
+              "counts": [
+                564
+              ]
+            }
+          ],
+          "php": [
+            {
+              "command": "composer check",
+              "counts": [
+                481
+              ]
+            }
+          ],
+          "laravel": [
+            {
+              "command": "composer check",
+              "counts": [
+                946
+              ]
+            }
+          ],
+          "dart": [
+            {
+              "command": "dart run tool/check.dart --web",
+              "counts": [
+                541,
+                526,
+                526
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

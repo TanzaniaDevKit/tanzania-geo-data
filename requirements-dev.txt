@@ -1,0 +1,5 @@
+# Development and CI tools. The build itself (scripts/build_dataset.py) needs
+# only the Python standard library.
+jsonschema>=4.18
+pytest>=8
+ruff>=0.6

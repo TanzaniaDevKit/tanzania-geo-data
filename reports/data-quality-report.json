@@ -1,0 +1,2100 @@
+{
+  "report": "data-quality",
+  "dataset_version": "0.1.0",
+  "schema_version": "1.0.0",
+  "release_status": "draft - not reviewed, not published",
+  "source": {
+    "path": "data/source/tanzania_locations.csv",
+    "sha256": "628c83ac66ab162400bdac81844aacad177fb37839f04c8af063b3f61841a11e"
+  },
+  "summary": {
+    "source_data_rows": 4083,
+    "quarantined_rows": 2,
+    "duplicate_rows_collapsed": 1,
+    "record_corrections": 3,
+    "anomalies_by_severity": {
+      "error": 3,
+      "warning": 8,
+      "info": 98
+    },
+    "unresolved_errors": 0,
+    "open_for_verification": 8
+  },
+  "reconciliation": {
+    "source_data_rows": 4083,
+    "minus_quarantined_rows": 2,
+    "minus_duplicate_rows_collapsed": 1,
+    "equals_ward_records": 4080,
+    "source_district_values": 156,
+    "minus_district_values_only_in_quarantined_rows": 2,
+    "equals_district_records": 154,
+    "source_regions": 31,
+    "equals_region_records": 31
+  },
+  "record_counts": {
+    "regions": 31,
+    "districts": 154,
+    "wards": 4080
+  },
+  "ward_name_repetition": {
+    "source_spellings": {
+      "names": 232,
+      "occurrences": 544
+    },
+    "published_names": {
+      "names": 244,
+      "wards": 570,
+      "most_frequent": 20
+    },
+    "lookup_names": {
+      "names": 246,
+      "wards": 574,
+      "most_frequent": 20,
+      "spellings_sharing_a_search_key": [
+        [
+          "Kimang'a",
+          "Kimanga"
+        ],
+        [
+          "Ng'apa",
+          "Ngapa"
+        ]
+      ]
+    }
+  },
+  "transformation_rules": [
+    {
+      "id": "T-APOSTROPHE",
+      "description": "Typographic quotes (U+2018, U+2019) replaced by the ASCII apostrophe (U+0027).",
+      "affected_count": 6,
+      "affected": [
+        {
+          "id": "TZ-WRD-DODOMA-MPWAPWA-MANGALIZA",
+          "source_name": "MANG’ALIZA",
+          "name": "Mang'aliza"
+        },
+        {
+          "id": "TZ-WRD-GEITA-BUKOMBE-NGANZO",
+          "source_name": "NG’ANZO",
+          "name": "Ng'anzo"
+        },
+        {
+          "id": "TZ-WRD-MBEYA-CHUNYA-NKUNGUNGU",
+          "source_name": "NKUNG’UNGU",
+          "name": "Nkung'ungu"
+        },
+        {
+          "id": "TZ-WRD-MOROGORO-KILOSA-ULELINGOMBE",
+          "source_name": "ULELING’OMBE",
+          "name": "Uleling'ombe"
+        },
+        {
+          "id": "TZ-WRD-SIMIYU-ITILIMA-KINANGWELI",
+          "source_name": "KINANG’WELI",
+          "name": "Kinang'weli"
+        },
+        {
+          "id": "TZ-WRD-TANGA-PANGANI-KIMANGA",
+          "source_name": "KIMANG’A",
+          "name": "Kimang'a"
+        }
+      ]
+    },
+    {
+      "id": "T-WHITESPACE",
+      "description": "Leading and trailing whitespace removed; internal runs collapsed.",
+      "affected_count": 0,
+      "affected": []
+    },
+    {
+      "id": "T-CASE",
+      "description": "Display casing applied to every name. The verbatim source value of each record is kept in data/registry/ids.csv.",
+      "affected_count": 4233,
+      "names_with_lowercase_connectives": [
+        {
+          "id": "TZ-REG-DAR-ES-SALAAM",
+          "source_name": "DAR ES SALAAM",
+          "name": "Dar es Salaam"
+        },
+        {
+          "id": "TZ-WRD-ARUSHA-ARUMERU-MAJI-YA-CHAI",
+          "source_name": "MAJI YA CHAI",
+          "name": "Maji ya Chai"
+        },
+        {
+          "id": "TZ-WRD-ARUSHA-MONDULI-MTO-WA-MBU",
+          "source_name": "MTO WA MBU",
+          "name": "Mto wa Mbu"
+        },
+        {
+          "id": "TZ-WRD-DODOMA-DODOMA-KIWANJA-CHA-NDEGE",
+          "source_name": "KIWANJA CHA NDEGE",
+          "name": "Kiwanja cha Ndege"
+        },
+        {
+          "id": "TZ-WRD-KATAVI-MPANDA-CBD-UWANJA-WA-NDEGE",
+          "source_name": "UWANJA WA NDEGE",
+          "name": "Uwanja wa Ndege"
+        },
+        {
+          "id": "TZ-WRD-MANYARA-SIMANJIRO-MSITU-WA-TEMBO",
+          "source_name": "MSITU WA TEMBO",
+          "name": "Msitu wa Tembo"
+        },
+        {
+          "id": "TZ-WRD-MARA-SERENGETI-UWANJA-WA-NDEGE",
+          "source_name": "UWANJA WA NDEGE",
+          "name": "Uwanja wa Ndege"
+        },
+        {
+          "id": "TZ-WRD-MBEYA-MBEYA-BONDE-LA-SONGWE",
+          "source_name": "BONDE LA SONGWE",
+          "name": "Bonde la Songwe"
+        },
+        {
+          "id": "TZ-WRD-MOROGORO-MOROGORO-KIWANJA-CHA-NDEGE",
+          "source_name": "KIWANJA CHA NDEGE",
+          "name": "Kiwanja cha Ndege"
+        },
+        {
+          "id": "TZ-WRD-MOROGORO-MOROGORO-UWANJA-WA-TAIFA",
+          "source_name": "UWANJA WA TAIFA",
+          "name": "Uwanja wa Taifa"
+        },
+        {
+          "id": "TZ-WRD-PWANI-KIBAHA-CBD-PICHA-YA-NDEGE",
+          "source_name": "PICHA YA NDEGE",
+          "name": "Picha ya Ndege"
+        },
+        {
+          "id": "TZ-WRD-RUVUMA-TUNDURU-SISI-KWA-SISI",
+          "source_name": "SISI KWA SISI",
+          "name": "Sisi kwa Sisi"
+        }
+      ]
+    }
+  ],
+  "record_corrections": [
+    {
+      "id": "C-0001",
+      "action": "collapse_duplicate",
+      "source_lines": [
+        2694,
+        2695
+      ],
+      "match": {
+        "region": "NJOMBE",
+        "district": "NJOMBE",
+        "ward": "MJIMWEMA"
+      },
+      "reason": "The same row appears twice in a row; one ward record is published.",
+      "evidence": "Lines 2694 and 2695 are byte-identical. Nothing in the source suggests a second, differently named ward was intended.",
+      "review_status": "pending maintainer review"
+    },
+    {
+      "id": "C-0002",
+      "action": "quarantine",
+      "source_lines": [
+        2236
+      ],
+      "match": {
+        "region": "MTWARA",
+        "district": "DINDUMA SHULENI",
+        "ward": ""
+      },
+      "reason": "The ward value is empty and the district value appears on no other row. Publishing it would create a district with no wards from what is probably a ward whose district is missing.",
+      "evidence": "Line 2236 is the only row with this district value. A ward named DINDUMA exists in MTWARA / TANDAHIMBA (line 2400). The source does not say which district the row belongs to, so none is guessed.",
+      "review_status": "pending maintainer review"
+    },
+    {
+      "id": "C-0003",
+      "action": "quarantine",
+      "source_lines": [
+        2237
+      ],
+      "match": {
+        "region": "MTWARA",
+        "district": "MAGOMBYA",
+        "ward": ""
+      },
+      "reason": "The ward value is empty and the district value appears on no other row. Publishing it would create a district with no wards from what is probably a ward whose district is missing.",
+      "evidence": "Line 2237 is the only row with this district value. The source does not say which district the row belongs to, so none is guessed.",
+      "review_status": "pending maintainer review"
+    }
+  ],
+  "name_overrides": [],
+  "quarantined_records": [
+    {
+      "line": 2236,
+      "record": {
+        "region": "MTWARA",
+        "district": "DINDUMA SHULENI",
+        "ward": ""
+      },
+      "correction": "C-0002"
+    },
+    {
+      "line": 2237,
+      "record": {
+        "region": "MTWARA",
+        "district": "MAGOMBYA",
+        "ward": ""
+      },
+      "correction": "C-0003"
+    }
+  ],
+  "collapsed_duplicates": [
+    {
+      "line": 2695,
+      "kept_line": 2694,
+      "record": {
+        "region": "NJOMBE",
+        "district": "NJOMBE",
+        "ward": "MJIMWEMA"
+      },
+      "correction": "C-0001"
+    }
+  ],
+  "anomaly_summary": {
+    "EMPTY_FIELD": {
+      "count": 2,
+      "severity": "error",
+      "description": "A region, district or ward value is empty.",
+      "handling": [
+        "Quarantined (left out of the dataset) by correction C-0002.",
+        "Quarantined (left out of the dataset) by correction C-0003."
+      ]
+    },
+    "EXACT_DUPLICATE_ROW": {
+      "count": 1,
+      "severity": "error",
+      "description": "The same region, district and ward appear on more than one line.",
+      "handling": [
+        "Collapsed into one record by correction C-0001."
+      ]
+    },
+    "SIBLING_NAMES_DIFFER_ONLY_BY_PUNCTUATION": {
+      "count": 1,
+      "severity": "warning",
+      "description": "Two wards of one district differ only by spacing or punctuation; they may be one ward recorded twice.",
+      "handling": [
+        "Kept unchanged. Open: needs verification against a reference source."
+      ]
+    },
+    "NON_STANDARD_DISTRICT_LABEL": {
+      "count": 5,
+      "severity": "warning",
+      "description": "District name ends in 'CBD', which is not an official administrative term.",
+      "handling": [
+        "Kept unchanged. Open: needs verification against a reference source."
+      ]
+    },
+    "UNUSUAL_NAME_TOKEN": {
+      "count": 2,
+      "severity": "warning",
+      "description": "Ward name contains a token that is unusual for a place name.",
+      "handling": [
+        "Kept unchanged. Open: needs verification against a reference source."
+      ]
+    },
+    "SIBLING_NAMES_EDIT_DISTANCE_1": {
+      "count": 24,
+      "severity": "info",
+      "description": "Two wards of one district differ by a single character. Most such pairs are genuinely different wards; some may be spelling variants.",
+      "handling": [
+        "Kept unchanged. Informational."
+      ]
+    },
+    "TYPOGRAPHIC_APOSTROPHE": {
+      "count": 6,
+      "severity": "info",
+      "description": "Name uses a typographic quote (U+2018/U+2019) where the rest of the file uses the ASCII apostrophe.",
+      "handling": [
+        "Normalised in `name` by rule T-APOSTROPHE; source value kept."
+      ]
+    },
+    "MIXED_CASE": {
+      "count": 32,
+      "severity": "info",
+      "description": "Name is not fully upper-case, unlike the rest of the file.",
+      "handling": [
+        "Made consistent by display-casing rule T-CASE; source value kept."
+      ]
+    },
+    "UNUSUAL_CHARACTERS": {
+      "count": 15,
+      "severity": "info",
+      "description": "Name contains digits, quotes, brackets, slashes, dots or hyphens.",
+      "handling": [
+        "Kept unchanged. Informational."
+      ]
+    },
+    "ROW_OUT_OF_ORDER": {
+      "count": 6,
+      "severity": "info",
+      "description": "Row sorts before the previous row (the file is otherwise sorted).",
+      "handling": [
+        "Kept unchanged. Informational."
+      ]
+    },
+    "DISTRICT_NAME_EQUALS_REGION_NAME": {
+      "count": 14,
+      "severity": "info",
+      "description": "District shares its region's name. Normal in Tanzania; listed because the two must never be matched by name alone.",
+      "handling": [
+        "Kept unchanged. Informational."
+      ]
+    },
+    "WARD_NAME_REPEATED_ACROSS_DISTRICTS": {
+      "count": 1,
+      "severity": "info",
+      "description": "Ward name occurs in more than one district. Normal; ward names are only unique within a district.",
+      "handling": [
+        "Kept unchanged. Informational."
+      ]
+    }
+  },
+  "anomalies": [
+    {
+      "code": "EMPTY_FIELD",
+      "severity": "error",
+      "lines": [
+        2236
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MTWARA",
+        "district": "DINDUMA SHULENI",
+        "ward": ""
+      },
+      "handling": "Quarantined (left out of the dataset) by correction C-0002."
+    },
+    {
+      "code": "EMPTY_FIELD",
+      "severity": "error",
+      "lines": [
+        2237
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MTWARA",
+        "district": "MAGOMBYA",
+        "ward": ""
+      },
+      "handling": "Quarantined (left out of the dataset) by correction C-0003."
+    },
+    {
+      "code": "EXACT_DUPLICATE_ROW",
+      "severity": "error",
+      "lines": [
+        2694,
+        2695
+      ],
+      "record": {
+        "region": "NJOMBE",
+        "district": "NJOMBE",
+        "ward": "MJIMWEMA"
+      },
+      "handling": "Collapsed into one record by correction C-0001."
+    },
+    {
+      "code": "SIBLING_NAMES_DIFFER_ONLY_BY_PUNCTUATION",
+      "severity": "warning",
+      "lines": [
+        1594,
+        1595
+      ],
+      "region": "MANYARA",
+      "district": "MBULU",
+      "wards": [
+        "SANU BARAY",
+        "SANUBARAY"
+      ],
+      "handling": "Kept unchanged. Open: needs verification against a reference source."
+    },
+    {
+      "code": "NON_STANDARD_DISTRICT_LABEL",
+      "severity": "warning",
+      "lines": [
+        953
+      ],
+      "region": "KATAVI",
+      "district": "MPANDA CBD",
+      "ward_rows": 15,
+      "plain_counterpart_exists": true,
+      "handling": "Kept unchanged. Open: needs verification against a reference source."
+    },
+    {
+      "code": "NON_STANDARD_DISTRICT_LABEL",
+      "severity": "warning",
+      "lines": [
+        1088
+      ],
+      "region": "KIGOMA",
+      "district": "KIGOMA CBD",
+      "ward_rows": 19,
+      "plain_counterpart_exists": true,
+      "handling": "Kept unchanged. Open: needs verification against a reference source."
+    },
+    {
+      "code": "NON_STANDARD_DISTRICT_LABEL",
+      "severity": "warning",
+      "lines": [
+        1899
+      ],
+      "region": "MBEYA",
+      "district": "MBEYA CBD",
+      "ward_rows": 36,
+      "plain_counterpart_exists": true,
+      "handling": "Kept unchanged. Open: needs verification against a reference source."
+    },
+    {
+      "code": "NON_STANDARD_DISTRICT_LABEL",
+      "severity": "warning",
+      "lines": [
+        2771
+      ],
+      "region": "PWANI",
+      "district": "KIBAHA CBD",
+      "ward_rows": 14,
+      "plain_counterpart_exists": true,
+      "handling": "Kept unchanged. Open: needs verification against a reference source."
+    },
+    {
+      "code": "NON_STANDARD_DISTRICT_LABEL",
+      "severity": "warning",
+      "lines": [
+        3757
+      ],
+      "region": "TABORA",
+      "district": "TABORA CBD",
+      "ward_rows": 29,
+      "plain_counterpart_exists": false,
+      "handling": "Kept unchanged. Open: needs verification against a reference source."
+    },
+    {
+      "code": "UNUSUAL_NAME_TOKEN",
+      "severity": "warning",
+      "lines": [
+        71
+      ],
+      "tokens": [
+        "JR"
+      ],
+      "record": {
+        "region": "ARUSHA",
+        "district": "ARUSHA",
+        "ward": "OSUNYAI JR"
+      },
+      "handling": "Kept unchanged. Open: needs verification against a reference source."
+    },
+    {
+      "code": "UNUSUAL_NAME_TOKEN",
+      "severity": "warning",
+      "lines": [
+        79
+      ],
+      "tokens": [
+        "LTD"
+      ],
+      "record": {
+        "region": "ARUSHA",
+        "district": "ARUSHA",
+        "ward": "UNGA LTD"
+      },
+      "handling": "Kept unchanged. Open: needs verification against a reference source."
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        776,
+        777
+      ],
+      "region": "KAGERA",
+      "district": "KARAGWE",
+      "wards": [
+        "NYAKABANGA",
+        "NYAKAHANGA"
+      ],
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        789,
+        793
+      ],
+      "region": "KAGERA",
+      "district": "KYERWA",
+      "wards": [
+        "KAMULI",
+        "KIMULI"
+      ],
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        1415,
+        1416
+      ],
+      "region": "LINDI",
+      "district": "LIWALE",
+      "wards": [
+        "NANGANDO",
+        "NANGANO"
+      ],
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        1480,
+        1493
+      ],
+      "region": "MANYARA",
+      "district": "BABATI",
+      "wards": [
+        "BAGARA",
+        "MAGARA"
+      ],
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        1586,
+        1587
+      ],
+      "region": "MANYARA",
+      "district": "MBULU",
+      "wards": [
+        "MARANG",
+        "MARANGW"
+      ],
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        1688,
+        1689
+      ],
+      "region": "MARA",
+      "district": "MUSOMA",
+      "wards": [
+        "MAKOJO",
+        "MAKOKO"
+      ],
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        1712,
+        1723
+      ],
+      "region": "MARA",
+      "district": "RORYA",
+      "wards": [
+        "IKOMA",
+        "MKOMA"
+      ],
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        1902,
+        1903
+      ],
+      "region": "MBEYA",
+      "district": "MBEYA CBD",
+      "wards": [
+        "IGANJO",
+        "IGANZO"
+      ],
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        2032,
+        2034
+      ],
+      "region": "MOROGORO",
+      "district": "GAIRO",
+      "wards": [
+        "MADEGE",
+        "MANDEGE"
+      ],
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        2055,
+        2056
+      ],
+      "region": "MOROGORO",
+      "district": "KILOMBERO",
+      "wards": [
+        "MANG'ULA",
+        "MANG'ULA \"B\""
+      ],
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        2079,
+        2085
+      ],
+      "region": "MOROGORO",
+      "district": "KILOSA",
+      "wards": [
+        "KIDETE",
+        "KITETE"
+      ],
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        2082,
+        2083
+      ],
+      "region": "MOROGORO",
+      "district": "KILOSA",
+      "wards": [
+        "KIMAMBA A",
+        "KIMAMBA B"
+      ],
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        2099,
+        2105
+      ],
+      "region": "MOROGORO",
+      "district": "KILOSA",
+      "wards": [
+        "MBUMI",
+        "MVUMI"
+      ],
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        2154,
+        2155
+      ],
+      "region": "MOROGORO",
+      "district": "MOROGORO",
+      "wards": [
+        "MAFIGA",
+        "MAFISA"
+      ],
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        2159,
+        2167
+      ],
+      "region": "MOROGORO",
+      "district": "MOROGORO",
+      "wards": [
+        "MBUYUNI",
+        "MKUYUNI"
+      ],
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        2373,
+        2374
+      ],
+      "region": "MTWARA",
+      "district": "NEWALA",
+      "wards": [
+        "MCHOLI I",
+        "MCHOLI II"
+      ],
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        2568,
+        2569
+      ],
+      "region": "MWANZA",
+      "district": "SENGEREMA",
+      "wards": [
+        "KALBEZO",
+        "KALEBEZO"
+      ],
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        2719,
+        2722
+      ],
+      "region": "NJOMBE",
+      "district": "WANGING'OMBE",
+      "wards": [
+        "MAKOGA",
+        "MKOGA"
+      ],
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        2991,
+        2992
+      ],
+      "region": "RUVUMA",
+      "district": "MBINGA",
+      "wards": [
+        "MBINGA MJINI",
+        "MBINGA MJINI B"
+      ],
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        3521,
+        3522
+      ],
+      "region": "SINGIDA",
+      "district": "SINGIDA",
+      "wards": [
+        "MUGHANGA",
+        "MUGHUNGA"
+      ],
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        3675,
+        3681
+      ],
+      "region": "TABORA",
+      "district": "KALIUA",
+      "wards": [
+        "MILAMBO",
+        "SILAMBO"
+      ],
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        3716,
+        3720
+      ],
+      "region": "TABORA",
+      "district": "NZEGA",
+      "wards": [
+        "MWAMALA",
+        "MWASALA"
+      ],
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        3743,
+        3745
+      ],
+      "region": "TABORA",
+      "district": "SIKONGE",
+      "wards": [
+        "Kipanga",
+        "Kisanga"
+      ],
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "SIBLING_NAMES_EDIT_DISTANCE_1",
+      "severity": "info",
+      "lines": [
+        3936,
+        3937
+      ],
+      "region": "TANGA",
+      "district": "LUSHOTO",
+      "wards": [
+        "DULE 'M'",
+        "DULE \"B\""
+      ],
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "TYPOGRAPHIC_APOSTROPHE",
+      "severity": "info",
+      "lines": [
+        455
+      ],
+      "field": "ward",
+      "record": {
+        "region": "DODOMA",
+        "district": "MPWAPWA",
+        "ward": "MANG’ALIZA"
+      },
+      "handling": "Normalised in `name` by rule T-APOSTROPHE; source value kept."
+    },
+    {
+      "code": "TYPOGRAPHIC_APOSTROPHE",
+      "severity": "info",
+      "lines": [
+        483
+      ],
+      "field": "ward",
+      "record": {
+        "region": "GEITA",
+        "district": "BUKOMBE",
+        "ward": "NG’ANZO"
+      },
+      "handling": "Normalised in `name` by rule T-APOSTROPHE; source value kept."
+    },
+    {
+      "code": "TYPOGRAPHIC_APOSTROPHE",
+      "severity": "info",
+      "lines": [
+        1815
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MBEYA",
+        "district": "CHUNYA",
+        "ward": "NKUNG’UNGU"
+      },
+      "handling": "Normalised in `name` by rule T-APOSTROPHE; source value kept."
+    },
+    {
+      "code": "TYPOGRAPHIC_APOSTROPHE",
+      "severity": "info",
+      "lines": [
+        2112
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MOROGORO",
+        "district": "KILOSA",
+        "ward": "ULELING’OMBE"
+      },
+      "handling": "Normalised in `name` by rule T-APOSTROPHE; source value kept."
+    },
+    {
+      "code": "TYPOGRAPHIC_APOSTROPHE",
+      "severity": "info",
+      "lines": [
+        3314
+      ],
+      "field": "ward",
+      "record": {
+        "region": "SIMIYU",
+        "district": "ITILIMA",
+        "ward": "KINANG’WELI"
+      },
+      "handling": "Normalised in `name` by rule T-APOSTROPHE; source value kept."
+    },
+    {
+      "code": "TYPOGRAPHIC_APOSTROPHE",
+      "severity": "info",
+      "lines": [
+        4046
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TANGA",
+        "district": "PANGANI",
+        "ward": "KIMANG’A"
+      },
+      "handling": "Normalised in `name` by rule T-APOSTROPHE; source value kept."
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        1942
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MBEYA",
+        "district": "RUNGWE",
+        "ward": "Isange"
+      },
+      "handling": "Made consistent by display-casing rule T-CASE; source value kept."
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        1945
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MBEYA",
+        "district": "RUNGWE",
+        "ward": "Itete"
+      },
+      "handling": "Made consistent by display-casing rule T-CASE; source value kept."
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        1946
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MBEYA",
+        "district": "RUNGWE",
+        "ward": "Kabula"
+      },
+      "handling": "Made consistent by display-casing rule T-CASE; source value kept."
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        1947
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MBEYA",
+        "district": "RUNGWE",
+        "ward": "Kambasegela"
+      },
+      "handling": "Made consistent by display-casing rule T-CASE; source value kept."
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        1948
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MBEYA",
+        "district": "RUNGWE",
+        "ward": "Kandete"
+      },
+      "handling": "Made consistent by display-casing rule T-CASE; source value kept."
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        1951
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MBEYA",
+        "district": "RUNGWE",
+        "ward": "Kisegese"
+      },
+      "handling": "Made consistent by display-casing rule T-CASE; source value kept."
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        1956
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MBEYA",
+        "district": "RUNGWE",
+        "ward": "Lufilyo"
+      },
+      "handling": "Made consistent by display-casing rule T-CASE; source value kept."
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        1960
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MBEYA",
+        "district": "RUNGWE",
+        "ward": "Luteba"
+      },
+      "handling": "Made consistent by display-casing rule T-CASE; source value kept."
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        1961
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MBEYA",
+        "district": "RUNGWE",
+        "ward": "Lwangwa"
+      },
+      "handling": "Made consistent by display-casing rule T-CASE; source value kept."
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        1968
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MBEYA",
+        "district": "RUNGWE",
+        "ward": "Mpata"
+      },
+      "handling": "Made consistent by display-casing rule T-CASE; source value kept."
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        1969
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MBEYA",
+        "district": "RUNGWE",
+        "ward": "Mpombo"
+      },
+      "handling": "Made consistent by display-casing rule T-CASE; source value kept."
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        1974
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MBEYA",
+        "district": "RUNGWE",
+        "ward": "Ntaba"
+      },
+      "handling": "Made consistent by display-casing rule T-CASE; source value kept."
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3737
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Chabutwa"
+      },
+      "handling": "Made consistent by display-casing rule T-CASE; source value kept."
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3738
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Igigwa"
+      },
+      "handling": "Made consistent by display-casing rule T-CASE; source value kept."
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3739
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Ipole"
+      },
+      "handling": "Made consistent by display-casing rule T-CASE; source value kept."
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3740
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Kiloleli"
+      },
+      "handling": "Made consistent by display-casing rule T-CASE; source value kept."
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3741
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Kiloli"
+      },
+      "handling": "Made consistent by display-casing rule T-CASE; source value kept."
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3742
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Kilumbi"
+      },
+      "handling": "Made consistent by display-casing rule T-CASE; source value kept."
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3743
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Kipanga"
+      },
+      "handling": "Made consistent by display-casing rule T-CASE; source value kept."
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3744
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Kipili"
+      },
+      "handling": "Made consistent by display-casing rule T-CASE; source value kept."
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3745
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Kisanga"
+      },
+      "handling": "Made consistent by display-casing rule T-CASE; source value kept."
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3746
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Kitunda"
+      },
+      "handling": "Made consistent by display-casing rule T-CASE; source value kept."
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3747
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Misheni"
+      },
+      "handling": "Made consistent by display-casing rule T-CASE; source value kept."
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3748
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Mkolye"
+      },
+      "handling": "Made consistent by display-casing rule T-CASE; source value kept."
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3749
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Mole"
+      },
+      "handling": "Made consistent by display-casing rule T-CASE; source value kept."
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3750
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Mpombwe"
+      },
+      "handling": "Made consistent by display-casing rule T-CASE; source value kept."
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3751
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Ngoywa"
+      },
+      "handling": "Made consistent by display-casing rule T-CASE; source value kept."
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3752
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Nyahua"
+      },
+      "handling": "Made consistent by display-casing rule T-CASE; source value kept."
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3753
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Pangale"
+      },
+      "handling": "Made consistent by display-casing rule T-CASE; source value kept."
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3754
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Sikonge"
+      },
+      "handling": "Made consistent by display-casing rule T-CASE; source value kept."
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3755
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Tutuo"
+      },
+      "handling": "Made consistent by display-casing rule T-CASE; source value kept."
+    },
+    {
+      "code": "MIXED_CASE",
+      "severity": "info",
+      "lines": [
+        3756
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "SIKONGE",
+        "ward": "Usunga"
+      },
+      "handling": "Made consistent by display-casing rule T-CASE; source value kept."
+    },
+    {
+      "code": "UNUSUAL_CHARACTERS",
+      "severity": "info",
+      "lines": [
+        153
+      ],
+      "field": "ward",
+      "record": {
+        "region": "ARUSHA",
+        "district": "NGORONGORO",
+        "ward": "OLORIEN-MAGAIDURU"
+      },
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "UNUSUAL_CHARACTERS",
+      "severity": "info",
+      "lines": [
+        855
+      ],
+      "field": "ward",
+      "record": {
+        "region": "KAGERA",
+        "district": "MULEBA",
+        "ward": "MAGATA/KARUTANGA"
+      },
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "UNUSUAL_CHARACTERS",
+      "severity": "info",
+      "lines": [
+        1164
+      ],
+      "field": "ward",
+      "record": {
+        "region": "KILIMANJARO",
+        "district": "MOSHI",
+        "ward": "LONGUO 'B'"
+      },
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "UNUSUAL_CHARACTERS",
+      "severity": "info",
+      "lines": [
+        1240
+      ],
+      "field": "ward",
+      "record": {
+        "region": "KILIMANJARO",
+        "district": "ROMBO",
+        "ward": "USHIRI/IKUINI"
+      },
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "UNUSUAL_CHARACTERS",
+      "severity": "info",
+      "lines": [
+        1246
+      ],
+      "field": "ward",
+      "record": {
+        "region": "KILIMANJARO",
+        "district": "SAME",
+        "ward": "GAVAO - SAWENI"
+      },
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "UNUSUAL_CHARACTERS",
+      "severity": "info",
+      "lines": [
+        1405
+      ],
+      "field": "ward",
+      "record": {
+        "region": "LINDI",
+        "district": "LIWALE",
+        "ward": "LIWALE 'B'"
+      },
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "UNUSUAL_CHARACTERS",
+      "severity": "info",
+      "lines": [
+        1466
+      ],
+      "field": "ward",
+      "record": {
+        "region": "LINDI",
+        "district": "RUANGWA",
+        "ward": "MBWEMKURU (MACHANG'ANJA)"
+      },
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "UNUSUAL_CHARACTERS",
+      "severity": "info",
+      "lines": [
+        1615
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MANYARA",
+        "district": "SIMANJIRO",
+        "ward": "OLJORO NO.5"
+      },
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "UNUSUAL_CHARACTERS",
+      "severity": "info",
+      "lines": [
+        1898
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MBEYA",
+        "district": "MBEYA",
+        "ward": "UTENGULE /USONGWE"
+      },
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "UNUSUAL_CHARACTERS",
+      "severity": "info",
+      "lines": [
+        2056
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MOROGORO",
+        "district": "KILOMBERO",
+        "ward": "MANG'ULA \"B\""
+      },
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "UNUSUAL_CHARACTERS",
+      "severity": "info",
+      "lines": [
+        2401
+      ],
+      "field": "ward",
+      "record": {
+        "region": "MTWARA",
+        "district": "TANDAHIMBA",
+        "ward": "KITAMA 1"
+      },
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "UNUSUAL_CHARACTERS",
+      "severity": "info",
+      "lines": [
+        3214
+      ],
+      "field": "ward",
+      "record": {
+        "region": "SHINYANGA",
+        "district": "KISHAPU",
+        "ward": "SEKE-BUGORO"
+      },
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "UNUSUAL_CHARACTERS",
+      "severity": "info",
+      "lines": [
+        3783
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TABORA",
+        "district": "TABORA CBD",
+        "ward": "TAMBUKA-RELI"
+      },
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "UNUSUAL_CHARACTERS",
+      "severity": "info",
+      "lines": [
+        3936
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TANGA",
+        "district": "LUSHOTO",
+        "ward": "DULE 'M'"
+      },
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "UNUSUAL_CHARACTERS",
+      "severity": "info",
+      "lines": [
+        3937
+      ],
+      "field": "ward",
+      "record": {
+        "region": "TANGA",
+        "district": "LUSHOTO",
+        "ward": "DULE \"B\""
+      },
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "ROW_OUT_OF_ORDER",
+      "severity": "info",
+      "lines": [
+        1943
+      ],
+      "previous": [
+        "MBEYA",
+        "RUNGWE",
+        "Isange"
+      ],
+      "current": [
+        "MBEYA",
+        "RUNGWE",
+        "ISONGOLE"
+      ],
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "ROW_OUT_OF_ORDER",
+      "severity": "info",
+      "lines": [
+        1949
+      ],
+      "previous": [
+        "MBEYA",
+        "RUNGWE",
+        "Kandete"
+      ],
+      "current": [
+        "MBEYA",
+        "RUNGWE",
+        "KAWETELE"
+      ],
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "ROW_OUT_OF_ORDER",
+      "severity": "info",
+      "lines": [
+        1952
+      ],
+      "previous": [
+        "MBEYA",
+        "RUNGWE",
+        "Kisegese"
+      ],
+      "current": [
+        "MBEYA",
+        "RUNGWE",
+        "KISIBA"
+      ],
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "ROW_OUT_OF_ORDER",
+      "severity": "info",
+      "lines": [
+        1957
+      ],
+      "previous": [
+        "MBEYA",
+        "RUNGWE",
+        "Lufilyo"
+      ],
+      "current": [
+        "MBEYA",
+        "RUNGWE",
+        "LUFINGO"
+      ],
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "ROW_OUT_OF_ORDER",
+      "severity": "info",
+      "lines": [
+        1970
+      ],
+      "previous": [
+        "MBEYA",
+        "RUNGWE",
+        "Mpombo"
+      ],
+      "current": [
+        "MBEYA",
+        "RUNGWE",
+        "MPUGUSO"
+      ],
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "ROW_OUT_OF_ORDER",
+      "severity": "info",
+      "lines": [
+        3937
+      ],
+      "previous": [
+        "TANGA",
+        "LUSHOTO",
+        "DULE 'M'"
+      ],
+      "current": [
+        "TANGA",
+        "LUSHOTO",
+        "DULE \"B\""
+      ],
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "DISTRICT_NAME_EQUALS_REGION_NAME",
+      "severity": "info",
+      "lines": [
+        55
+      ],
+      "region": "ARUSHA",
+      "district": "ARUSHA",
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "DISTRICT_NAME_EQUALS_REGION_NAME",
+      "severity": "info",
+      "lines": [
+        346
+      ],
+      "region": "DODOMA",
+      "district": "DODOMA",
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "DISTRICT_NAME_EQUALS_REGION_NAME",
+      "severity": "info",
+      "lines": [
+        511
+      ],
+      "region": "GEITA",
+      "district": "GEITA",
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "DISTRICT_NAME_EQUALS_REGION_NAME",
+      "severity": "info",
+      "lines": [
+        593
+      ],
+      "region": "IRINGA",
+      "district": "IRINGA",
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "DISTRICT_NAME_EQUALS_REGION_NAME",
+      "severity": "info",
+      "lines": [
+        1072
+      ],
+      "region": "KIGOMA",
+      "district": "KIGOMA",
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "DISTRICT_NAME_EQUALS_REGION_NAME",
+      "severity": "info",
+      "lines": [
+        1347
+      ],
+      "region": "LINDI",
+      "district": "LINDI",
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "DISTRICT_NAME_EQUALS_REGION_NAME",
+      "severity": "info",
+      "lines": [
+        1871
+      ],
+      "region": "MBEYA",
+      "district": "MBEYA",
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "DISTRICT_NAME_EQUALS_REGION_NAME",
+      "severity": "info",
+      "lines": [
+        2125
+      ],
+      "region": "MOROGORO",
+      "district": "MOROGORO",
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "DISTRICT_NAME_EQUALS_REGION_NAME",
+      "severity": "info",
+      "lines": [
+        2286
+      ],
+      "region": "MTWARA",
+      "district": "MTWARA",
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "DISTRICT_NAME_EQUALS_REGION_NAME",
+      "severity": "info",
+      "lines": [
+        2670
+      ],
+      "region": "NJOMBE",
+      "district": "NJOMBE",
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "DISTRICT_NAME_EQUALS_REGION_NAME",
+      "severity": "info",
+      "lines": [
+        3221
+      ],
+      "region": "SHINYANGA",
+      "district": "SHINYANGA",
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "DISTRICT_NAME_EQUALS_REGION_NAME",
+      "severity": "info",
+      "lines": [
+        3495
+      ],
+      "region": "SINGIDA",
+      "district": "SINGIDA",
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "DISTRICT_NAME_EQUALS_REGION_NAME",
+      "severity": "info",
+      "lines": [
+        3610
+      ],
+      "region": "SONGWE",
+      "district": "SONGWE",
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "DISTRICT_NAME_EQUALS_REGION_NAME",
+      "severity": "info",
+      "lines": [
+        4058
+      ],
+      "region": "TANGA",
+      "district": "TANGA",
+      "handling": "Kept unchanged. Informational."
+    },
+    {
+      "code": "WARD_NAME_REPEATED_ACROSS_DISTRICTS",
+      "severity": "info",
+      "lines": [],
+      "distinct_names": 232,
+      "district_occurrences": 544,
+      "names": {
+        "MAJENGO": 20,
+        "MUUNGANO": 10,
+        "MAGOMENI": 5,
+        "BOMA": 4,
+        "KALOLENI": 4,
+        "KASANGA": 4,
+        "MAGAMBA": 4,
+        "MALANGALI": 4,
+        "MALOLO": 4,
+        "MANDA": 4,
+        "MBUGANI": 4,
+        "MONDO": 4,
+        "MWAMALA": 4,
+        "SONGAMBELE": 4,
+        "BONDENI": 3,
+        "BUGARAMA": 3,
+        "BUNGU": 3,
+        "BWAWANI": 3,
+        "CHAMWINO": 3,
+        "CHANG'OMBE": 3,
+        "CHANIKA": 3,
+        "CHEMCHEM": 3,
+        "IDETE": 3,
+        "IGALULA": 3,
+        "ISANGA": 3,
+        "KANGA": 3,
+        "KILIMANI": 3,
+        "KISIWANI": 3,
+        "KITANGILI": 3,
+        "MAKUYUNI": 3,
+        "MAMBA": 3,
+        "MASOKO": 3,
+        "MASUGURU": 3,
+        "MATONGO": 3,
+        "MBUYUNI": 3,
+        "MJIMWEMA": 3,
+        "MUGANZA": 3,
+        "MWAYA": 3,
+        "NJORO": 3,
+        "NYAKATO": 3,
+        "RAHALEO": 3,
+        "RUAHA": 3,
+        "RUANDA": 3,
+        "AMANI": 2,
+        "BABAYU": 2,
+        "BAGAMOYO": 2,
+        "BANGWE": 2,
+        "BOMBAMBILI": 2,
+        "BUKANDWE": 2,
+        "BUKENE": 2,
+        "BUMERA": 2,
+        "BUSANGI": 2,
+        "BUSINDE": 2,
+        "BUTIMBA": 2,
+        "CHALA": 2,
+        "CHIKOLA": 2,
+        "CHIKONGOLA": 2,
+        "CHITETE": 2,
+        "CHUNYU": 2,
+        "DIMANI": 2,
+        "DUGA": 2,
+        "ENGUTOTO": 2,
+        "GEHANDU": 2,
+        "GWATA": 2,
+        "IGIMA": 2,
+        "IGOMA": 2,
+        "IHANDA": 2,
+        "IKOMA": 2,
+        "IKONDO": 2,
+        "ILALA": 2,
+        "ILEMBO": 2,
+        "ILEMELA": 2,
+        "ILOLANGULU": 2,
+        "ILULA": 2,
+        "IPANDE": 2,
+        "ISONGOLE": 2,
+        "ISSEKE": 2,
+        "ITETE": 2,
+        "ITEWE": 2,
+        "ITUMBA": 2,
+        "ITUNDU": 2,
+        "IYUMBU": 2,
+        "JANGWANI": 2,
+        "KABILA": 2,
+        "KAGERA": 2,
+        "KAGUNGA": 2,
+        "KAMBARAGE": 2,
+        "KANOGE": 2,
+        "KAPALALA": 2,
+        "KASHISHI": 2,
+        "KATETE": 2,
+        "KATOMA": 2,
+        "KATORO": 2,
+        "KETARE": 2,
+        "KIBAONI": 2,
+        "KIBIRIZI": 2,
+        "KICHANGANI": 2,
+        "KIDATU": 2,
+        "KIHANGA": 2,
+        "KILAKALA": 2,
+        "KILIMANIHEWA": 2,
+        "KILINDI": 2,
+        "KILOLE": 2,
+        "KILOLELI": 2,
+        "KILOLENI": 2,
+        "KINYASINI": 2,
+        "KIRONGWE": 2,
+        "KISAKI": 2,
+        "KISESA": 2,
+        "KISING'A": 2,
+        "KISUTU": 2,
+        "KITANDA": 2,
+        "KITETE": 2,
+        "KITUNTU": 2,
+        "KIWANJA CHA NDEGE": 2,
+        "KIZUMBI": 2,
+        "KONDE": 2,
+        "KONGOLO": 2,
+        "KUMSENGA": 2,
+        "KWALE": 2,
+        "KWAMSISI": 2,
+        "LUMUMA": 2,
+        "MABATINI": 2,
+        "MAENDELEO": 2,
+        "MAHONGOLE": 2,
+        "MAJIMOTO": 2,
+        "MAKANDA": 2,
+        "MAKANYA": 2,
+        "MAKOLE": 2,
+        "MAKONDE": 2,
+        "MAKUTUPORA": 2,
+        "MALAMBO": 2,
+        "MALINDI": 2,
+        "MANDAWA": 2,
+        "MASQARODA": 2,
+        "MATARAWE": 2,
+        "MATEKA": 2,
+        "MAWENI": 2,
+        "MBARAMO": 2,
+        "MBEZI": 2,
+        "MBOGWE": 2,
+        "MBUGA": 2,
+        "MBUTU": 2,
+        "MBWENI": 2,
+        "MCHIKICHINI": 2,
+        "MGWASHI": 2,
+        "MIBURANI": 2,
+        "MIEMBENI": 2,
+        "MIKUMBI": 2,
+        "MILOLA": 2,
+        "MINDU": 2,
+        "MJI MPYA": 2,
+        "MJINI": 2,
+        "MKALAMO": 2,
+        "MKINDO": 2,
+        "MKINGA": 2,
+        "MKOKA": 2,
+        "MKONGO": 2,
+        "MKULA": 2,
+        "MKUNDI": 2,
+        "MKUYUNI": 2,
+        "MKWEDU": 2,
+        "MLALI": 2,
+        "MLANDEGE": 2,
+        "MLANGALI": 2,
+        "MLIMANI": 2,
+        "MLOWA": 2,
+        "MNADANI": 2,
+        "MPAPA": 2,
+        "MPWAPWA": 2,
+        "MSANGA": 2,
+        "MSASANI": 2,
+        "MSINDO": 2,
+        "MSISI": 2,
+        "MTAWANYA": 2,
+        "MTONI": 2,
+        "MTONYA": 2,
+        "MTUA": 2,
+        "MTUNGURU": 2,
+        "MTWANGO": 2,
+        "MWAMASHIMBA": 2,
+        "MWANGA": 2,
+        "MWANIKO": 2,
+        "MWENGE": 2,
+        "MWERA": 2,
+        "MZINGA": 2,
+        "NACHINGWEA": 2,
+        "NANGANGA": 2,
+        "NANGURUWE": 2,
+        "NDAGONI": 2,
+        "NDALA": 2,
+        "NDEMBEZI": 2,
+        "NDURUMA": 2,
+        "NG'AMBO": 2,
+        "NGOMA": 2,
+        "NKOMA": 2,
+        "NKUYU": 2,
+        "NSALALA": 2,
+        "NSIMBO": 2,
+        "NTOBO": 2,
+        "NYAMATARE": 2,
+        "NYAMTUKUZA": 2,
+        "NYANDEKWA": 2,
+        "OLDONYOSAMBU": 2,
+        "OLOIRIEN": 2,
+        "PEMBA": 2,
+        "RUVU": 2,
+        "SENGA": 2,
+        "SIMA": 2,
+        "SIMBO": 2,
+        "SOGEA": 2,
+        "STESHENI": 2,
+        "SUKUMA": 2,
+        "SWAYA": 2,
+        "TAMBUKARELI": 2,
+        "TANDIKA": 2,
+        "TEMBELA": 2,
+        "TEMEKE": 2,
+        "TERRAT": 2,
+        "TINGI": 2,
+        "TONGWE": 2,
+        "TUMBI": 2,
+        "TUNGI": 2,
+        "UGALLA": 2,
+        "UHURU": 2,
+        "UPENDO": 2,
+        "USAGARA": 2,
+        "UTENGULE": 2,
+        "UWANJA WA NDEGE": 2,
+        "UYOGO": 2,
+        "VIJIBWENI": 2,
+        "ZIWANI": 2
+      },
+      "handling": "Kept unchanged. Informational."
+    }
+  ]
+}

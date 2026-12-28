@@ -1,0 +1,166 @@
+name: Integration
+
+# Cross-SDK integration: the five SDKs against the canonical dataset, the API
+# contract and each other. See integration/README.md.
+#
+# NEVER RUN YET. It is started by hand, and it cannot work until:
+#   1. this repository and the five SDK repositories exist under one GitHub
+#      owner, with these names: tanzania-geo-js, tanzania-geo-python,
+#      tanzania-geo-php, tanzania-geo-laravel, tanzania-geo-dart;
+#   2. this workflow can read them. Public repositories need nothing more.
+#      Private ones need a token with read access to all six, stored as the
+#      secret INTEGRATION_READ_TOKEN and passed to each checkout step as
+#      `token: ${{ secrets.INTEGRATION_READ_TOKEN }}`.
+#
+# It publishes nothing and writes to no repository. It installs no TanzaniaGeo
+# package from a registry: every SDK is used from its checkout.
+
+on:
+  workflow_dispatch:
+    inputs:
+      sample:
+        description: "Differential test: use every Nth request (1 = all, about 157,000)"
+        default: "1"
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: tanzania-geo-data
+
+jobs:
+  agreement:
+    name: Dataset, contract, differential, documents, workflows
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: tanzania-geo-data
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/tanzania-geo-js
+          path: tanzania-geo-js
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/tanzania-geo-python
+          path: tanzania-geo-python
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/tanzania-geo-php
+          path: tanzania-geo-php
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/tanzania-geo-laravel
+          path: tanzania-geo-laravel
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/tanzania-geo-dart
+          path: tanzania-geo-dart
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.4"
+          coverage: none
+          tools: composer:v2
+      - uses: dart-lang/setup-dart@v1
+        with:
+          sdk: stable
+      - name: Install the data repository's tools
+        run: python -m pip install -r requirements-dev.txt
+      - name: Install and build the JavaScript SDK
+        working-directory: tanzania-geo-js
+        run: |
+          npm ci
+          npm run build
+      - name: Install the Python SDK's development tools
+        working-directory: tanzania-geo-python
+        run: python -m pip install -e . --group dev
+      - name: Install the PHP SDK
+        working-directory: tanzania-geo-php
+        run: composer update --no-interaction --no-progress --prefer-dist
+      - name: Install the Laravel package (takes the PHP SDK from ../tanzania-geo-php)
+        working-directory: tanzania-geo-laravel
+        run: composer update --no-interaction --no-progress --prefer-dist
+      - name: Install the Dart SDK's tools
+        working-directory: tanzania-geo-dart
+        run: dart pub get
+      - name: Integration stages
+        run: python integration/run.py datasets contract differential docs workflows --sample "${{ inputs.sample }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: integration-report
+          path: |
+            tanzania-geo-data/reports/integration-report.md
+            tanzania-geo-data/reports/integration-report.json
+
+  packages:
+    # Installing each package into a clean project and using it with network
+    # access denied. The denial uses the macOS sandbox, so this job runs there.
+    name: Package installation, offline
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: tanzania-geo-data
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/tanzania-geo-js
+          path: tanzania-geo-js
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/tanzania-geo-python
+          path: tanzania-geo-python
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/tanzania-geo-php
+          path: tanzania-geo-php
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/tanzania-geo-laravel
+          path: tanzania-geo-laravel
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/tanzania-geo-dart
+          path: tanzania-geo-dart
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.4"
+          coverage: none
+          tools: composer:v2
+      - uses: dart-lang/setup-dart@v1
+        with:
+          sdk: stable
+      - name: Install the data repository's tools
+        run: python -m pip install -r requirements-dev.txt
+      - name: Install and build the JavaScript SDK
+        working-directory: tanzania-geo-js
+        run: |
+          npm ci
+          npm run build
+      - name: Install the Python SDK's development tools
+        working-directory: tanzania-geo-python
+        run: python -m pip install -e . --group dev
+      - name: Install the PHP SDK
+        working-directory: tanzania-geo-php
+        run: composer update --no-interaction --no-progress --prefer-dist
+      - name: Install the Laravel package (takes the PHP SDK from ../tanzania-geo-php)
+        working-directory: tanzania-geo-laravel
+        run: composer update --no-interaction --no-progress --prefer-dist
+      - name: Install the Dart SDK's tools
+        working-directory: tanzania-geo-dart
+        run: dart pub get
+      - name: Package stage
+        run: python integration/run.py packages --no-report

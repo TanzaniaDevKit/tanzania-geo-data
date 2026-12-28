@@ -1,0 +1,24 @@
+name: Feature request
+description: Suggest an improvement to the dataset, its formats, the tooling or the documentation
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: A wrong, missing or misplaced place is a data correction; please use that template instead.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do
+      description: The task or problem behind the request, in a sentence or two.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you would like
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or workarounds you have considered

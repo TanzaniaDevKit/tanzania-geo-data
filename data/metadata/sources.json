@@ -1,0 +1,26 @@
+{
+  "sources": [
+    {
+      "id": "SRC-001",
+      "filename": "tanzania_locations.csv",
+      "path": "data/source/tanzania_locations.csv",
+      "sha256": "628c83ac66ab162400bdac81844aacad177fb37839f04c8af063b3f61841a11e",
+      "bytes": 96526,
+      "received_date": "2026-12-26",
+      "description": "Three-column CSV (region, district, ward) compiled for the TanzaniaGeo project.",
+      "origin": "Compiled by consulting geographical information published in National Bureau of Statistics (NBS) books and publications.",
+      "publisher": null,
+      "retrieved_from": null,
+      "reference_date": null,
+      "license": "unresolved",
+      "official": false,
+      "notes": [
+        "The TanzaniaGeo geographical dataset was compiled by consulting geographical information published in National Bureau of Statistics (NBS) books and publications.",
+        "The titles, editions, years and pages of the publications consulted are not recorded here.",
+        "The terms for redistributing information taken from those publications have not been independently verified, so the data license is recorded as unresolved.",
+        "The records have not been checked one by one against a current official list.",
+        "TanzaniaGeo is an independent community project. NBS does not endorse, own, maintain or sponsor it, and nothing in this repository may be described as official or government-endorsed."
+      ]
+    }
+  ]
+}

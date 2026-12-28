@@ -1,0 +1,33 @@
+{
+  "description": "Every record-level decision: rows removed or merged (corrections) and names published differently from the rules (name_overrides). The build fails on any duplicate or empty value that is not listed here. See docs/transformations.md.",
+  "corrections": [
+    {
+      "id": "C-0001",
+      "action": "collapse_duplicate",
+      "source_lines": [2694, 2695],
+      "match": {"region": "NJOMBE", "district": "NJOMBE", "ward": "MJIMWEMA"},
+      "reason": "The same row appears twice in a row; one ward record is published.",
+      "evidence": "Lines 2694 and 2695 are byte-identical. Nothing in the source suggests a second, differently named ward was intended.",
+      "review_status": "pending maintainer review"
+    },
+    {
+      "id": "C-0002",
+      "action": "quarantine",
+      "source_lines": [2236],
+      "match": {"region": "MTWARA", "district": "DINDUMA SHULENI", "ward": ""},
+      "reason": "The ward value is empty and the district value appears on no other row. Publishing it would create a district with no wards from what is probably a ward whose district is missing.",
+      "evidence": "Line 2236 is the only row with this district value. A ward named DINDUMA exists in MTWARA / TANDAHIMBA (line 2400). The source does not say which district the row belongs to, so none is guessed.",
+      "review_status": "pending maintainer review"
+    },
+    {
+      "id": "C-0003",
+      "action": "quarantine",
+      "source_lines": [2237],
+      "match": {"region": "MTWARA", "district": "MAGOMBYA", "ward": ""},
+      "reason": "The ward value is empty and the district value appears on no other row. Publishing it would create a district with no wards from what is probably a ward whose district is missing.",
+      "evidence": "Line 2237 is the only row with this district value. The source does not say which district the row belongs to, so none is guessed.",
+      "review_status": "pending maintainer review"
+    }
+  ],
+  "name_overrides": []
+}

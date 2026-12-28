@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ward.schema.json",
+  "title": "Ward",
+  "description": "A third-level area, as named in the source data.",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^TZ-WRD-[A-Z0-9]+(-[A-Z0-9]+)*$",
+      "description": "Stable TanzaniaGeo identifier of the ward. Opaque: never parse it, and never treat it as a government code."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^\\S(.*\\S)?$",
+      "description": "Display name. Never empty, no surrounding whitespace."
+    },
+    "level": {
+      "const": "ward"
+    },
+    "country_code": {
+      "const": "TZ",
+      "description": "ISO 3166-1 alpha-2 country code."
+    },
+    "parent_id": {
+      "type": "string",
+      "pattern": "^TZ-DIS-[A-Z0-9]+(-[A-Z0-9]+)*$",
+      "description": "Stable TanzaniaGeo identifier of the parent record (always equal to district_id). Opaque: never parse it, and never treat it as a government code."
+    },
+    "district_id": {
+      "type": "string",
+      "pattern": "^TZ-DIS-[A-Z0-9]+(-[A-Z0-9]+)*$",
+      "description": "Stable TanzaniaGeo identifier of the district this ward belongs to. Opaque: never parse it, and never treat it as a government code."
+    },
+    "region_id": {
+      "type": "string",
+      "pattern": "^TZ-REG-[A-Z0-9]+(-[A-Z0-9]+)*$",
+      "description": "Stable TanzaniaGeo identifier of the region this ward belongs to. Opaque: never parse it, and never treat it as a government code."
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "level",
+    "country_code",
+    "parent_id",
+    "district_id",
+    "region_id"
+  ],
+  "additionalProperties": false
+}
