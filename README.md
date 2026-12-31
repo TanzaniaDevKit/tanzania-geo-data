@@ -13,6 +13,9 @@ with stable identifiers.
 
 Created by Fikiri SM.
 
+**Documentation:** <https://tanzaniadevkit.github.io/tanzania-geo-docs/> ·
+[Data explorer](https://tanzaniadevkit.github.io/tanzania-geo-docs/explorer)
+
 > **Status: draft 0.1.0.** No dataset release has been tagged yet, and
 > identifiers may still change before 1.0.0. Eight items are open for
 > verification; see [docs/data-quality.md](docs/data-quality.md).
