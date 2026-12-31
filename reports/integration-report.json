@@ -1,7 +1,7 @@
 {
   "report": "cross-sdk-integration",
   "environment": {
-    "date": "2026-12-29",
+    "date": "2026-12-31",
     "platform": "Darwin 27.3.0 (arm64)",
     "runtimes": {
       "Node.js": "v26.14.0",
@@ -36,14 +36,14 @@
     },
     "packages": {
       "title": "Package integration",
-      "passed": 31,
+      "passed": 32,
       "failed": 0,
       "skipped": 0,
       "notes": 0
     },
     "docs": {
       "title": "Documentation consistency",
-      "passed": 98,
+      "passed": 106,
       "failed": 0,
       "skipped": 0,
       "notes": 0
@@ -220,7 +220,7 @@
         {
           "name": "lock.json is byte-identical in the four SDKs that embed the dataset",
           "status": "pass",
-          "detail": "74964ce64aaff212110943a3289edc8328f30c00ab1b6438b594d7d0450700ec",
+          "detail": "4af9d04aaa502df77564d3016fa526eb5b2e72e3300707e0582a398da73b1b10",
           "sdk": null
         },
         {
@@ -299,7 +299,7 @@
           "regions.json": "843add5c703e7b1cd05be73d1f144fd569d446a76d43fbf717a4f545e20c423f",
           "districts.json": "e27db0b006ae22f7f967920b61fe606af2c641bca538a4b1df38a6fb593de187",
           "wards.json": "b754fc7f8f15e4413109e0a5a2e6039e206ab8fe680a135da4eedf872abfb32b",
-          "dataset.json": "a64c47ecabdb4c0b75de7f5c191bc67bffd34976b48cec878b34fc058cc4a67b",
+          "dataset.json": "b3b656d3c0614fed06b84602c3a268b83abaddeec865979b63989ecaf7dce93e",
           "contract.json": "0deae6032b0553e86b2153ae49e2301c787b52f4b477ff60a3bb203c04b65f1b",
           "search-fold.json": "c1c2384cabb8abe19c3dacefee099597118a1bd8eff2efd85d4367bba756655b"
         },
@@ -310,33 +310,33 @@
               "regions.json": "843add5c703e7b1cd05be73d1f144fd569d446a76d43fbf717a4f545e20c423f",
               "districts.json": "e27db0b006ae22f7f967920b61fe606af2c641bca538a4b1df38a6fb593de187",
               "wards.json": "b754fc7f8f15e4413109e0a5a2e6039e206ab8fe680a135da4eedf872abfb32b",
-              "dataset.json": "a64c47ecabdb4c0b75de7f5c191bc67bffd34976b48cec878b34fc058cc4a67b",
+              "dataset.json": "b3b656d3c0614fed06b84602c3a268b83abaddeec865979b63989ecaf7dce93e",
               "contract.json": "0deae6032b0553e86b2153ae49e2301c787b52f4b477ff60a3bb203c04b65f1b",
               "search-fold.json": "c1c2384cabb8abe19c3dacefee099597118a1bd8eff2efd85d4367bba756655b"
             },
-            "lock_sha256": "74964ce64aaff212110943a3289edc8328f30c00ab1b6438b594d7d0450700ec"
+            "lock_sha256": "4af9d04aaa502df77564d3016fa526eb5b2e72e3300707e0582a398da73b1b10"
           },
           "python": {
             "vendored_sha256": {
               "regions.json": "843add5c703e7b1cd05be73d1f144fd569d446a76d43fbf717a4f545e20c423f",
               "districts.json": "e27db0b006ae22f7f967920b61fe606af2c641bca538a4b1df38a6fb593de187",
               "wards.json": "b754fc7f8f15e4413109e0a5a2e6039e206ab8fe680a135da4eedf872abfb32b",
-              "dataset.json": "a64c47ecabdb4c0b75de7f5c191bc67bffd34976b48cec878b34fc058cc4a67b",
+              "dataset.json": "b3b656d3c0614fed06b84602c3a268b83abaddeec865979b63989ecaf7dce93e",
               "contract.json": "0deae6032b0553e86b2153ae49e2301c787b52f4b477ff60a3bb203c04b65f1b",
               "search-fold.json": "c1c2384cabb8abe19c3dacefee099597118a1bd8eff2efd85d4367bba756655b"
             },
-            "lock_sha256": "74964ce64aaff212110943a3289edc8328f30c00ab1b6438b594d7d0450700ec"
+            "lock_sha256": "4af9d04aaa502df77564d3016fa526eb5b2e72e3300707e0582a398da73b1b10"
           },
           "php": {
             "vendored_sha256": {
               "regions.json": "843add5c703e7b1cd05be73d1f144fd569d446a76d43fbf717a4f545e20c423f",
               "districts.json": "e27db0b006ae22f7f967920b61fe606af2c641bca538a4b1df38a6fb593de187",
               "wards.json": "b754fc7f8f15e4413109e0a5a2e6039e206ab8fe680a135da4eedf872abfb32b",
-              "dataset.json": "a64c47ecabdb4c0b75de7f5c191bc67bffd34976b48cec878b34fc058cc4a67b",
+              "dataset.json": "b3b656d3c0614fed06b84602c3a268b83abaddeec865979b63989ecaf7dce93e",
               "contract.json": "0deae6032b0553e86b2153ae49e2301c787b52f4b477ff60a3bb203c04b65f1b",
               "search-fold.json": "c1c2384cabb8abe19c3dacefee099597118a1bd8eff2efd85d4367bba756655b"
             },
-            "lock_sha256": "74964ce64aaff212110943a3289edc8328f30c00ab1b6438b594d7d0450700ec"
+            "lock_sha256": "4af9d04aaa502df77564d3016fa526eb5b2e72e3300707e0582a398da73b1b10"
           },
           "laravel": {
             "vendored_sha256": {
@@ -349,11 +349,11 @@
               "regions.json": "843add5c703e7b1cd05be73d1f144fd569d446a76d43fbf717a4f545e20c423f",
               "districts.json": "e27db0b006ae22f7f967920b61fe606af2c641bca538a4b1df38a6fb593de187",
               "wards.json": "b754fc7f8f15e4413109e0a5a2e6039e206ab8fe680a135da4eedf872abfb32b",
-              "dataset.json": "a64c47ecabdb4c0b75de7f5c191bc67bffd34976b48cec878b34fc058cc4a67b",
+              "dataset.json": "b3b656d3c0614fed06b84602c3a268b83abaddeec865979b63989ecaf7dce93e",
               "contract.json": "0deae6032b0553e86b2153ae49e2301c787b52f4b477ff60a3bb203c04b65f1b",
               "search-fold.json": "c1c2384cabb8abe19c3dacefee099597118a1bd8eff2efd85d4367bba756655b"
             },
-            "lock_sha256": "74964ce64aaff212110943a3289edc8328f30c00ab1b6438b594d7d0450700ec"
+            "lock_sha256": "4af9d04aaa502df77564d3016fa526eb5b2e72e3300707e0582a398da73b1b10"
           }
         }
       }
@@ -705,7 +705,7 @@
             "identical": 157530,
             "known_deviations": 0,
             "unexplained": 0,
-            "seconds": 198.9,
+            "seconds": 197.7,
             "answer_bytes": 63980263,
             "answers_sha256": "174ef1430c5bd9858d209600983f14f1329a7947c63e5e756c6093c2eaac382d"
           },
@@ -717,7 +717,7 @@
             "identical": 157530,
             "known_deviations": 0,
             "unexplained": 0,
-            "seconds": 33.0,
+            "seconds": 33.1,
             "answer_bytes": 63980263,
             "answers_sha256": "174ef1430c5bd9858d209600983f14f1329a7947c63e5e756c6093c2eaac382d"
           },
@@ -741,7 +741,7 @@
             "identical": 157466,
             "known_deviations": 64,
             "unexplained": 0,
-            "seconds": 33.7,
+            "seconds": 32.9,
             "answer_bytes": 63982648,
             "answers_sha256": "23f6a9c606daa06a7abc03e00112070cabafc0fa8d2b2b333023c66665bfce8a"
           },
@@ -753,7 +753,7 @@
             "identical": 31506,
             "known_deviations": 0,
             "unexplained": 0,
-            "seconds": 8.1,
+            "seconds": 8.0,
             "answer_bytes": 11886322,
             "answers_sha256": "be22baca200623683cac6690fd554b0ad10ef16e4aacee759b4968ee48063bde"
           },
@@ -765,7 +765,7 @@
             "identical": 157530,
             "known_deviations": 0,
             "unexplained": 0,
-            "seconds": 25.2,
+            "seconds": 24.7,
             "answer_bytes": 63980263,
             "answers_sha256": "174ef1430c5bd9858d209600983f14f1329a7947c63e5e756c6093c2eaac382d"
           }
@@ -833,7 +833,7 @@
         {
           "name": "package.json: name, version, no runtime dependencies, marked private",
           "status": "pass",
-          "detail": "tanzania-geo 0.1.0, license UNLICENSED",
+          "detail": "tanzania-geo 0.1.0, license MIT",
           "sdk": "javascript"
         },
         {
@@ -849,9 +849,9 @@
           "sdk": "javascript"
         },
         {
-          "name": "the tarball holds only dist/, package.json, README.md and CHANGELOG.md",
+          "name": "the tarball holds only dist/, package.json, the README, the changelog, LICENSE and DATA-NOTICE.md",
           "status": "pass",
-          "detail": "7 files, 88.8 kB packed, 209.6 kB unpacked",
+          "detail": "9 files, 90.1 kB packed, 212.8 kB unpacked",
           "sdk": "javascript"
         },
         {
@@ -881,13 +881,19 @@
         {
           "name": "the wheel holds only the tanzania_geo package",
           "status": "pass",
-          "detail": "tanzania_geo-0.1.0-py3-none-any.whl, 10 files, 51.2 kB",
+          "detail": "tanzania_geo-0.1.0-py3-none-any.whl, 10 files, 53.2 kB",
           "sdk": "python"
         },
         {
           "name": "wheel metadata: name, version, no runtime dependencies, upload blocked",
           "status": "pass",
           "detail": "Requires-Python >=3.10, classifier Private :: Do Not Upload",
+          "sdk": "python"
+        },
+        {
+          "name": "the wheel declares MIT and carries LICENSE and DATA-NOTICE.md",
+          "status": "pass",
+          "detail": "DATA-NOTICE.md, LICENSE",
           "sdk": "python"
         },
         {
@@ -903,15 +909,15 @@
           "sdk": "python"
         },
         {
-          "name": "composer.json: name, requires only php, license not yet granted",
+          "name": "composer.json: name, requires only php, MIT license for the software",
           "status": "pass",
-          "detail": "tanzaniadevkit/tanzania-geo, php >=8.2, license proprietary",
+          "detail": "tanzaniadevkit/tanzania-geo, php >=8.2, license MIT",
           "sdk": "php"
         },
         {
-          "name": "the distribution holds src/, composer.json, README.md and CHANGELOG.md only",
+          "name": "the distribution holds src/, composer.json, the README, the changelog, LICENSE and DATA-NOTICE.md only",
           "status": "pass",
-          "detail": "19 files",
+          "detail": "21 files",
           "sdk": "php"
         },
         {
@@ -935,13 +941,13 @@
         {
           "name": "the distribution holds no dataset: src/, config/, lang/ and documents only",
           "status": "pass",
-          "detail": "10 files",
+          "detail": "11 files",
           "sdk": "laravel"
         },
         {
           "name": "Composer installs both packages into a new Laravel application from local path repositories",
           "status": "pass",
-          "detail": "Laravel v13.49.0, laravel-geo and tanzania-geo 0.1.0",
+          "detail": "Laravel v13.50.0, laravel-geo and tanzania-geo 0.1.0",
           "sdk": "laravel"
         },
         {
@@ -1015,6 +1021,8 @@
         "javascript": {
           "files": [
             "CHANGELOG.md",
+            "DATA-NOTICE.md",
+            "LICENSE",
             "README.md",
             "dist/index.cjs",
             "dist/index.d.cts",
@@ -1022,8 +1030,8 @@
             "dist/index.js",
             "package.json"
           ],
-          "packed_bytes": 88796,
-          "unpacked_bytes": 209631
+          "packed_bytes": 90089,
+          "unpacked_bytes": 212796
         },
         "python": {
           "wheel": "tanzania_geo-0.1.0-py3-none-any.whl",
@@ -1039,11 +1047,13 @@
             "tanzania_geo/_version.py",
             "tanzania_geo/py.typed"
           ],
-          "bytes": 51153
+          "bytes": 53247
         },
         "php": {
           "files": [
             "CHANGELOG.md",
+            "DATA-NOTICE.md",
+            "LICENSE",
             "README.md",
             "composer.json",
             "src/DatasetInfo.php",
@@ -1067,6 +1077,7 @@
         "laravel": {
           "files": [
             "CHANGELOG.md",
+            "LICENSE",
             "README.md",
             "composer.json",
             "config/tanzania-geo.php",
@@ -1077,7 +1088,7 @@
             "src/Rules/LocationId.php",
             "src/Support/ResultCache.php"
           ],
-          "laravel_framework": "v13.49.0"
+          "laravel_framework": "v13.50.0"
         }
       }
     },
@@ -1133,9 +1144,21 @@
           "sdk": "data"
         },
         {
-          "name": "LICENSING.md records the unresolved data rights; there is no LICENSE file",
+          "name": "LICENSE applies the MIT License to the software and says it does not cover the dataset",
           "status": "pass",
           "detail": "",
+          "sdk": "data"
+        },
+        {
+          "name": "DATA-NOTICE.md gives the provenance and says the dataset has no license",
+          "status": "pass",
+          "detail": "",
+          "sdk": "data"
+        },
+        {
+          "name": "LICENSING.md and release.json: software MIT, data license unresolved",
+          "status": "pass",
+          "detail": "tooling MIT, data unresolved",
           "sdk": "data"
         },
         {
@@ -1169,7 +1192,13 @@
           "sdk": "javascript"
         },
         {
-          "name": "README states that no license has been granted",
+          "name": "README: the software is MIT licensed and the dataset is not covered",
+          "status": "pass",
+          "detail": "",
+          "sdk": "javascript"
+        },
+        {
+          "name": "DATA-NOTICE.md gives the provenance and says the dataset has no license",
           "status": "pass",
           "detail": "",
           "sdk": "javascript"
@@ -1217,7 +1246,7 @@
           "sdk": "javascript"
         },
         {
-          "name": "the README makes no claim of release, endorsement or a granted license",
+          "name": "the README makes no claim of release, endorsement or a licensed dataset",
           "status": "pass",
           "detail": "",
           "sdk": "javascript"
@@ -1259,7 +1288,13 @@
           "sdk": "python"
         },
         {
-          "name": "README states that no license has been granted",
+          "name": "README: the software is MIT licensed and the dataset is not covered",
+          "status": "pass",
+          "detail": "",
+          "sdk": "python"
+        },
+        {
+          "name": "DATA-NOTICE.md gives the provenance and says the dataset has no license",
           "status": "pass",
           "detail": "",
           "sdk": "python"
@@ -1307,7 +1342,7 @@
           "sdk": "python"
         },
         {
-          "name": "the README makes no claim of release, endorsement or a granted license",
+          "name": "the README makes no claim of release, endorsement or a licensed dataset",
           "status": "pass",
           "detail": "",
           "sdk": "python"
@@ -1349,7 +1384,13 @@
           "sdk": "php"
         },
         {
-          "name": "README states that no license has been granted",
+          "name": "README: the software is MIT licensed and the dataset is not covered",
+          "status": "pass",
+          "detail": "",
+          "sdk": "php"
+        },
+        {
+          "name": "DATA-NOTICE.md gives the provenance and says the dataset has no license",
           "status": "pass",
           "detail": "",
           "sdk": "php"
@@ -1397,7 +1438,7 @@
           "sdk": "php"
         },
         {
-          "name": "the README makes no claim of release, endorsement or a granted license",
+          "name": "the README makes no claim of release, endorsement or a licensed dataset",
           "status": "pass",
           "detail": "",
           "sdk": "php"
@@ -1439,7 +1480,7 @@
           "sdk": "laravel"
         },
         {
-          "name": "README states that no license has been granted",
+          "name": "README: the software is MIT licensed and the dataset is not covered",
           "status": "pass",
           "detail": "",
           "sdk": "laravel"
@@ -1487,7 +1528,7 @@
           "sdk": "laravel"
         },
         {
-          "name": "the README makes no claim of release, endorsement or a granted license",
+          "name": "the README makes no claim of release, endorsement or a licensed dataset",
           "status": "pass",
           "detail": "",
           "sdk": "laravel"
@@ -1529,7 +1570,13 @@
           "sdk": "dart"
         },
         {
-          "name": "README states that no license has been granted",
+          "name": "README: the software is MIT licensed and the dataset is not covered",
+          "status": "pass",
+          "detail": "",
+          "sdk": "dart"
+        },
+        {
+          "name": "DATA-NOTICE.md gives the provenance and says the dataset has no license",
           "status": "pass",
           "detail": "",
           "sdk": "dart"
@@ -1583,7 +1630,7 @@
           "sdk": "dart"
         },
         {
-          "name": "the README makes no claim of release, endorsement or a granted license",
+          "name": "the README makes no claim of release, endorsement or a licensed dataset",
           "status": "pass",
           "detail": "",
           "sdk": "dart"
@@ -1625,9 +1672,21 @@
           "sdk": "javascript"
         },
         {
-          "name": "no manifest or LICENSE file grants a license",
+          "name": "every SDK declares the MIT License for its software",
           "status": "pass",
-          "detail": "javascript: UNLICENSED, php: proprietary, laravel: proprietary, python: none declared, dart: placeholder",
+          "detail": "javascript: MIT, php: MIT, laravel: MIT, python: MIT, dart: MIT",
+          "sdk": null
+        },
+        {
+          "name": "every SDK's LICENSE is the MIT text, with the creator's copyright line",
+          "status": "pass",
+          "detail": "",
+          "sdk": null
+        },
+        {
+          "name": "the dataset metadata each SDK vendors still records the data license as unresolved",
+          "status": "pass",
+          "detail": "javascript: unresolved, python: unresolved, php: unresolved, dart: unresolved",
           "sdk": null
         },
         {
@@ -1639,13 +1698,13 @@
         {
           "name": "its release check still refuses a release",
           "status": "pass",
-          "detail": "exit 1, 4 reason(s) listed",
+          "detail": "exit 1, 3 reason(s) listed",
           "sdk": "php"
         },
         {
           "name": "its release check still refuses a release",
           "status": "pass",
-          "detail": "exit 1, 5 reason(s) listed",
+          "detail": "exit 1, 3 reason(s) listed",
           "sdk": "laravel"
         },
         {
@@ -1690,11 +1749,11 @@
           ]
         },
         "license_fields": {
-          "javascript": "UNLICENSED",
-          "php": "proprietary",
-          "laravel": "proprietary",
-          "python": "none declared",
-          "dart": "placeholder"
+          "javascript": "MIT",
+          "php": "MIT",
+          "laravel": "MIT",
+          "python": "MIT",
+          "dart": "MIT"
         }
       }
     },
@@ -1836,7 +1895,7 @@
         {
           "name": ".github/workflows/publish.yml: structure, paths, scripts and working directories exist",
           "status": "pass",
-          "detail": "1 job(s), 4 run step(s)",
+          "detail": "1 job(s), 5 run step(s)",
           "sdk": "javascript"
         },
         {
@@ -1908,7 +1967,7 @@
         {
           "name": ".github/workflows/publish.yml: structure, paths, scripts and working directories exist",
           "status": "pass",
-          "detail": "2 job(s), 4 run step(s)",
+          "detail": "2 job(s), 5 run step(s)",
           "sdk": "python"
         },
         {
@@ -2268,7 +2327,7 @@
             "jobs": [
               "publish"
             ],
-            "run_steps": 4,
+            "run_steps": 5,
             "actions": [
               "actions/checkout@v4",
               "actions/setup-node@v4"
@@ -2305,7 +2364,7 @@
               "build",
               "publish"
             ],
-            "run_steps": 4,
+            "run_steps": 5,
             "actions": [
               "actions/checkout@v4",
               "actions/download-artifact@v4",
@@ -2452,7 +2511,7 @@
         {
           "name": "python scripts/build_dataset.py --check",
           "status": "pass",
-          "detail": "0 s",
+          "detail": "1 s",
           "sdk": "data"
         },
         {
@@ -2470,7 +2529,7 @@
         {
           "name": "python -m pytest",
           "status": "pass",
-          "detail": "18 s; test counts reported: 160",
+          "detail": "17 s; test counts reported: 160",
           "sdk": "data"
         },
         {
@@ -2530,13 +2589,13 @@
         {
           "name": "composer check",
           "status": "pass",
-          "detail": "41 s; test counts reported: 946",
+          "detail": "66 s; test counts reported: 946",
           "sdk": "laravel"
         },
         {
           "name": "dart run tool/check.dart --web",
           "status": "pass",
-          "detail": "93 s; test counts reported: 541, 526, 526",
+          "detail": "233 s; test counts reported: 541, 526, 526",
           "sdk": "dart"
         }
       ],

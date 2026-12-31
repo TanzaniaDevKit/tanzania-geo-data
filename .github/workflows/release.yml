@@ -39,7 +39,7 @@ jobs:
           cp -R data/generated data/metadata schemas fixtures "dist/$name/"
           mkdir "dist/$name/docs" && cp docs/api-contract.md docs/data-model.md "dist/$name/docs/"
           cp reports/data-quality-report.md reports/data-quality-report.json "dist/$name/"
-          cp README.md LICENSING.md CHANGELOG.md "dist/$name/"
+          cp README.md LICENSE LICENSING.md DATA-NOTICE.md CHANGELOG.md "dist/$name/"
           tar -C dist -czf "dist/$name.tar.gz" "$name"
           (cd dist && sha256sum "$name.tar.gz" > "$name.tar.gz.sha256")
       - name: Create draft release

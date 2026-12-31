@@ -57,13 +57,26 @@ SDK_DOCS = {
     },
 }
 
-# Words that would claim more than is true while nothing has been released, no
-# license has been assigned and the data is not an official publication.
+# Words that would claim more than is true while nothing has been released, the
+# dataset has no license and the data is not an official publication. The
+# software is MIT licensed; saying that of the data would be an overclaim.
 OVERCLAIMS = (
     r"production[- ]ready", r"\bstable release\b", r"\bgovernment[- ](?:approved|verified|data)\b",
-    r"\bofficially (?:endorsed|approved|supported)\b", r"\bMIT licensed\b",
-    r"\blicensed under (?:the )?MIT\b", r"img\.shields\.io", r"\bnow available on\b",
+    r"\bofficially (?:endorsed|approved|supported)\b",
+    r"\b(?:data|dataset|records)\b[^.\n]{0,60}\b(?:is|are)\s+(?:MIT|open)[- ]licensed\b",
+    r"\b(?:data|dataset)\b[^.\n]{0,40}\b(?:released|licensed|available) under (?:the )?MIT\b",
+    r"\bMIT[- ]licensed (?:data|dataset)\b",
+    r"img\.shields\.io", r"\bnow available on\b",
 )
+
+# The standard text, as the LICENSE file of each repository must begin.
+MIT_HEAD = ("MIT License\n\nCopyright (c) 2026 Fikiri SM\n\n"
+            "Permission is hereby granted, free of charge")
+# What every copy of the dataset notice says.
+NOTICE_EXCLUSION = "It does not cover the dataset."
+NOTICE_NO_LICENSE = "No license has been assigned to the dataset."
+# The SDKs that embed the dataset. The Laravel package embeds none.
+WITH_DATA = ("javascript", "python", "php", "dart")
 
 
 def _facts() -> dict:
@@ -181,8 +194,25 @@ def docs() -> Stage:
     stage.check("docs/data-model.md explains why the three counts (232, 244, 246) differ",
                 all(text in model for text in ("232", "mixed case", "Kimang'a", "Ng'apa")),
                 sdk="data")
-    stage.check("LICENSING.md records the unresolved data rights; there is no LICENSE file",
-                (ROOT / "LICENSING.md").exists() and not (ROOT / "LICENSE").exists(), sdk="data")
+    license_file = _read(ROOT / "LICENSE")
+    stage.check("LICENSE applies the MIT License to the software and says it does not cover "
+                "the dataset",
+                "MIT License\n\nCopyright (c) 2026 Fikiri SM" in license_file
+                and "does\n   NOT cover the dataset" in license_file
+                and not license_file.startswith("MIT License"), sdk="data")
+    notice = _flat(_read(ROOT / "DATA-NOTICE.md"))
+    stage.check("DATA-NOTICE.md gives the provenance and says the dataset has no license",
+                PROVENANCE in notice and NOTICE_EXCLUSION in notice
+                and NOTICE_NO_LICENSE in notice
+                and "NBS does not endorse, own, maintain or sponsor it" in notice, sdk="data")
+    licensing = _flat(_read(ROOT / "LICENSING.md"))
+    release = load_json(ROOT / "data" / "metadata" / "release.json")["license"]
+    stage.check("LICENSING.md and release.json: software MIT, data license unresolved",
+                "| Geographical dataset | **No license assigned.**" in licensing
+                and "| Is the dataset covered by the MIT License? | **No** |" in licensing
+                and release["tooling"]["spdx"] == "MIT" and release["data"]["spdx"] is None
+                and release["data"]["status"] == "unresolved",
+                f"tooling {release['tooling']['spdx']}, data {release['data']['status']}", "data")
 
     # -- each SDK ---------------------------------------------------------------------
     for sdk, spec in SDK_DOCS.items():
@@ -203,9 +233,20 @@ def docs() -> Stage:
         stage.check("README says the data is not official and what it is not",
                     "official register" in readme and "not government verification" in readme,
                     sdk=sdk)
-        stage.check("README states that no license has been granted",
-                    re.search(r"## License\s+Not yet granted\.", readme) is not None
+        stage.check("README: the software is MIT licensed and the dataset is not covered",
+                    re.search(r"## License\s+The software in this repository is released under "
+                              r"the \[MIT License\]\(", readme) is not None
+                    and "the mit license does not cover the geographical dataset"
+                    in _flat(readme).replace("*", "").lower()
+                    and "No license has been assigned to the dataset" in _flat(readme)
                     and "`LICENSING.md`" in readme, sdk=sdk)
+        if sdk in WITH_DATA:
+            notice = _flat(_read(source / "DATA-NOTICE.md"))
+            stage.check("DATA-NOTICE.md gives the provenance and says the dataset has no license",
+                        PROVENANCE in notice and NOTICE_EXCLUSION in notice
+                        and NOTICE_NO_LICENSE in notice
+                        and "NBS does not endorse, own, maintain or sponsor it" in notice,
+                        sdk=sdk)
         stage.check("the record counts in the README are the dataset's", counts in readme,
                     counts, sdk)
         row = rf"\|\s*0\.1\.0\s*\|(?:\s*\^0\.1\.0\s*\|)?\s*{re.escape(version)}\s*\|\s*" \
@@ -254,7 +295,7 @@ def docs() -> Stage:
         stage.check("every checksum quoted in the README and changelog is a canonical one",
                     hashes <= known_hashes, f"{len(hashes)} quoted", sdk)
         found = [pattern for pattern in OVERCLAIMS if re.search(pattern, readme, re.IGNORECASE)]
-        stage.check("the README makes no claim of release, endorsement or a granted license",
+        stage.check("the README makes no claim of release, endorsement or a licensed dataset",
                     not found, "; ".join(found), sdk)
         stage.check("the changelog marks 0.1.0 as an unreleased draft",
                     re.search(r"## \[?0\.1\.0\]? - unreleased draft", changelog) is not None,
@@ -283,20 +324,22 @@ def docs() -> Stage:
         "javascript": load_json(repo("javascript") / "package.json").get("license"),
         "php": load_json(repo("php") / "composer.json").get("license"),
         "laravel": load_json(repo("laravel") / "composer.json").get("license"),
-        "python": ("none declared" if not re.search(
-            r"^license", (repo("python") / "pyproject.toml").read_text(), re.MULTILINE)
-            else "declared"),
-        "dart": ("placeholder" if "NO LICENSE HAS BEEN GRANTED" in _read(
-            repo("dart") / "LICENSE") else "granted?"),
+        "python": (re.search(r'^license = "([^"]+)"$',
+                             (repo("python") / "pyproject.toml").read_text(), re.MULTILINE)
+                   or [None, "none declared"])[1],
+        "dart": "MIT" if _read(repo("dart") / "LICENSE").startswith(MIT_HEAD) else "not MIT",
     }
     stage.data["license_fields"] = license_fields
-    stage.check("no manifest or LICENSE file grants a license",
-                license_fields == {"javascript": "UNLICENSED", "php": "proprietary",
-                                   "laravel": "proprietary", "python": "none declared",
-                                   "dart": "placeholder"}
-                and not any((repo(sdk) / "LICENSE").exists() for sdk in core.REPOS
-                            if sdk != "dart"),
+    stage.check("every SDK declares the MIT License for its software",
+                set(license_fields.values()) == {"MIT"},
                 ", ".join(f"{sdk}: {value}" for sdk, value in license_fields.items()))
+    stage.check("every SDK's LICENSE is the MIT text, with the creator's copyright line",
+                all(_read(repo(sdk) / "LICENSE").startswith(MIT_HEAD) for sdk in core.REPOS))
+    statuses = {sdk: load_json(repo(sdk) / "data" / "dataset.json")["license"]["data"]["status"]
+                for sdk in WITH_DATA}
+    stage.check("the dataset metadata each SDK vendors still records the data license as "
+                "unresolved", set(statuses.values()) == {"unresolved"},
+                ", ".join(f"{sdk}: {value}" for sdk, value in statuses.items()))
 
     guards = {
         "data": ([core.python_of(ROOT), "scripts/check_release.py", "v0.1.0"], ROOT),

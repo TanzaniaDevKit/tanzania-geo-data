@@ -78,7 +78,7 @@ def _javascript(stage: Stage, work: Path) -> None:
     stage.check("package.json: name, version, no runtime dependencies, marked private",
                 manifest["name"] == "tanzania-geo" and manifest["version"] == "0.1.0"
                 and not manifest.get("dependencies") and not manifest.get("peerDependencies")
-                and manifest.get("private") is True and manifest.get("license") == "UNLICENSED",
+                and manifest.get("private") is True and manifest.get("license") == "MIT",
                 f"{manifest['name']} {manifest['version']}, license {manifest.get('license')}",
                 sdk)
     build = core.run(["npm", "run", "build"], cwd=source)
@@ -92,10 +92,13 @@ def _javascript(stage: Stage, work: Path) -> None:
     files = sorted(entry["path"] for entry in listing["files"])
     outside = [name for name in files
                if not name.startswith("dist/")
-               and name not in ("package.json", "README.md", "CHANGELOG.md")]
-    stage.check("the tarball holds only dist/, package.json, README.md and CHANGELOG.md",
+               and name not in ("package.json", "README.md", "CHANGELOG.md", "LICENSE",
+                                "DATA-NOTICE.md")]
+    stage.check("the tarball holds only dist/, package.json, the README, the changelog, "
+                "LICENSE and DATA-NOTICE.md",
                 not outside and "dist/index.js" in files and "dist/index.cjs" in files
-                and "dist/index.d.ts" in files,
+                and "dist/index.d.ts" in files and "LICENSE" in files
+                and "DATA-NOTICE.md" in files,
                 f"{len(files)} files, {listing['size'] / 1000:.1f} kB packed, "
                 f"{listing['unpackedSize'] / 1000:.1f} kB unpacked", sdk)
     stage.data[sdk] = {"files": files, "packed_bytes": listing["size"],
@@ -149,6 +152,10 @@ def _python(stage: Stage, work: Path) -> None:
                 and "Requires-Dist" not in metadata and "Requires-Python: >=3.10" in metadata
                 and "Private :: Do Not Upload" in metadata,
                 "Requires-Python >=3.10, classifier Private :: Do Not Upload", sdk)
+    carried = sorted(name.rsplit("/", 1)[1] for name in names if ".dist-info/licenses/" in name)
+    stage.check("the wheel declares MIT and carries LICENSE and DATA-NOTICE.md",
+                "License-Expression: MIT" in metadata and carried == ["DATA-NOTICE.md", "LICENSE"],
+                ", ".join(carried), sdk)
     stage.data[sdk] = {"wheel": wheel.name, "files": code, "bytes": wheel.stat().st_size}
 
     environment = work / "py-venv"
@@ -176,9 +183,9 @@ def _python(stage: Stage, work: Path) -> None:
 def _php(stage: Stage, work: Path) -> Path | None:
     sdk, source = "php", repo("php")
     manifest = load_json(source / "composer.json")
-    stage.check("composer.json: name, requires only php, license not yet granted",
+    stage.check("composer.json: name, requires only php, MIT license for the software",
                 manifest["name"] == "tanzaniadevkit/tanzania-geo"
-                and list(manifest["require"]) == ["php"] and manifest["license"] == "proprietary",
+                and list(manifest["require"]) == ["php"] and manifest["license"] == "MIT",
                 f"{manifest['name']}, php {manifest['require']['php']}, "
                 f"license {manifest['license']}", sdk)
     package = work / "php-package"
@@ -187,9 +194,12 @@ def _php(stage: Stage, work: Path) -> Path | None:
     except RuntimeError as error:
         stage.check("composer archive makes the distribution", False, str(error), sdk)
         return None
-    stage.check("the distribution holds src/, composer.json, README.md and CHANGELOG.md only",
+    stage.check("the distribution holds src/, composer.json, the README, the changelog, "
+                "LICENSE and DATA-NOTICE.md only",
                 all(name.startswith("src/") or name in ("composer.json", "README.md",
-                                                         "CHANGELOG.md") for name in files),
+                                                         "CHANGELOG.md", "LICENSE",
+                                                         "DATA-NOTICE.md") for name in files)
+                and "LICENSE" in files and "DATA-NOTICE.md" in files,
                 f"{len(files)} files", sdk)
     stage.data[sdk] = {"files": files}
 
@@ -246,7 +256,8 @@ def _laravel(stage: Stage, work: Path, php_package: Path | None) -> None:
         return
     stage.check("the distribution holds no dataset: src/, config/, lang/ and documents only",
                 all(name.split("/")[0] in ("src", "config", "lang", "composer.json", "README.md",
-                                           "CHANGELOG.md") for name in files),
+                                           "CHANGELOG.md", "LICENSE") for name in files)
+                and "LICENSE" in files,
                 f"{len(files)} files", sdk)
     stage.data[sdk] = {"files": files}
 

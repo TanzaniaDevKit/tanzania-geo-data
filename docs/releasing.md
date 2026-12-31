@@ -36,7 +36,8 @@ Each SDK embeds one specific dataset release. It must:
 ## Release checklist
 
 1. All open errors resolved; `reports/data-quality-report.md` reviewed.
-2. Data license resolved and recorded (`LICENSING.md`, `release.json`, `sources.json`).
+2. Data license resolved and recorded (`LICENSING.md`, `DATA-NOTICE.md`, `release.json`, `sources.json`).
+   The MIT License of the software does not settle this.
 3. `release.json`: set `dataset_version`, `last_updated`, and `release_status` to `released`.
 4. `CHANGELOG.md`: add a section headed `## [<version>]`.
 5. Rebuild and verify:

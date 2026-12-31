@@ -110,6 +110,7 @@ See [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) and [SECURITY.md](SECURITY.md).
 
 ## Licensing of contributions
 
-The project's licenses have not been assigned yet (see
-[LICENSING.md](LICENSING.md)). Please contribute only material you have the
-right to share, and say where any data comes from.
+The software in this repository is released under the MIT License, and
+contributions to it are accepted under the same license. The dataset has no
+license assigned (see [LICENSING.md](LICENSING.md)). Please contribute only
+material you have the right to share, and say where any data comes from.

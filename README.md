@@ -27,8 +27,10 @@ software applications.
 
 TanzaniaGeo is an independent community project. This is **not an official
 dataset**: NBS does not endorse, own, maintain or sponsor it, and the records
-have not been checked one by one against a current official list. See
-[LICENSING.md](LICENSING.md) for the status of the data and software licenses.
+have not been checked one by one against a current official list. The software in
+this repository is released under the MIT License; **the dataset is not covered
+by it and has no license assigned**. See [LICENSING.md](LICENSING.md) and
+[DATA-NOTICE.md](DATA-NOTICE.md).
 
 ## What is in it
 
@@ -160,4 +162,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Transformations](docs/transformations.md) — every change between source and output
 - [Data quality](docs/data-quality.md) — open questions and how to read the report
 - [Releasing](docs/releasing.md) — versioning and the release procedure
-- [Contributing](CONTRIBUTING.md) · [Licensing](LICENSING.md) · [Changelog](CHANGELOG.md)
+- [Contributing](CONTRIBUTING.md) · [Licensing](LICENSING.md) · [Dataset notice](DATA-NOTICE.md) · [Changelog](CHANGELOG.md)
