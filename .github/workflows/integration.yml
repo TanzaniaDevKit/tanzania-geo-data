@@ -35,26 +35,26 @@ jobs:
     name: Dataset, contract, differential, documents, workflows
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           path: tanzania-geo-data
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: ${{ github.repository_owner }}/tanzania-geo-js
           path: tanzania-geo-js
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: ${{ github.repository_owner }}/tanzania-geo-python
           path: tanzania-geo-python
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: ${{ github.repository_owner }}/tanzania-geo-php
           path: tanzania-geo-php
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: ${{ github.repository_owner }}/tanzania-geo-laravel
           path: tanzania-geo-laravel
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: ${{ github.repository_owner }}/tanzania-geo-dart
           path: tanzania-geo-dart
@@ -107,26 +107,26 @@ jobs:
     name: Package installation, offline
     runs-on: macos-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           path: tanzania-geo-data
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: ${{ github.repository_owner }}/tanzania-geo-js
           path: tanzania-geo-js
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: ${{ github.repository_owner }}/tanzania-geo-python
           path: tanzania-geo-python
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: ${{ github.repository_owner }}/tanzania-geo-php
           path: tanzania-geo-php
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: ${{ github.repository_owner }}/tanzania-geo-laravel
           path: tanzania-geo-laravel
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: ${{ github.repository_owner }}/tanzania-geo-dart
           path: tanzania-geo-dart
