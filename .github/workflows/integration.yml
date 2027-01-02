@@ -93,7 +93,7 @@ jobs:
         run: dart pub get
       - name: Integration stages
         run: python integration/run.py datasets contract differential docs workflows --sample "${{ inputs.sample }}"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: integration-report
